@@ -31,57 +31,66 @@ INFO: Installing [/home/runner/work/Jarvi/Jarvi/app/build/intermediates/apk/andr
 INFO: Start logcat streaming.
 INFO: Running Android Instrumentation driver.
 INFO: Copying files from device to host: /sdcard/Android/media/com.jarvis.assistant.debug/additional_test_output to /home/runner/work/Jarvi/Jarvi/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 14
+WARNING: Failed to retrieve logcat for some test cases. We retrieved logcat for 1 test cases out of 2 tests.
 INFO: Stop logcat streaming.
-SEVERE: Execute com.jarvis.assistant.AiEngineTest.initializationError: FAILED
-java.lang.reflect.InvocationTargetException
-at java.lang.reflect.Constructor.newInstance0(Native Method)
-at java.lang.reflect.Constructor.newInstance(Constructor.java: java.lang.RuntimeException: Failed to instantiate test runner class androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner
+INFO: Execute com.jarvis.assistant.AiEngineTest.nativeEngineLoadsStreamsAndCancels: PASSED
+SEVERE: Execute com.jarvis.assistant.AiEngineTest.advancedModeAnswersUnknownRequestsInTheUi: FAILED
+java.util.regex.PatternSyntaxException: java.lang.ExceptionInInitializerError
+at com.jarvis.assistant.ai.AdvancedAssistant$respond$1$2.emit(AdvancedAssistant.kt:63)
+at com.jarvis.assistant.ai.AdvancedAssistant$respond$1$2.emit(AdvancedAssistant.kt:57)
+at kotlinx.coroutines.flow.FlowKt__ChannelsKt.emitAllImpl$FlowKt__ChannelsKt(Channels.kt:33)
+at kotlinx.coroutines.flow.FlowKt__ChannelsKt.access$emitAllImpl$FlowKt__ChannelsKt(Channels.kt:1)
+at kotlinx.coroutines.flow.FlowKt__ChannelsKt$emitAllImpl$1.invokeSuspend(Unknown Source:14)
+at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:101)
+at android.os.Handler.handleCallback(Handler.java:958)
+at android.os.Handler.dispatchMessage(Handler.java:99)
+at android.os.Looper.loopOnce(Looper.java:205)
+at android.os.Looper.loop(Looper.java:294)
+at android.app.ActivityThread.main(ActivityThread.java:8177)
+at java.lang.reflect.Method.invoke(Native Method)
+at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [StandaloneCoroutine{Cancelling}@69de1d6, Dispatchers.Main.immediate]
+Caused by: java.util.regex.PatternSyntaxException: Syntax error in regexp pattern near index 16
+<tool>\s*(\{.*?})\s*</tool>
+^
+at com.android.icu.util.regex.PatternNative.compileImpl(Native Method)
+at com.android.icu.util.regex.PatternNative.<init>(PatternNative.java:53)
+at com.android.icu.util.regex.PatternNative.create(PatternNative.java:49)
+at java.util.regex.Pattern.compile(Pattern.java:3533)
+at java.util.regex.Pattern.<init>(Pattern.java:1419)
+at java.util.regex.Pattern.compile(Pattern.java:947)
+at kotlin.text.Regex.<init>(Regex.kt:91)
+at com.jarvis.assistant.ai.ToolCallParser.<clinit>(Tools.kt:128)
+... 15 more
 
-
-at androidx.test.ext.junit.runners.AndroidJUnit4.throwInitializationError(AndroidJUnit4.java:129)
-at androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:121)
-at androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:82)
-at androidx.test.ext.junit.runners.AndroidJUnit4.<init>(AndroidJUnit4.java:56)
-... 13 trimmed
-Caused by: java.lang.reflect.InvocationTargetException
-at java.lang.reflect.Constructor.newInstance0(Native Method)
-at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
-at androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:112)
-... 16 more
-Caused by: org.junit.runners.model.InvalidTestClassError: Invalid test class 'com.jarvis.assistant.AiEngineTest':
-1. Method reset() should be void
-2. Method installModel() should be void
-at org.junit.runners.ParentRunner.validate(ParentRunner.java:525)
-at org.junit.runners.ParentRunner.<init>(ParentRunner.java:92)
-at org.junit.runners.BlockJUnit4ClassRunner.<init>(BlockJUnit4ClassRunner.java:74)
-at androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner.<init>(AndroidJUnit4ClassRunner.java:50)
-at androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner.<init>(AndroidJUnit4ClassRunner.java:55)
-... 19 more
-
-java.lang.RuntimeException: Failed to instantiate test runner class androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner
-
-
-at androidx.test.ext.junit.runners.AndroidJUnit4.throwInitializationError(AndroidJUnit4.java:129)
-at androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:121)
-at androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:82)
-at androidx.test.ext.junit.runners.AndroidJUnit4.<init>(AndroidJUnit4.java:56)
-... 13 trimmed
-Caused by: java.lang.reflect.InvocationTargetException
-at java.lang.reflect.Constructor.newInstance0(Native Method)
-at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
-at androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:112)
-... 16 more
-Caused by: org.junit.runners.model.InvalidTestClassError: Invalid test class 'com.jarvis.assistant.AiEngineTest':
-1. Method reset() should be void
-2. Method installModel() should be void
-at org.junit.runners.ParentRunner.validate(ParentRunner.java:525)
-at org.junit.runners.ParentRunner.<init>(ParentRunner.java:92)
-at org.junit.runners.BlockJUnit4ClassRunner.<init>(BlockJUnit4ClassRunner.java:74)
-at androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner.<init>(AndroidJUnit4ClassRunner.java:50)
-at androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner.<init>(AndroidJUnit4ClassRunner.java:55)
-... 19 more
-INFO: Execute com.jarvis.assistant.MigrationTest.v1ToV2KeepsData: PASSED
-INFO: Execute com.jarvis.assistant.SmokeTest.phase2VoiceCommands: PASSED
-INFO: Execute com.jarvis.assistant.SmokeTest.developerJsonFormatter: PASSED
-INFO: Execute com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded: PASSED
-INFO: Execute com.jarvis.assistant.SmokeTest.reminderNeedsTimeThenIsScheduled: PASSED
+java.lang.ExceptionInInitializerError
+at com.jarvis.assistant.ai.AdvancedAssistant$respond$1$2.emit(AdvancedAssistant.kt:63)
+at com.jarvis.assistant.ai.AdvancedAssistant$respond$1$2.emit(AdvancedAssistant.kt:57)
+at kotlinx.coroutines.flow.FlowKt__ChannelsKt.emitAllImpl$FlowKt__ChannelsKt(Channels.kt:33)
+at kotlinx.coroutines.flow.FlowKt__ChannelsKt.access$emitAllImpl$FlowKt__ChannelsKt(Channels.kt:1)
+at kotlinx.coroutines.flow.FlowKt__ChannelsKt$emitAllImpl$1.invokeSuspend(Unknown Source:14)
+at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:101)
+at android.os.Handler.handleCallback(Handler.java:958)
+at android.os.Handler.dispatchMessage(Handler.java:99)
+at android.os.Looper.loopOnce(Looper.java:205)
+at android.os.Looper.loop(Looper.java:294)
+at android.app.ActivityThread.main(ActivityThread.java:8177)
+at java.lang.reflect.Method.invoke(Native Method)
+at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [StandaloneCoroutine{Cancelling}@69de1d6, Dispatchers.Main.immediate]
+Caused by: java.util.regex.PatternSyntaxException: Syntax error in regexp pattern near index 16
+<tool>\s*(\{.*?})\s*</tool>
+^
+at com.android.icu.util.regex.PatternNative.compileImpl(Native Method)
+at com.android.icu.util.regex.PatternNative.<init>(PatternNative.java:53)
+at com.android.icu.util.regex.PatternNative.create(PatternNative.java:49)
+at java.util.regex.Pattern.compile(Pattern.java:3533)
+at java.util.regex.Pattern.<init>(Pattern.java:1419)
+at java.util.regex.Pattern.compile(Pattern.java:947)
+at kotlin.text.Regex.<init>(Regex.kt:91)
+at com.jarvis.assistant.ai.ToolCallParser.<clinit>(Tools.kt:128)
+... 15 more

@@ -1,4 +1,0 @@
-12-21 13:26:38.184  6526  6552 I TestRunner: started: v1ToV2KeepsData(com.jarvis.assistant.MigrationTest)
-12-21 13:26:38.370   842   842 D NavigationModeController: getCurrentUserContext: contextUser=0 currentUser=0
-12-21 13:26:38.383  6006  6194 I bwir    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
-12-21 13:26:38.412  6526  6552 I TestRunner: finished: v1ToV2KeepsData(com.jarvis.assistant.MigrationTest)
