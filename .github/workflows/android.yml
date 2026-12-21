@@ -2,11 +2,15 @@ name: Android build
 
 on:
   push:
-  pull_request:
+    branches: [main]
+    paths-ignore: ['docs/**', '**.md']
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: android-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -22,40 +26,83 @@ jobs:
           java-version: 17
 
       - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.14.3
 
-      - name: Unit tests (engine, Room via Robolectric)
-        run: ./gradlew --stacktrace testDebugUnitTest
+      - name: Ensure Gradle wrapper jar
+        run: |
+          if [ ! -s gradle/wrapper/gradle-wrapper.jar ]; then
+            gradle wrapper --gradle-version 8.14.3 --distribution-type bin
+            git config user.name "jarvis-ci"; git config user.email "jarvis-ci@users.noreply.github.com"
+            git add gradle/wrapper/gradle-wrapper.jar gradlew gradlew.bat gradle/wrapper/gradle-wrapper.properties
+            git commit -m "Add Gradle wrapper jar [skip ci]" && git push || true
+          fi
+          chmod +x gradlew
+
+      - name: Unit tests
+        run: |
+          mkdir -p ci
+          set -o pipefail
+          ./gradlew --stacktrace testDebugUnitTest 2>&1 | tee ci/unit-tests.log
 
       - name: Build debug and release APKs
-        run: ./gradlew --stacktrace assembleDebug assembleRelease lintDebug
+        run: |
+          set -o pipefail
+          ./gradlew --stacktrace assembleDebug assembleRelease lintDebug 2>&1 | tee ci/assemble.log
 
       - name: Verify APKs
         run: |
-          set -e
+          set -eo pipefail
           BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
           DEBUG=app/build/outputs/apk/debug/app-debug.apk
           test -s "$DEBUG"
-          ls -l app/build/outputs/apk/*/
-          "$BT/aapt2" dump badging "$DEBUG" | head -5
-          "$BT/apksigner" verify --verbose --print-certs "$DEBUG" | head -20
-          unzip -l "$DEBUG" | grep -E "classes.*\.dex|AndroidManifest.xml|resources.arsc"
-          "$BT/zipalign" -c -v 4 "$DEBUG" | tail -1
+          {
+            echo "== APK files"; ls -l app/build/outputs/apk/*/
+            echo "== badging"; "$BT/aapt2" dump badging "$DEBUG" | head -8
+            echo "== permissions"; "$BT/aapt2" dump permissions "$DEBUG"
+            echo "== signature"; "$BT/apksigner" verify --verbose --print-certs "$DEBUG" | head -20
+            echo "== zipalign"; "$BT/zipalign" -c 4 "$DEBUG" && echo "zipalign OK"
+            echo "== contents"; unzip -l "$DEBUG" | grep -E "classes.*\.dex|AndroidManifest.xml|resources.arsc"
+          } 2>&1 | tee ci/verify.log
           mkdir -p dist
           cp "$DEBUG" dist/JARVIS.apk
           (cd dist && zip -q JARVIS-apk.zip JARVIS.apk && sha256sum JARVIS.apk > JARVIS.apk.sha256)
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: jarvis-apk
-          path: dist/
+      - name: Publish prerelease with APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="build-${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" dist/JARVIS.apk dist/JARVIS-apk.zip dist/JARVIS.apk.sha256 \
+            --prerelease --target "$GITHUB_SHA" --title "JARVIS Phase 1 build ${GITHUB_RUN_NUMBER}" \
+            --notes "Debug-signed APK built from ${GITHUB_SHA}. Unit tests passed; APK verified with aapt2, apksigner and zipalign. Emulator results are added by the emulator job."
 
-      - uses: actions/upload-artifact@v4
+      - name: Collect results
         if: always()
-        with:
-          name: reports
-          path: |
-            app/build/reports/
-            app/build/test-results/
+        run: |
+          mkdir -p ci/test-results
+          cp -r app/build/test-results/. ci/test-results/ 2>/dev/null || true
+          cp app/build/reports/lint-results-debug.txt ci/ 2>/dev/null || true
+          python3 - <<'PY' > ci/SUMMARY.txt || true
+          import glob, xml.etree.ElementTree as ET
+          t=f=e=s=0
+          for p in glob.glob('ci/test-results/**/*.xml', recursive=True):
+              r=ET.parse(p).getroot()
+              t+=int(r.get('tests',0)); f+=int(r.get('failures',0)); e+=int(r.get('errors',0)); s+=int(r.get('skipped',0))
+              for tc in r.iter('testcase'):
+                  for bad in list(tc.findall('failure'))+list(tc.findall('error')):
+                      print("FAILED", tc.get('classname'), tc.get('name'), (bad.get('message') or '')[:300])
+          print(f"tests={t} failures={f} errors={e} skipped={s}")
+          PY
+          echo "job_status=${{ job.status }}" >> ci/SUMMARY.txt
+          # Keep only the useful tail of long logs, plus every error line.
+          for f in ci/*.log; do grep -nE "^e: |error:|FAILED|What went wrong|Exception" "$f" | head -200 > "${f%.log}.errors.txt" || true; tail -300 "$f" > "${f%.log}.tail.txt"; rm "$f"; done
+
+      - name: Push results to ci-results branch
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: .github/scripts/publish-results.sh build ci
 
   emulator:
     needs: build
@@ -63,6 +110,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-java@v4
         with:
@@ -70,6 +119,13 @@ jobs:
           java-version: 17
 
       - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.14.3
+
+      - name: Ensure wrapper
+        run: |
+          [ -s gradle/wrapper/gradle-wrapper.jar ] || gradle wrapper --gradle-version 8.14.3 --distribution-type bin
+          chmod +x gradlew
 
       - name: Enable KVM
         run: |
@@ -77,12 +133,12 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
 
-      - uses: actions/download-artifact@v4
-        with:
-          name: jarvis-apk
-          path: dist
+      - name: Download APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download "build-${GITHUB_RUN_NUMBER}" -p JARVIS.apk -D dist
 
-      - name: Install, launch and run instrumented tests on emulator
+      - name: Install, launch and run instrumented tests
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
@@ -91,30 +147,22 @@ jobs:
           profile: pixel_6
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
-          script: |
-            adb install -r dist/JARVIS.apk
-            adb shell pm grant com.jarvis.assistant.debug android.permission.POST_NOTIFICATIONS || true
-            adb shell am start -W -n com.jarvis.assistant.debug/com.jarvis.assistant.MainActivity
-            sleep 8
-            mkdir -p shots
-            adb exec-out screencap -p > shots/01-assistant.png
-            adb shell pidof com.jarvis.assistant.debug
-            adb logcat -d -b crash > shots/crash-log.txt || true
-            ./gradlew --stacktrace connectedDebugAndroidTest -Pandroid.injected.androidTest.leaveApksInstalledAfterRun=true
-            adb shell am start -W -n com.jarvis.assistant.debug/com.jarvis.assistant.MainActivity
-            sleep 6
-            adb exec-out screencap -p > shots/02-after-tests.png
-            adb shell am start -n com.jarvis.assistant.debug/com.jarvis.assistant.MainActivity --es route center && sleep 4 && adb exec-out screencap -p > shots/03-center.png
-            adb shell am start -n com.jarvis.assistant.debug/com.jarvis.assistant.MainActivity --es route schedule && sleep 3 && adb exec-out screencap -p > shots/04-schedule.png
-            adb shell am start -n com.jarvis.assistant.debug/com.jarvis.assistant.MainActivity --es route finance && sleep 3 && adb exec-out screencap -p > shots/05-finance.png
-            adb shell am start -n com.jarvis.assistant.debug/com.jarvis.assistant.MainActivity --es route knowledge && sleep 3 && adb exec-out screencap -p > shots/06-knowledge.png
-            adb shell pidof com.jarvis.assistant.debug
+          script: .github/scripts/emulator.sh
 
-      - uses: actions/upload-artifact@v4
+      - name: Attach screenshots to release
         if: always()
-        with:
-          name: emulator-results
-          path: |
-            shots/
-            app/build/reports/androidTests/
-            app/build/outputs/androidTest-results/
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls emu/ || true
+          gh release upload "build-${GITHUB_RUN_NUMBER}" emu/*.png --clobber || true
+
+      - name: Push results to ci-results branch
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p emu
+          cp -r app/build/outputs/androidTest-results/. emu/androidTest-results/ 2>/dev/null || true
+          echo "job_status=${{ job.status }}" >> emu/SUMMARY.txt
+          .github/scripts/publish-results.sh emulator emu
