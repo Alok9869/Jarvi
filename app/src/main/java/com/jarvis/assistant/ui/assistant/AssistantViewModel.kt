@@ -20,7 +20,10 @@ import com.jarvis.assistant.voice.ListenState
 import com.jarvis.assistant.voice.SpeechController
 import com.jarvis.assistant.voice.TtsController
 import dagger.hilt.android.lifecycle.HiltViewModel
+import android.util.Log
+import com.jarvis.assistant.engine.AssistantReply
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -30,6 +33,8 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import javax.inject.Inject
+
+private const val TAG = "JARVIS"
 
 enum class Phase { IDLE, PROCESSING, SUCCESS, ERROR }
 
@@ -93,19 +98,30 @@ class AssistantViewModel @Inject constructor(
         val text = raw.trim()
         if (text.isEmpty()) return
         viewModelScope.launch {
-            tts.stop()
+            // Only touch the TTS engine if it is talking; on a cold start the engine may still be binding.
+            if (tts.speaking.value) tts.stop()
             phase.value = Phase.PROCESSING
             _statusLine.value = "Processing…"
+            Log.i(TAG, "submit: saving user message")
             chat.add(ChatMessageEntity(fromUser = true, text = text))
-            val categories = finance.categoryNames()
-            val intent = parser.parse(text, context, categories)
-            val reply = executor.execute(intent, context)
+            val result = withTimeoutOrNull(15_000) {
+                val categories = finance.categoryNames()
+                Log.i(TAG, "submit: parsing")
+                val intent = parser.parse(text, context, categories)
+                Log.i(TAG, "submit: executing ${intent::class.simpleName}")
+                intent to executor.execute(intent, context)
+            }
+            val (intent, reply) = result ?: (null to AssistantReply("That took too long to process. Please try again.", Outcome.ERROR))
+            Log.i(TAG, "submit: reply ready (${reply.outcome})")
             delay(250) // let the processing animation register
-            context = ConversationContext(
-                lastIntent = intent,
-                lastUndo = if (intent is AssistantIntent.Undo) null else reply.undo ?: context.lastUndo,
-            )
+            if (intent != null) {
+                context = ConversationContext(
+                    lastIntent = intent,
+                    lastUndo = if (intent is AssistantIntent.Undo) null else reply.undo ?: context.lastUndo,
+                )
+            }
             chat.add(ChatMessageEntity(fromUser = false, text = reply.text, details = reply.details.joinToString("\n"), outcome = reply.outcome.name))
+            Log.i(TAG, "submit: reply saved")
             val s = settings.value
             if (s.speakReplies) tts.speak(reply.text, s.speechLanguage, s.speechRate, s.speechPitch, s.voiceName)
             reply.navigateTo?.let { _navigation.tryEmit(it) }

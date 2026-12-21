@@ -31,4 +31,5 @@ adb exec-out screencap -p > emu/20-assistant-after.png
 adb logcat -d -b crash > emu/crash-final.txt
 adb logcat -d -t 400 '*:E' > emu/errors-logcat.txt
 adb logcat -d -s JARVIS_TREE:* > emu/failure-screen-tree.txt
+adb logcat -d -s JARVIS:* TextToSpeech:* > emu/jarvis-steps.txt
 exit $STATUS
