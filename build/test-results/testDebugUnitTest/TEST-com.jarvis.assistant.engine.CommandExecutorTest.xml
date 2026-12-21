@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.assistant.engine.CommandExecutorTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-21T07:48:23.680Z" hostname="runnervmee2he" time="0.151">
+  <properties/>
+  <testcase name="undoRemovesLastExpense" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.071"/>
+  <testcase name="pastReminderRejected" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.004"/>
+  <testcase name="completeTaskByVoice" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.004"/>
+  <testcase name="unavailableSectionIsHonest" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.004"/>
+  <testcase name="reminderFlowAndSchedule" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.034"/>
+  <testcase name="expenseAndBudgetMath" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.024"/>
+  <testcase name="morningBriefingUsesRealData" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
