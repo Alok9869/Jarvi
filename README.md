@@ -6,7 +6,7 @@ This is the **Phase 1** build: the assistant, Command Center, Schedule, Finance,
 
 ## Install the APK
 
-1. Download `JARVIS.apk` from the latest successful **Android build** run (Actions → run → *jarvis-apk* artifact) or from the release you were sent.
+1. Download `JARVIS.apk` from the latest release: https://github.com/Alok9869/Jarvi/releases
 2. On the phone, allow installing from your browser/file manager when Android asks.
 3. Open JARVIS. On first use, allow the microphone (for voice) and notifications (for reminders). In **Settings → Reminders & permissions**, tap *Fix* next to *Exact alarms* so reminders fire on time.
 
