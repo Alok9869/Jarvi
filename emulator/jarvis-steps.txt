@@ -1,55 +1,58 @@
 --------- beginning of main
-12-21 11:18:39.191  3251  3251 I TextToSpeech: Sucessfully bound to com.google.android.tts
-12-21 11:18:39.557  3251  3296 I TextToSpeech: Connected to TTS engine
-12-21 11:18:39.566  3251  3541 I TextToSpeech: Setting up the connection to TTS engine...
-12-21 11:21:46.875  6086  6086 I TextToSpeech: Sucessfully bound to com.google.android.tts
-12-21 11:21:46.881  6086  6097 I TextToSpeech: Connected to TTS engine
-12-21 11:21:46.988  6086  6127 I TextToSpeech: Setting up the connection to TTS engine...
-12-21 11:21:50.316  6086  6086 I JARVIS  : submit: saving user message
-12-21 11:21:50.464  6086  6086 I JARVIS  : submit: parsing
-12-21 11:21:50.469  6086  6086 I JARVIS  : submit: executing LogHealth
-12-21 11:21:50.588  6086  6086 I JARVIS  : submit: reply ready (SUCCESS)
-12-21 11:21:51.083  6086  6086 I JARVIS  : submit: reply saved
-12-21 11:21:53.098  6086  6086 I JARVIS  : submit: saving user message
-12-21 11:21:53.393  6086  6086 I JARVIS  : submit: parsing
-12-21 11:21:53.396  6086  6086 I JARVIS  : submit: executing AddLearning
-12-21 11:21:53.461  6086  6086 I JARVIS  : submit: reply ready (SUCCESS)
-12-21 11:21:53.722  6086  6086 I JARVIS  : submit: reply saved
-12-21 11:21:54.878  6086  6086 I JARVIS  : submit: saving user message
-12-21 11:21:55.069  6086  6086 I JARVIS  : submit: parsing
-12-21 11:21:55.073  6086  6086 I JARVIS  : submit: executing LogFuel
-12-21 11:21:55.268  6086  6086 I JARVIS  : submit: reply ready (SUCCESS)
-12-21 11:21:55.520  6086  6086 I JARVIS  : submit: reply saved
-12-21 11:21:57.068  6086  6086 I JARVIS  : submit: saving user message
-12-21 11:21:57.335  6086  6086 I JARVIS  : submit: parsing
-12-21 11:21:57.340  6086  6086 I JARVIS  : submit: executing StartFocus
-12-21 11:21:57.647  6086  6086 I JARVIS  : submit: reply ready (SUCCESS)
-12-21 11:21:57.901  6086  6086 I JARVIS  : submit: reply saved
-12-21 11:21:58.964  6086  6086 I JARVIS  : submit: saving user message
-12-21 11:21:59.146  6086  6086 I JARVIS  : submit: parsing
-12-21 11:21:59.152  6086  6086 I JARVIS  : submit: executing StopFocus
-12-21 11:21:59.415  6086  6086 I JARVIS  : submit: reply ready (SUCCESS)
-12-21 11:21:59.670  6086  6086 I JARVIS  : submit: reply saved
-12-21 11:22:04.769  6086  6086 I JARVIS  : submit: saving user message
-12-21 11:22:04.954  6086  6086 I JARVIS  : submit: parsing
-12-21 11:22:04.958  6086  6086 I JARVIS  : submit: executing OpenSection
-12-21 11:22:04.958  6086  6086 I JARVIS  : submit: reply ready (INFO)
-12-21 11:22:05.213  6086  6086 I JARVIS  : submit: reply saved
-12-21 11:22:10.747  6086  6086 I JARVIS  : submit: saving user message
-12-21 11:22:10.814  6086  6086 I JARVIS  : submit: parsing
-12-21 11:22:10.863  6086  6086 I JARVIS  : submit: executing AddExpense
-12-21 11:22:10.912  6086  6086 I JARVIS  : submit: reply ready (SUCCESS)
-12-21 11:22:11.164  6086  6086 I JARVIS  : submit: reply saved
-12-21 11:22:24.306  6086  6086 I JARVIS  : submit: saving user message
-12-21 11:22:24.471  6086  6086 I JARVIS  : submit: parsing
-12-21 11:22:24.474  6086  6086 I JARVIS  : submit: executing AddReminder
-12-21 11:22:24.474  6086  6086 I JARVIS  : submit: reply ready (INFO)
-12-21 11:22:24.725  6086  6086 I JARVIS  : submit: reply saved
-12-21 11:22:25.615  6086  6086 I JARVIS  : submit: saving user message
-12-21 11:22:25.621  6086  6086 I JARVIS  : submit: parsing
-12-21 11:22:25.622  6086  6086 I JARVIS  : submit: executing AddReminder
-12-21 11:22:25.683  6086  6086 I JARVIS  : submit: reply ready (SUCCESS)
-12-21 11:22:25.934  6086  6086 I JARVIS  : submit: reply saved
-12-21 11:22:30.017  6450  6450 I TextToSpeech: Sucessfully bound to com.google.android.tts
-12-21 11:22:30.026  6450  6463 I TextToSpeech: Connected to TTS engine
-12-21 11:22:30.030  6450  6483 I TextToSpeech: Setting up the connection to TTS engine...
+12-21 11:27:31.041  1610  2785 I TextToSpeech: Connected to TTS engine
+12-21 11:27:31.333  1610  3340 I TextToSpeech: Setting up the connection to TTS engine...
+12-21 11:27:33.911  3327  3327 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-21 11:27:33.926  1610  3574 I TextToSpeech: Disconnected from TTS engine
+12-21 11:27:34.196  3327  3407 I TextToSpeech: Connected to TTS engine
+12-21 11:27:34.425  3327  3590 I TextToSpeech: Setting up the connection to TTS engine...
+12-21 11:28:47.579  5051  5051 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-21 11:28:47.750  5051  5068 I TextToSpeech: Connected to TTS engine
+12-21 11:28:47.768  5051  5266 I TextToSpeech: Setting up the connection to TTS engine...
+12-21 11:28:51.718  5051  5051 I JARVIS  : submit: saving user message
+12-21 11:28:52.371  5051  5051 I JARVIS  : submit: parsing
+12-21 11:28:52.381  5051  5051 I JARVIS  : submit: executing LogHealth
+12-21 11:28:52.442  5051  5051 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 11:28:52.822  5051  5051 I JARVIS  : submit: reply saved
+12-21 11:28:55.007  5051  5051 I JARVIS  : submit: saving user message
+12-21 11:28:55.414  5051  5051 I JARVIS  : submit: parsing
+12-21 11:28:55.420  5051  5051 I JARVIS  : submit: executing AddLearning
+12-21 11:28:55.594  5051  5051 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 11:28:55.863  5051  5051 I JARVIS  : submit: reply saved
+12-21 11:28:56.785  5051  5051 I JARVIS  : submit: saving user message
+12-21 11:28:57.132  5051  5051 I JARVIS  : submit: parsing
+12-21 11:28:57.139  5051  5051 I JARVIS  : submit: executing LogFuel
+12-21 11:28:57.369  5051  5051 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 11:28:57.622  5051  5051 I JARVIS  : submit: reply saved
+12-21 11:28:58.438  5051  5051 I JARVIS  : submit: saving user message
+12-21 11:28:58.443  5051  5051 I JARVIS  : submit: parsing
+12-21 11:28:58.445  5051  5051 I JARVIS  : submit: executing StartFocus
+12-21 11:28:58.546  5051  5051 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 11:28:58.796  5051  5051 I JARVIS  : submit: reply saved
+12-21 11:29:00.333  5051  5051 I JARVIS  : submit: saving user message
+12-21 11:29:00.715  5051  5051 I JARVIS  : submit: parsing
+12-21 11:29:00.716  5051  5051 I JARVIS  : submit: executing StopFocus
+12-21 11:29:00.981  5051  5051 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 11:29:01.231  5051  5051 I JARVIS  : submit: reply saved
+12-21 11:29:04.752  5051  5051 I JARVIS  : submit: saving user message
+12-21 11:29:04.961  5051  5051 I JARVIS  : submit: parsing
+12-21 11:29:04.964  5051  5051 I JARVIS  : submit: executing OpenSection
+12-21 11:29:04.968  5051  5051 I JARVIS  : submit: reply ready (INFO)
+12-21 11:29:05.220  5051  5051 I JARVIS  : submit: reply saved
+12-21 11:29:10.318  5051  5051 I JARVIS  : submit: saving user message
+12-21 11:29:10.494  5051  5051 I JARVIS  : submit: parsing
+12-21 11:29:10.497  5051  5051 I JARVIS  : submit: executing AddExpense
+12-21 11:29:10.519  5051  5051 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 11:29:10.772  5051  5051 I JARVIS  : submit: reply saved
+12-21 11:29:15.209  5051  5051 I JARVIS  : submit: saving user message
+12-21 11:29:15.365  5051  5051 I JARVIS  : submit: parsing
+12-21 11:29:15.367  5051  5051 I JARVIS  : submit: executing AddReminder
+12-21 11:29:15.367  5051  5051 I JARVIS  : submit: reply ready (INFO)
+12-21 11:29:15.619  5051  5051 I JARVIS  : submit: reply saved
+12-21 11:29:16.264  5051  5051 I JARVIS  : submit: saving user message
+12-21 11:29:16.343  5051  5051 I JARVIS  : submit: parsing
+12-21 11:29:16.346  5051  5051 I JARVIS  : submit: executing AddReminder
+12-21 11:29:16.392  5051  5051 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 11:29:16.645  5051  5051 I JARVIS  : submit: reply saved
+12-21 11:29:21.384  6213  6213 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-21 11:29:21.390  6213  6226 I TextToSpeech: Connected to TTS engine
+12-21 11:29:21.450  6213  6295 I TextToSpeech: Setting up the connection to TTS engine...

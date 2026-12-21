@@ -1,105 +1,100 @@
---------- beginning of system
-12-21 11:22:30.867   522  3387 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
 --------- beginning of main
-12-21 11:22:31.229  6450  6484 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[MainActivity]#0) as ready
-12-21 11:22:31.230  6450  6484 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[MainActivity]#1) as ready
-12-21 11:22:44.157  1748  1748 E A       : onError
-12-21 11:22:44.157  1748  1748 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
-12-21 11:22:44.157  1748  1748 E A       : 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:3)
-12-21 11:22:44.157  1748  1748 E A       : 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
-12-21 11:22:44.157  1748  1748 E A       : 	at com.google.cd.g.a.f.e(PG:2)
-12-21 11:22:44.157  1748  1748 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
-12-21 11:22:44.157  1748  1748 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
-12-21 11:22:44.157  1748  1748 E A       : 	at com.google.android.apps.gsa.s3.o.e(PG:14)
-12-21 11:22:44.157  1748  1748 E A       : 	at com.google.android.apps.gsa.s3.p.run(PG:1)
-12-21 11:22:44.157  1748  1748 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
-12-21 11:22:44.157  1748  1748 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-21 11:22:44.157  1748  1748 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
-12-21 11:22:44.157  1748  1748 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
-12-21 11:22:44.157  1748  1748 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
-12-21 11:22:44.157  1748  1748 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-21 11:22:44.157  1748  1748 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-21 11:22:44.157  1748  1748 E A       : 	at java.lang.Thread.run(Thread.java:1012)
-12-21 11:22:44.157  1748  1748 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
-12-21 11:22:44.157  1748  1748 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
-12-21 11:22:44.157  1748  1748 E A       : 	... 15 more
-12-21 11:22:44.157  1748  1748 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
-12-21 11:22:44.157  1748  1748 E A       : 	at com.google.android.apps.gsa.assistant.shared.n.h.a(PG:5)
-12-21 11:22:44.157  1748  1748 E A       : 	at com.google.android.apps.gsa.s3.producers.j.hE(PG:2)
-12-21 11:22:44.157  1748  1748 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:16)
-12-21 11:22:44.157  1748  1748 E A       : 	... 12 more
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: Exception in upload method
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bu.cancel(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:17)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.c(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.r.a(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.cd.g.a.f.e(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.e(PG:14)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.p.run(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:1012)
-12-21 11:22:44.159  1748  2542 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
-12-21 11:22:44.508   522   542 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
-12-21 11:22:48.743   522   542 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
-12-21 11:22:52.995   522   542 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
-12-21 11:22:57.271   522   542 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
-12-21 11:23:01.536   522   542 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
-12-21 11:23:05.800   522   542 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-21 11:29:33.219   520   558 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-21 11:29:33.219   520   558 E system_server: No package ID 7f found for resource ID 0x7f150560.
+--------- beginning of system
+12-21 11:29:35.088   520   552 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-21 11:29:39.326   520   552 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-21 11:29:43.048  1715  1715 E A       : onError
+12-21 11:29:43.048  1715  1715 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-21 11:29:43.048  1715  1715 E A       : 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:3)
+12-21 11:29:43.048  1715  1715 E A       : 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-21 11:29:43.048  1715  1715 E A       : 	at com.google.cd.g.a.f.e(PG:2)
+12-21 11:29:43.048  1715  1715 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-21 11:29:43.048  1715  1715 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-21 11:29:43.048  1715  1715 E A       : 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-21 11:29:43.048  1715  1715 E A       : 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-21 11:29:43.048  1715  1715 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-21 11:29:43.048  1715  1715 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-21 11:29:43.048  1715  1715 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-21 11:29:43.048  1715  1715 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-21 11:29:43.048  1715  1715 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-21 11:29:43.048  1715  1715 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-21 11:29:43.048  1715  1715 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-21 11:29:43.048  1715  1715 E A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-21 11:29:43.048  1715  1715 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-21 11:29:43.048  1715  1715 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-21 11:29:43.048  1715  1715 E A       : 	... 15 more
+12-21 11:29:43.048  1715  1715 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-21 11:29:43.048  1715  1715 E A       : 	at com.google.android.apps.gsa.assistant.shared.n.h.a(PG:5)
+12-21 11:29:43.048  1715  1715 E A       : 	at com.google.android.apps.gsa.s3.producers.j.hE(PG:2)
+12-21 11:29:43.048  1715  1715 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:16)
+12-21 11:29:43.048  1715  1715 E A       : 	... 12 more
+12-21 11:29:43.570   520   552 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-21 11:29:44.239  1715  1715 E A       : Task 255 failed or timed out. Client 7544447618987876 disconnecting from SearchService!
+12-21 11:29:44.239  1715  1715 E A       : java.util.concurrent.CancellationException: Task was cancelled.
+12-21 11:29:44.239  1715  1715 E A       : 	at com.google.common.util.concurrent.d.s(PG:3)
+12-21 11:29:44.239  1715  1715 E A       : 	at com.google.common.util.concurrent.d.get(PG:4)
+12-21 11:29:44.239  1715  1715 E A       : 	at com.google.common.util.concurrent.eb.a(PG:1)
+12-21 11:29:44.239  1715  1715 E A       : 	at com.google.common.util.concurrent.ci.r(PG:2)
+12-21 11:29:44.239  1715  1715 E A       : 	at com.google.common.util.concurrent.cb.run(PG:4)
+12-21 11:29:44.239  1715  1715 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.ba.run(PG:1)
+12-21 11:29:44.239  1715  1715 E A       : 	at android.os.Handler.handleCallback(Handler.java:958)
+12-21 11:29:44.239  1715  1715 E A       : 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-21 11:29:44.239  1715  1715 E A       : 	at android.os.Looper.loopOnce(Looper.java:205)
+12-21 11:29:44.239  1715  1715 E A       : 	at android.os.Looper.loop(Looper.java:294)
+12-21 11:29:44.239  1715  1715 E A       : 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-21 11:29:44.239  1715  1715 E A       : 	at java.lang.reflect.Method.invoke(Native Method)
+12-21 11:29:44.239  1715  1715 E A       : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-21 11:29:44.239  1715  1715 E A       : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: PERIODIC background task MDD_CELLULAR_CHARGING_TASK was cancelled.
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: java.util.concurrent.CancellationException: Task was cancelled.
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.s(PG:3)
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.get(PG:4)
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.eb.a(PG:1)
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.ci.r(PG:2)
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.cb.run(PG:4)
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.ae.run(PG:1)
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.i.run(PG:2)
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.p.run(PG:4)
+12-21 11:29:44.240  1715  2378 E BgTaskExecutorImpl: 	at java.lang.Thread.run(Thread.java:1012)
+12-21 11:29:44.705  1715  2380 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797852462374
+12-21 11:29:44.716  1715  5082 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797852462373
+12-21 11:29:44.739  1715  2335 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797852462368
+12-21 11:29:47.814   520   552 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-21 11:29:48.659  1715  1715 E A       : Task 255 failed or timed out. Client 7544447618987896 disconnecting from SearchService!
+12-21 11:29:48.659  1715  1715 E A       : java.util.concurrent.CancellationException: Task was cancelled.
+12-21 11:29:48.659  1715  1715 E A       : 	at com.google.common.util.concurrent.d.s(PG:3)
+12-21 11:29:48.659  1715  1715 E A       : 	at com.google.common.util.concurrent.d.get(PG:4)
+12-21 11:29:48.659  1715  1715 E A       : 	at com.google.common.util.concurrent.eb.a(PG:1)
+12-21 11:29:48.659  1715  1715 E A       : 	at com.google.common.util.concurrent.ci.r(PG:2)
+12-21 11:29:48.659  1715  1715 E A       : 	at com.google.common.util.concurrent.cb.run(PG:4)
+12-21 11:29:48.659  1715  1715 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.ba.run(PG:1)
+12-21 11:29:48.659  1715  1715 E A       : 	at android.os.Handler.handleCallback(Handler.java:958)
+12-21 11:29:48.659  1715  1715 E A       : 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-21 11:29:48.659  1715  1715 E A       : 	at android.os.Looper.loopOnce(Looper.java:205)
+12-21 11:29:48.659  1715  1715 E A       : 	at android.os.Looper.loop(Looper.java:294)
+12-21 11:29:48.659  1715  1715 E A       : 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-21 11:29:48.659  1715  1715 E A       : 	at java.lang.reflect.Method.invoke(Native Method)
+12-21 11:29:48.659  1715  1715 E A       : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-21 11:29:48.659  1715  1715 E A       : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: PERIODIC background task MDD_WIFI_CHARGING_TASK was cancelled.
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: java.util.concurrent.CancellationException: Task was cancelled.
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.s(PG:3)
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.get(PG:4)
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.eb.a(PG:1)
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.ci.r(PG:2)
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.cb.run(PG:4)
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.ae.run(PG:1)
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.i.run(PG:2)
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.p.run(PG:4)
+12-21 11:29:48.661  1715  2339 E BgTaskExecutorImpl: 	at java.lang.Thread.run(Thread.java:1012)
+12-21 11:29:52.054   520   552 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-21 11:29:56.319   520   552 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.

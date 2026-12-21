@@ -1,5 +1,5 @@
 # proto-message: google.testing.platform.proto.api.core.TestSuiteResult
-# 2026-12-21T11:22:28.091641722Z:
+# 2026-12-21T11:29:19.016347872Z:
 test_suite_meta_data {
   scheduled_test_case_count: 5
   device {
@@ -7,19 +7,19 @@ test_suite_meta_data {
     friendly_name: "primary"
   }
 }
-test_status: FAILED
+test_status: PASSED
 test_result {
   test_case {
     test_class: "MigrationTest"
     test_package: "com.jarvis.assistant"
     test_method: "v1ToV2KeepsData"
     start_time {
-      seconds: 1797852106
-      nanos: 298000000
+      seconds: 1797852526
+      nanos: 76000000
     }
     end_time {
-      seconds: 1797852106
-      nanos: 389000000
+      seconds: 1797852526
+      nanos: 502000000
     }
     device {
       id: "emulator-5554"
@@ -70,12 +70,12 @@ test_result {
     test_package: "com.jarvis.assistant"
     test_method: "phase2VoiceCommands"
     start_time {
-      seconds: 1797852106
-      nanos: 405000000
+      seconds: 1797852526
+      nanos: 516000000
     }
     end_time {
-      seconds: 1797852122
-      nanos: 250000000
+      seconds: 1797852542
+      nanos: 849000000
     }
     device {
       id: "emulator-5554"
@@ -126,12 +126,12 @@ test_result {
     test_package: "com.jarvis.assistant"
     test_method: "developerJsonFormatter"
     start_time {
-      seconds: 1797852122
-      nanos: 328000000
+      seconds: 1797852542
+      nanos: 876000000
     }
     end_time {
-      seconds: 1797852129
-      nanos: 129000000
+      seconds: 1797852548
+      nanos: 576000000
     }
     device {
       id: "emulator-5554"
@@ -182,24 +182,19 @@ test_result {
     test_package: "com.jarvis.assistant"
     test_method: "typedExpenseCommandIsRecorded"
     start_time {
-      seconds: 1797852129
-      nanos: 133000000
+      seconds: 1797852548
+      nanos: 578000000
     }
     end_time {
-      seconds: 1797852142
-      nanos: 854000000
+      seconds: 1797852553
+      nanos: 774000000
     }
     device {
       id: "emulator-5554"
       friendly_name: "primary"
     }
   }
-  test_status: FAILED
-  error {
-    error_message: "androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains \'\342\202\271321\' (ignoreCase: false) as substring)) still not satisfied after 10000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)\nat com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded(SmokeTest.kt:31)\n"
-    error_type: "androidx.compose.ui.test.ComposeTimeoutException"
-    stack_trace: "androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains \'\342\202\271321\' (ignoreCase: false) as substring)) still not satisfied after 10000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)\nat com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded(SmokeTest.kt:31)\n"
-  }
+  test_status: PASSED
   output_artifact {
     label {
       label: "logcat"
@@ -243,12 +238,12 @@ test_result {
     test_package: "com.jarvis.assistant"
     test_method: "reminderNeedsTimeThenIsScheduled"
     start_time {
-      seconds: 1797852142
-      nanos: 888000000
+      seconds: 1797852553
+      nanos: 802000000
     }
     end_time {
-      seconds: 1797852147
-      nanos: 34000000
+      seconds: 1797852558
+      nanos: 502000000
     }
     device {
       id: "emulator-5554"

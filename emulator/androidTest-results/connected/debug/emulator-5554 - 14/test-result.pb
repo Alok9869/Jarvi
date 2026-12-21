@@ -1,8 +1,8 @@
 
 
-emulator-5554primaryî
-l
-MigrationTestcom.jarvis.assistantv1ToV2KeepsData2Ê—¤Ù€½Œ:Ê—¤ÙÀÖ¾¹B
+emulator-5554primaryí
+k
+MigrationTestcom.jarvis.assistantv1ToV2KeepsData2îš¤Ù€Ö$:îš¤Ù€Ó¯ïB
 emulator-5554primary"½
 
 logcatandroid§
@@ -15,9 +15,9 @@ u/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/d
 n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"’
 
 device-info.cpuinfoandroidp
-n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoí
-k
-	SmokeTestcom.jarvis.assistantphase2VoiceCommands2Ê—¤ÙÀÁ:Ú—¤Ù€åšwB
+n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoî
+l
+	SmokeTestcom.jarvis.assistantphase2VoiceCommands2îš¤Ù€’†ö:şš¤ÙÀìê”B
 emulator-5554primary"½
 
 logcatandroid§
@@ -30,9 +30,9 @@ u/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/d
 n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"’
 
 device-info.cpuinfoandroidp
-n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoó
-n
-	SmokeTestcom.jarvis.assistantdeveloperJsonFormatter2Ú—¤Ù€Ä³œ:á—¤ÙÀÄÁ=B
+n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoô
+o
+	SmokeTestcom.jarvis.assistantdeveloperJsonFormatter2şš¤Ù€æÚ¡:„›¤Ù€ Ô’B
 emulator-5554primary"À
 
 logcatandroidª
@@ -45,22 +45,10 @@ u/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/d
 n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"’
 
 device-info.cpuinfoandroidp
-n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo
-u
-	SmokeTestcom.jarvis.assistanttypedExpenseCommandIsRecorded2á—¤ÙÀÖµ?:î—¤Ù€ƒœ—B
-emulator-5554primaryŠ
-
-éandroidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'â‚¹321' (ignoreCase: false) as substring)) still not satisfied after 10000 ms
-at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
-at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
-at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
-at com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded(SmokeTest.kt:31)
-0androidx.compose.ui.test.ComposeTimeoutExceptionéandroidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'â‚¹321' (ignoreCase: false) as substring)) still not satisfied after 10000 ms
-at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
-at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
-at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
-at com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded(SmokeTest.kt:31)
-"Ç
+n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo‚
+v
+	SmokeTestcom.jarvis.assistanttypedExpenseCommandIsRecorded2„›¤Ù€©Î“:‰›¤Ù€›‰ñB
+emulator-5554primary"Ç
 
 logcatandroid±
 ®/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.jarvis.assistant.SmokeTest-typedExpenseCommandIsRecorded.txt"‘
@@ -72,9 +60,9 @@ u/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/d
 n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"’
 
 device-info.cpuinfoandroidp
-n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo‡
-x
-	SmokeTestcom.jarvis.assistant reminderNeedsTimeThenIsScheduled2î—¤Ù€œ·§:ó—¤Ù€™›B
+n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoˆ
+y
+	SmokeTestcom.jarvis.assistant reminderNeedsTimeThenIsScheduled2‰›¤Ù€™¶ş:›¤Ù€Ó¯ïB
 emulator-5554primary"Ê
 
 logcatandroid´

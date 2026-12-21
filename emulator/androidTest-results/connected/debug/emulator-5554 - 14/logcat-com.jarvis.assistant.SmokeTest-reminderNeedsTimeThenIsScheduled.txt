@@ -1,324 +1,657 @@
-12-21 11:22:22.685  6086  6106 I TestRunner: started: reminderNeedsTimeThenIsScheduled(com.jarvis.assistant.SmokeTest)
-12-21 11:22:22.697  6086  6106 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@fbc606b]
-12-21 11:22:22.714  6086  6106 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
-12-21 11:22:22.741   826   881 D SplashScreenView: Build android.window.SplashScreenView{e82c59a V.E...... ......ID 0,0-0,0}
-12-21 11:22:22.741   826   881 D SplashScreenView: Icon: view: null drawable: null size: 0
-12-21 11:22:22.741   826   881 D SplashScreenView: Branding: view: android.view.View{4ff3ecb G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
-12-21 11:22:22.780   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
-12-21 11:22:22.825  6086  6086 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@c20493f in: PRE_ON_CREATE
-12-21 11:22:22.825  6086  6086 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
-12-21 11:22:22.889  6086  6086 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@c20493f in: CREATED
-12-21 11:22:22.890  6086  6086 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.jarvis.assistant.MainActivity@c20493f
-12-21 11:22:22.891  6086  6086 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@c20493f in: STARTED
-12-21 11:22:22.891  6086  6086 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.jarvis.assistant.MainActivity@c20493f
-12-21 11:22:22.941  6086  6086 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@c20493f in: RESUMED
-12-21 11:22:22.941  6086  6086 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.jarvis.assistant.MainActivity@c20493f
-12-21 11:22:23.097  6086  6086 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
-12-21 11:22:23.206  1091  1091 W FrameTracker: Missed App frame:UNKNOWN: 74, 28446, 0, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
-12-21 11:22:23.206  1091  1091 W FrameTracker: Missed SF frame:UNKNOWN: 74, 28446, 0, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
-12-21 11:22:23.206  1091  1091 W FrameTracker: Missing HWUI jank callback for vsyncId: 28446, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
-12-21 11:22:23.206  1091  1091 W FrameTracker: Missing SF jank callback for vsyncId: 28501, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
-12-21 11:22:23.206  1091  1091 W FrameTracker: Missed App frame:UNKNOWN: 10, 28644, 80249200, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
-12-21 11:22:23.206  1091  1091 W FrameTracker: Missed SF frame:UNKNOWN: 10, 28644, 80249200, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
-12-21 11:22:23.206  1091  1091 W FrameTracker: Missing SF jank callback for vsyncId: 28658, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
-12-21 11:22:23.230  1091  1105 W System  : A resource failed to call release.
-12-21 11:22:23.230  1091  1105 W System  : A resource failed to call release.
-12-21 11:22:23.230  1091  1105 W System  : A resource failed to call release.
-12-21 11:22:23.230  1091  1105 W System  : A resource failed to call release.
-12-21 11:22:23.230  1091  1105 W System  : A resource failed to call release.
-12-21 11:22:23.230  1091  1105 W System  : A resource failed to call release.
-12-21 11:22:23.237   522  2232 D ConnectivityService: requestNetwork for uid/pid:10192/6086 activeRequest: null callbackRequest: 165 [NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
-12-21 11:22:23.238   522   759 D ConnectivityService: NetReassign [166 : null → 101] [c 0] [a 1] [i 0]
-12-21 11:22:23.238   522   752 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]
-12-21 11:22:23.238   522   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]
-12-21 11:22:23.238   522   752 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]
-12-21 11:22:23.238   522   752 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]
-12-21 11:22:23.308   395  6355 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
-12-21 11:22:23.312   395  6355 D audioserver: FGS Logger Transaction failed
-12-21 11:22:23.312   395  6355 D audioserver: -129
-12-21 11:22:23.420   522   539 W ziparchive: Unable to open '/data/app/~~0KtEl9PwXMOSwQI-2Gl0lw==/com.jarvis.assistant.debug-eUth025WqKgqH20SZRyrvQ==/base.dm': No such file or directory
-12-21 11:22:23.423   522   539 I ActivityTaskManager: Displayed com.jarvis.assistant.debug/com.jarvis.assistant.MainActivity for user 0: +703ms
-12-21 11:22:23.435  1091  2330 D OneSearchSuggestProvider: Shut down the binder channel
-12-21 11:22:23.435  6086  6106 W SurfaceComposerClient: Sync transaction timed out waiting for commit callback.
-12-21 11:22:23.453  1091  4118 I IPCThreadState: oneway function results for code 2 on binder at 0x73f0509a67c0 will be dropped but finished with status UNKNOWN_TRANSACTION
-12-21 11:22:23.453  1091  1131 I ImeTracker: com.google.android.apps.nexuslauncher:274f1956: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
-12-21 11:22:23.454  1748  3494 I PBSessionCacheImpl: Deleted sessionId[7689583153318840] from persistence.
-12-21 11:22:23.456   522  2221 I ImeTracker: com.google.android.apps.nexuslauncher:274f1956: onCancelled at PHASE_SERVER_SHOULD_HIDE
-12-21 11:22:23.468   826   879 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@ed0a554
-12-21 11:22:23.468   522  2221 W InputManager-JNI: Input channel object '51dffda Splash Screen com.jarvis.assistant.debug (client)' was disposed without first being removed with the input manager!
-12-21 11:22:23.481  1748  2642 W SearchServiceCore: Abort, client detached.
-12-21 11:22:23.489   395   495 D AudioFlinger: mixer(0x7bda85fa0930) throttle end: throttle time(74)
-12-21 11:22:23.603   522  2036 I ImeTracker: com.jarvis.assistant.debug:3b06c3d9: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-12-21 11:22:23.603   522  2036 I ImeTracker: com.jarvis.assistant.debug:3b06c3d9: onCancelled at PHASE_SERVER_SHOULD_HIDE
-12-21 11:22:23.605  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
-12-21 11:22:23.607  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
-12-21 11:22:23.607  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=0 fieldName=null extras=null}, false)
-12-21 11:22:23.608  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
-12-21 11:22:23.608  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
-12-21 11:22:23.708   395   495 D AudioFlinger: mixer(0x7bda85fa0930) throttle end: throttle time(21)
-12-21 11:22:23.768  6086  6086 I ImeTracker: com.jarvis.assistant.debug:74c90fb5: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
-12-21 11:22:23.768  6086  6086 D InsetsController: show(ime(), fromIme=false)
-12-21 11:22:23.769  6086  6086 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{e2dde0e VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
-12-21 11:22:23.770  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
-12-21 11:22:23.770  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
-12-21 11:22:23.770  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, false)
-12-21 11:22:23.770  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
-12-21 11:22:23.776  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
-12-21 11:22:23.777  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
-12-21 11:22:23.777  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
-12-21 11:22:23.778  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
-12-21 11:22:23.778  1494  1494 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
-12-21 11:22:23.792  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
-12-21 11:22:23.793  1494  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
-12-21 11:22:23.795  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
-12-21 11:22:23.795  1494  1494 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
-12-21 11:22:23.870  6086  6086 I ImeTracker: com.jarvis.assistant.debug:d79ae694: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
-12-21 11:22:23.870  6086  6086 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{e2dde0e VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
-12-21 11:22:23.881  1494  1494 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
-12-21 11:22:23.882  1494  1494 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
-12-21 11:22:23.883  1494  1494 I Delight5Facilitator: Delight5Facilitator.initializeForIme():777 initializeForIme() : Locale = [en_US], layout = qwerty
-12-21 11:22:23.883  1494  1494 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
-12-21 11:22:23.883  1494  1494 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
-12-21 11:22:23.883  1494  1494 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1003 inline flag updated to:false
-12-21 11:22:23.885  1494  6159 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():205 maybeScheduleAutoPackDownloadForFallback()
-12-21 11:22:23.885  1494  6159 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():195 maybeScheduleAutoPackDownload() for language tag en-US
-12-21 11:22:23.886  1494  1494 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
-12-21 11:22:23.889  1494  1494 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
-12-21 11:22:23.890  1494  1494 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
-12-21 11:22:23.890  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_OPTIONAL
-12-21 11:22:23.890  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
-12-21 11:22:23.890  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
-12-21 11:22:23.890  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
-12-21 11:22:23.890  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
-12-21 11:22:23.890  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
-12-21 11:22:23.891  1494  1494 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
-12-21 11:22:23.891  1494  1494 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
-12-21 11:22:23.892  1494  1494 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
-12-21 11:22:23.892  1494  1494 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
-12-21 11:22:23.893  1494  1494 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
-12-21 11:22:23.893  1494  1494 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
-12-21 11:22:23.893  1494  1494 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
-12-21 11:22:23.894  1494  1494 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
-12-21 11:22:23.894  1494  1494 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
-12-21 11:22:23.894  1494  1494 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
-12-21 11:22:23.949  5673  5673 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:23.949  5673  5673 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:23.958  5673  5673 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:23.986  1494  1494 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
-12-21 11:22:23.990  1494  2435 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
-12-21 11:22:23.993  6086  6086 D InsetsController: show(ime(), fromIme=true)
-12-21 11:22:24.006  5673  5673 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:24.007  5673  5673 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:24.011  5673  5673 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:24.016  6086  6086 D InsetsController: show(ime(), fromIme=true)
-12-21 11:22:24.017  6086  6086 I ImeTracker: com.jarvis.assistant.debug:d79ae694: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-21 11:22:24.098  6086  6086 I ImeTracker: com.jarvis.assistant.debug:74c90fb5: onShown
-12-21 11:22:24.132  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_MANDATORY_WITH_ANIMATION
-12-21 11:22:24.133  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
-12-21 11:22:24.298   826   895 D EGL_emulation: app_time_stats: avg=1023.52ms min=388.07ms max=1658.97ms count=2
-12-21 11:22:24.306  6086  6086 I JARVIS  : submit: saving user message
-12-21 11:22:24.322  1494  1494 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
-12-21 11:22:24.341   395   495 D AudioFlinger: mixer(0x7bda85fa0930) throttle end: throttle time(25)
-12-21 11:22:24.341   522   913 I ImeTracker: com.jarvis.assistant.debug:eddfa6bd: onRequestShow at ORIGIN_SERVER_START_INPUT reason ATTACH_NEW_INPUT
-12-21 11:22:24.345  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
-12-21 11:22:24.345  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
-12-21 11:22:24.346  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
-12-21 11:22:24.346  1494  1494 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
-12-21 11:22:24.346  1494  1494 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{TRAINING_CACHE_SESSION=1797852143882, INPUT_VIEW_SESSION=1797852143792, IME_SESSION=1797852143881, INPUT_SESSION=1797852143778}], ending it now.
-12-21 11:22:24.346  1494  1494 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{TRAINING_CACHE_SESSION=1797852143882, INPUT_VIEW_SESSION=1797852143792, IME_SESSION=1797852143881, INPUT_SESSION=1797852143778}], ending it now.
-12-21 11:22:24.352  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, true)
-12-21 11:22:24.358  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
-12-21 11:22:24.358  1494  1494 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
-12-21 11:22:24.385  1494  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
-12-21 11:22:24.433   395   495 D AudioFlinger: mixer(0x7bda85fa0930) throttle end: throttle time(34)
-12-21 11:22:24.471  6086  6086 I JARVIS  : submit: parsing
-12-21 11:22:24.472  1494  1494 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1451 IPC IC_GET_SURROUNDING_TEXT took 113 ms
-12-21 11:22:24.474  6086  6086 I JARVIS  : submit: executing AddReminder
-12-21 11:22:24.474  6086  6086 I JARVIS  : submit: reply ready (INFO)
-12-21 11:22:24.496  1494  1494 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
-12-21 11:22:24.498  1494  1494 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
-12-21 11:22:24.501  1494  1494 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
-12-21 11:22:24.501  1494  1494 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
-12-21 11:22:24.501  1494  1494 I AndroidIME: AbstractIme.onDeactivate():207 LatinIme.onDeactivate()
-12-21 11:22:24.502  1494  1494 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
-12-21 11:22:24.503  1494  1494 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
-12-21 11:22:24.503  1494  1494 I Delight5Facilitator: Delight5Facilitator.initializeForIme():777 initializeForIme() : Locale = [en_US], layout = qwerty
-12-21 11:22:24.503  1494  1494 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
-12-21 11:22:24.504  1494  1494 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
-12-21 11:22:24.504  1494  1494 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1003 inline flag updated to:false
-12-21 11:22:24.508  1494  1494 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
-12-21 11:22:24.526  1494  6159 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():205 maybeScheduleAutoPackDownloadForFallback()
-12-21 11:22:24.530  1494  6159 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():195 maybeScheduleAutoPackDownload() for language tag en-US
-12-21 11:22:24.538  1494  1563 W ModuleManager: ModuleManager.loadModule():450 Module jjj is not available
-12-21 11:22:24.544  1494  1494 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
-12-21 11:22:24.552  1494  1494 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
-12-21 11:22:24.553  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_OPTIONAL
-12-21 11:22:24.553  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
-12-21 11:22:24.553  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
-12-21 11:22:24.553  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
-12-21 11:22:24.553  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
-12-21 11:22:24.553  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
-12-21 11:22:24.554  1494  1494 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
-12-21 11:22:24.559  1494  1494 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
-12-21 11:22:24.560  1494  1494 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
-12-21 11:22:24.560  1494  1494 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
-12-21 11:22:24.560  1494  1494 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
-12-21 11:22:24.560  1494  1494 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
-12-21 11:22:24.560  1494  1494 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
-12-21 11:22:24.561  1494  1494 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
-12-21 11:22:24.561  1494  1494 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
-12-21 11:22:24.564  1494  1494 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
-12-21 11:22:24.577  1494  1494 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
-12-21 11:22:24.578  1494  2435 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
-12-21 11:22:24.581  5673  5673 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:24.581  5673  5673 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:24.583  5673  5673 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:24.590  5673  5673 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:24.595   395   495 D AudioFlinger: mixer(0x7bda85fa0930) throttle end: throttle time(33)
-12-21 11:22:24.596  5673  5673 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:24.598  6086  6086 D InsetsController: show(ime(), fromIme=true)
-12-21 11:22:24.598  6086  6086 I ImeTracker: com.jarvis.assistant.debug:eddfa6bd: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-21 11:22:24.607  5673  5673 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:24.627   826   826 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
-12-21 11:22:24.674  6086  6120 D EGL_emulation: app_time_stats: avg=94.76ms min=47.53ms max=234.80ms count=13
-12-21 11:22:24.725  6086  6086 I JARVIS  : submit: reply saved
-12-21 11:22:24.727  2446  3059 W RankedDispatcher: The requested voice is not available for this app identifier
-12-21 11:22:24.727  2446  3059 I GoogleTTSServiceImpl: currentLocale = en-IN
-12-21 11:22:24.728  1494  1494 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
-12-21 11:22:24.729  2446  3059 W RankedDispatcher: The requested voice is not available for this app identifier
-12-21 11:22:24.729  2446  3059 I GoogleTTSServiceImpl: currentLocale = en-IN
-12-21 11:22:24.730  2446  3059 W RankedDispatcher: The requested voice is not available for this app identifier
-12-21 11:22:24.730  2446  3059 I GoogleTTSServiceImpl: currentLocale = en-IN
-12-21 11:22:24.730  2446  3059 W RankedDispatcher: The requested voice is not available for this app identifier
-12-21 11:22:24.731  2446  3059 I GoogleTTSServiceImpl: For default lang en-in is name en-IN-language (en-in-x-enc-server)
-12-21 11:22:24.732  2446  3059 W RankedDispatcher: The requested voice is not available for this app identifier
-12-21 11:22:24.733  2446  3059 I GoogleTTSServiceImpl: currentLocale = en-IN
-12-21 11:22:24.782  6086  6095 W System  : A resource failed to call release.
-12-21 11:22:24.796   395   495 D audioserver: FGS Logger Transaction failed
-12-21 11:22:24.796   395   495 D audioserver: -129
-12-21 11:22:24.815   395  1426 D audioserver: FGS Logger Transaction failed
-12-21 11:22:24.815   395  1426 D audioserver: -129
-12-21 11:22:24.908  2446  6125 I GoogleTTSServiceImpl: Synthesis request for locale eng-IND and name en-IN-language
-12-21 11:22:24.909  2446  6125 I GoogleTTSServiceImpl: TTS dispatch: en-in-x-enc-lstm-embedded
-12-21 11:22:24.945   395  1426 D AudioFlinger: Client defaulted notificationFrames to 2048 for frameCount 4096
-12-21 11:22:24.946   395  1426 D AF::TrackHandle: OpPlayAudio: track:66 usage:1 not muted
-12-21 11:22:24.953   395  1426 D audioserver: FGS Logger Transaction failed
-12-21 11:22:24.953   395  1426 D audioserver: -129
-12-21 11:22:24.978   395   495 D AudioFlinger: mixer(0x7bda85fa0930) throttle end: throttle time(3)
-12-21 11:22:25.113   395   495 D AudioFlinger: mixer(0x7bda85fa0930) throttle end: throttle time(32)
-12-21 11:22:25.120  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_MANDATORY_WITH_ANIMATION
-12-21 11:22:25.120  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
-12-21 11:22:25.281  5625  5625 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.phenotype.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-21 11:22:25.288  1494  1601 D EGL_emulation: app_time_stats: avg=433.59ms min=242.04ms max=682.02ms count=3
-12-21 11:22:25.321  1494  1494 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
-12-21 11:22:25.610  2446  3059 D AudioTrack: stop(26): called with 19328 frames delivered
-12-21 11:22:25.611  2446  6125 I EventProcessor: synthesizeMarkup call to callback.audioAvailable failed: -1
-12-21 11:22:25.614  2446  6125 E LocalSynthesizer: synthesizeWithoutLoadingVoice() failed
-12-21 11:22:25.615   395   495 D AudioFlinger: mixer(0x7bda85fa0930) throttle end: throttle time(28)
-12-21 11:22:25.615  6086  6086 I JARVIS  : submit: saving user message
-12-21 11:22:25.621  6086  6086 I JARVIS  : submit: parsing
-12-21 11:22:25.622  6086  6086 I JARVIS  : submit: executing AddReminder
-12-21 11:22:25.630   522  2141 I ImeTracker: com.jarvis.assistant.debug:35da57ce: onRequestShow at ORIGIN_SERVER_START_INPUT reason ATTACH_NEW_INPUT
-12-21 11:22:25.631  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
-12-21 11:22:25.632  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
-12-21 11:22:25.633  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
-12-21 11:22:25.634  1494  1494 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
-12-21 11:22:25.634  1494  1494 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{TRAINING_CACHE_SESSION=1797852144503, INPUT_VIEW_SESSION=1797852144357, IME_SESSION=1797852144503, INPUT_SESSION=1797852144346}], ending it now.
-12-21 11:22:25.634  1494  1494 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{TRAINING_CACHE_SESSION=1797852144503, INPUT_VIEW_SESSION=1797852144357, IME_SESSION=1797852144503, INPUT_SESSION=1797852144346}], ending it now.
-12-21 11:22:25.636  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, true)
-12-21 11:22:25.636  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
-12-21 11:22:25.637  1494  1494 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
-12-21 11:22:25.638  1494  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
-12-21 11:22:25.683  6086  6086 I JARVIS  : submit: reply ready (SUCCESS)
-12-21 11:22:25.699  1494  1494 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
-12-21 11:22:25.700  1494  1494 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
-12-21 11:22:25.701  1494  1494 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
-12-21 11:22:25.701  1494  1494 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
-12-21 11:22:25.701  1494  1494 I AndroidIME: AbstractIme.onDeactivate():207 LatinIme.onDeactivate()
-12-21 11:22:25.702  1494  1494 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
-12-21 11:22:25.702  1494  1494 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
-12-21 11:22:25.705  1494  1494 I Delight5Facilitator: Delight5Facilitator.initializeForIme():777 initializeForIme() : Locale = [en_US], layout = qwerty
-12-21 11:22:25.706  1494  1494 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
-12-21 11:22:25.706  1494  1494 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
-12-21 11:22:25.706  1494  1494 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1003 inline flag updated to:false
-12-21 11:22:25.707  1494  6159 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():205 maybeScheduleAutoPackDownloadForFallback()
-12-21 11:22:25.707  1494  6159 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():195 maybeScheduleAutoPackDownload() for language tag en-US
-12-21 11:22:25.712  1494  1494 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
-12-21 11:22:25.715  1494  1494 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
-12-21 11:22:25.715  1494  1494 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
-12-21 11:22:25.716  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_OPTIONAL
-12-21 11:22:25.716  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
-12-21 11:22:25.716  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
-12-21 11:22:25.716  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
-12-21 11:22:25.716  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
-12-21 11:22:25.716  1494  1494 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
-12-21 11:22:25.716  1494  1494 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
-12-21 11:22:25.717  1494  1494 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
-12-21 11:22:25.718  1494  1494 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
-12-21 11:22:25.718  1494  1494 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
-12-21 11:22:25.718  1494  1494 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
-12-21 11:22:25.718  1494  1494 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
-12-21 11:22:25.718  1494  1494 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
-12-21 11:22:25.719  1494  1494 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
-12-21 11:22:25.719  1494  1494 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
-12-21 11:22:25.720  1494  1494 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
-12-21 11:22:25.723  1494  1563 W ModuleManager: ModuleManager.loadModule():450 Module jjj is not available
-12-21 11:22:25.728   395   495 D audioserver: FGS Logger Transaction failed
-12-21 11:22:25.728   395   495 D audioserver: -129
-12-21 11:22:25.729  6086  6086 D InsetsController: show(ime(), fromIme=true)
-12-21 11:22:25.730  6086  6086 I ImeTracker: com.jarvis.assistant.debug:35da57ce: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-21 11:22:25.740  1494  1494 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
-12-21 11:22:25.741  1494  2435 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
-12-21 11:22:25.748  5673  5673 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:25.753  6086  6120 D EGL_emulation: app_time_stats: avg=179.29ms min=67.87ms max=427.07ms count=6
-12-21 11:22:25.771   395   495 D audioserver: FGS Logger Transaction failed
-12-21 11:22:25.771   395   495 D audioserver: -129
-12-21 11:22:25.773  5673  5673 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:25.775  5673  5673 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:25.780  5673  5673 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:25.780  5673  5673 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:25.781  5673  5673 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-21 11:22:25.913  1494  1494 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
-12-21 11:22:25.934  6086  6086 I JARVIS  : submit: reply saved
-12-21 11:22:25.935  2446  3059 W RankedDispatcher: The requested voice is not available for this app identifier
-12-21 11:22:25.936  2446  3059 I GoogleTTSServiceImpl: currentLocale = en-IN
-12-21 11:22:25.937  2446  3059 W RankedDispatcher: The requested voice is not available for this app identifier
-12-21 11:22:25.937  2446  3059 I GoogleTTSServiceImpl: currentLocale = en-IN
-12-21 11:22:25.938  2446  3059 W RankedDispatcher: The requested voice is not available for this app identifier
-12-21 11:22:25.938  2446  3059 I GoogleTTSServiceImpl: currentLocale = en-IN
-12-21 11:22:25.939  2446  3059 W RankedDispatcher: The requested voice is not available for this app identifier
-12-21 11:22:25.939  2446  3059 I GoogleTTSServiceImpl: For default lang en-in is name en-IN-language (en-in-x-enc-server)
-12-21 11:22:25.939  2446  3059 W RankedDispatcher: The requested voice is not available for this app identifier
-12-21 11:22:25.940  2446  3059 I GoogleTTSServiceImpl: currentLocale = en-IN
-12-21 11:22:26.092  2446  6125 I GoogleTTSServiceImpl: Synthesis request for locale eng-IND and name en-IN-language
-12-21 11:22:26.093  2446  6125 I GoogleTTSServiceImpl: TTS dispatch: en-in-x-enc-lstm-embedded
-12-21 11:22:26.193   395  6355 D AudioFlinger: Client defaulted notificationFrames to 2048 for frameCount 4096
-12-21 11:22:26.194   395  6355 D AF::TrackHandle: OpPlayAudio: track:67 usage:1 not muted
-12-21 11:22:26.197   395  6355 D audioserver: FGS Logger Transaction failed
-12-21 11:22:26.197   395  6355 D audioserver: -129
-12-21 11:22:26.340   826   881 D SplashScreenView: Build android.window.SplashScreenView{9515db4 V.E...... ......ID 0,0-0,0}
-12-21 11:22:26.340   826   881 D SplashScreenView: Icon: view: null drawable: null size: 0
-12-21 11:22:26.340   826   881 D SplashScreenView: Branding: view: android.view.View{f69eddd G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
-12-21 11:22:26.361  6086  6086 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@c20493f in: PAUSED
-12-21 11:22:26.362  6086  6086 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.jarvis.assistant.MainActivity@c20493f
-12-21 11:22:26.362   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
-12-21 11:22:26.373   395   495 D AudioFlinger: mixer(0x7bda85fa0930) throttle end: throttle time(25)
-12-21 11:22:26.409   395   495 D AudioFlinger: mixer(0x7bda85fa0930) throttle end: throttle time(2)
-12-21 11:22:26.575   395   495 D AudioFlinger: mixer(0x7bda85fa0930) throttle end: throttle time(29)
-12-21 11:22:26.589   826   895 D EGL_emulation: app_time_stats: avg=1192.98ms min=58.56ms max=4057.24ms count=4
-12-21 11:22:26.667  6086  6086 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@c20493f in: STOPPED
-12-21 11:22:26.667  6086  6086 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.jarvis.assistant.MainActivity@c20493f
-12-21 11:22:26.749  6304  6325 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
-12-21 11:22:26.757  2446  6125 I EventProcessor: synthesizeMarkup call to callback.audioAvailable failed: -1
-12-21 11:22:26.758  2446  3059 D AudioTrack: stop(27): called with 17696 frames delivered
-12-21 11:22:26.764  2446  6125 E LocalSynthesizer: synthesizeWithoutLoadingVoice() failed
-12-21 11:22:26.769  6086  6086 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@c20493f in: DESTROYED
-12-21 11:22:26.769  6086  6086 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
-12-21 11:22:26.770  6086  6086 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@226701731 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@795c540
-12-21 11:22:26.772  6086  6086 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@c974682
-12-21 11:22:26.776   826   835 I ndroid.systemui: NativeAlloc concurrent copying GC freed 266434(10MB) AllocSpace objects, 3(60KB) LOS objects, 50% free, 17MB/35MB, paused 57us,35us total 292.722ms
-12-21 11:22:26.784   522  1896 W InputManager-JNI: Input channel object 'a6c3fa6 com.jarvis.assistant.debug/com.jarvis.assistant.MainActivity (client)' was disposed without first being removed with the input manager!
-12-21 11:22:26.794  6086  6086 I ImeTracker: com.jarvis.assistant.debug:a9e47af0: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
-12-21 11:22:26.833  6086  6086 I ImeTracker: com.jarvis.assistant.debug:a9e47af0: onFailed at PHASE_CLIENT_VIEW_SERVED
-12-21 11:22:26.843  6086  6106 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@fbc606b]
-12-21 11:22:26.843  6086  6106 I TestRunner: finished: reminderNeedsTimeThenIsScheduled(com.jarvis.assistant.SmokeTest)
+12-21 11:29:13.591  5051  5188 I TestRunner: started: reminderNeedsTimeThenIsScheduled(com.jarvis.assistant.SmokeTest)
+12-21 11:29:13.631  5051  5188 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@2d365d5]
+12-21 11:29:13.631  5552  5603 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 136 [CONTEXT service_id=218 ]
+12-21 11:29:13.636  5051  5188 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.westworld failed
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at bwch.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at bwch.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at cmfz.s(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at com.google.android.gms.westworld.InitOperation.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at zdm.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-21 11:29:13.643  5572  5656 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:1012)
+12-21 11:29:13.653  5572  5726 I Pay     : Device does not support HCE. [CONTEXT service_id=198 ]
+12-21 11:29:13.655   397   498 D audioserver: FGS Logger Transaction failed
+12-21 11:29:13.655   397   498 D audioserver: -129
+12-21 11:29:13.685   397   498 D audioserver: FGS Logger Transaction failed
+12-21 11:29:13.685   397   498 D audioserver: -129
+12-21 11:29:13.692   842   896 D SplashScreenView: Build android.window.SplashScreenView{76d0d36 V.E...... ......ID 0,0-0,0}
+12-21 11:29:13.692   842   896 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-21 11:29:13.692   842   896 D SplashScreenView: Branding: view: android.view.View{1394437 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-21 11:29:13.696  5552  5853 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 149 uptime_millis: 149 exec_start_elapsed_seconds: 136 [CONTEXT service_id=218 ]
+12-21 11:29:13.729  5051  5051 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@8aa3289 in: PRE_ON_CREATE
+12-21 11:29:13.730  5051  5051 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-21 11:29:13.732   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-21 11:29:13.794  5051  5051 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@8aa3289 in: CREATED
+12-21 11:29:13.795  5051  5051 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.jarvis.assistant.MainActivity@8aa3289
+12-21 11:29:13.796  5051  5051 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@8aa3289 in: STARTED
+12-21 11:29:13.796  5051  5051 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.jarvis.assistant.MainActivity@8aa3289
+12-21 11:29:13.797  5051  5051 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@8aa3289 in: RESUMED
+12-21 11:29:13.797  5051  5051 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.jarvis.assistant.MainActivity@8aa3289
+12-21 11:29:13.826  5572  5656 E WorkSourceUtil: Could not find package: com.google.android.gms.westworld
+12-21 11:29:13.860  5051  5051 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: Committing snapshot for com.google.android.gms.playlog.uploader failed, retrying
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: 	at bwch.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.init.ClearcutInitChimeraIntentService.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: 	at zdm.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.init.DefaultPriorityClearcutInitChimeraIntentService.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-21 11:29:13.903  5572  5654 W PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:1012)
+12-21 11:29:13.914  5572  6001 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.westworld.InitOperation for action com.google.android.chimera.IntentOperation.NEW_MODULE (5656) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 1.684s
+12-21 11:29:13.943  5552  5558 I .gms.persistent: Background concurrent copying GC freed 222271(10MB) AllocSpace objects, 11(2204KB) LOS objects, 50% free, 14MB/28MB, paused 28us,21us total 226.042ms
+12-21 11:29:14.004  5552  5636 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+12-21 11:29:14.019   335  6121 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10131 0}
+12-21 11:29:14.027  5572  5993 I NewModuleComplete: Received com.google.android.chimera.IntentOperation.NEW_MODULE(com.google.android.gms.chimera.GmsIntentOperationService,2,true)
+12-21 11:29:14.027   335  6123 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-21 11:29:14.027   335  6123 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780c0265b190
+12-21 11:29:14.028   335  6123 I resolv  : doQuery: rcode=0, ancount=8, return value=164
+12-21 11:29:14.031  5572  5656 I NewModuleHelper: Received com.google.android.chimera.container.NEW_MODULE_FINALIZE(2/0): com.google.android.gms.chimera.GmsIntentOperationService,2,true
+12-21 11:29:14.032  5572  5656 I NewModuleHelper: Completed all new module init intents for all processes.
+12-21 11:29:14.033   335  6122 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-21 11:29:14.033   335  6122 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780bf2654010
+12-21 11:29:14.034   335  6122 I resolv  : doQuery: rcode=0, ancount=8, return value=260
+12-21 11:29:14.035  5572  5640 D TrafficStats: tagSocket(133) with statsTag=0x30003000, statsUid=-1
+12-21 11:29:14.036  5552  5817 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 92 uptime_millis: 92 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+12-21 11:29:14.040   520   906 D ConnectivityService: requestNetwork for uid/pid:10192/5051 activeRequest: null callbackRequest: 152 [NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-21 11:29:14.041   520   771 D ConnectivityService: NetReassign [153 : null → 101] [c 0] [a 0] [i 1]
+12-21 11:29:14.046   520   764 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]
+12-21 11:29:14.046   520   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]
+12-21 11:29:14.046   520   764 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]
+12-21 11:29:14.046   520   764 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]
+12-21 11:29:14.047  5552  6079 W SystemServiceRegistry: No service published for: contexthub
+12-21 11:29:14.052  5552  5603 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction init
+12-21 11:29:14.053  5572  5640 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-21 11:29:14.053  5572  5640 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-21 11:29:14.053  5572  5640 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
+12-21 11:29:14.058  5572  5640 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-21 11:29:14.059  5572  5640 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:14.059  5572  5640 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-21 11:29:14.060  5552  5603 I GCoreUlr: WorldUpdater:init: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-21 11:29:14.074  1073  1073 W FrameTracker: Missed App frame:UNKNOWN: 74, 17308, 117763969, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-21 11:29:14.074  1073  1073 W FrameTracker: Missed SF frame:UNKNOWN: 74, 17308, 117763969, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-21 11:29:14.074  1073  1073 W FrameTracker: Missed App frame:UNKNOWN: 74, 17316, 134515568, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-21 11:29:14.074  1073  1073 W FrameTracker: Missed SF frame:UNKNOWN: 74, 17316, 134515568, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-21 11:29:14.074  1073  1073 W FrameTracker: Missed App frame:UNKNOWN: 10, 17543, 41980266, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-21 11:29:14.074  1073  1073 W FrameTracker: Missed SF frame:UNKNOWN: 10, 17543, 41980266, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-21 11:29:14.074  1073  2200 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-9 - not enough time since last trigger
+12-21 11:29:14.082  5552  5603 I GCoreUlr: Unbound from all signal providers.
+12-21 11:29:14.087  1073  1099 W System  : A resource failed to call release.
+12-21 11:29:14.087  1073  1099 W System  : A resource failed to call release.
+12-21 11:29:14.087  1073  1099 W System  : A resource failed to call release.
+12-21 11:29:14.087  1073  1099 W System  : A resource failed to call release.
+12-21 11:29:14.087  1073  1099 W System  : A resource failed to call release.
+12-21 11:29:14.087  1073  1099 W System  : A resource failed to call release.
+12-21 11:29:14.096  5552  5552 I GCoreUlr: Unbound from all signal providers.
+12-21 11:29:14.097  5552  5552 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-21 11:29:14.122  5552  5853 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+12-21 11:29:14.124  5552  5603 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 42 uptime_millis: 42 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+12-21 11:29:14.127   335  6129 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10131 0}
+12-21 11:29:14.129   335  6130 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-21 11:29:14.129   335  6130 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780bf2659410
+12-21 11:29:14.129   335  6130 I resolv  : doQuery: rcode=0, ancount=8, return value=264
+12-21 11:29:14.133   335  6131 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-21 11:29:14.133   335  6131 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780c026589b0
+12-21 11:29:14.133   335  6131 I resolv  : doQuery: rcode=0, ancount=8, return value=168
+12-21 11:29:14.134  5572  5994 D TrafficStats: tagSocket(137) with statsTag=0x30000408, statsUid=-1
+12-21 11:29:14.154  5572  5994 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-21 11:29:14.155  5572  5994 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:14.155  5572  5994 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-21 11:29:14.156  5572  5640 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-21 11:29:14.156  5572  5640 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:14.156  5572  5640 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-21 11:29:14.193  5552  5853 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+12-21 11:29:14.198  5552  5620 I TapAndPay: Disabling TapAndPay HCE service [CONTEXT service_id=79 ]
+12-21 11:29:14.201  5572  5726 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-21 11:29:14.201  5572  5726 W Pay     : No account found on the task or the device. Notification task will not be rescheduled. [CONTEXT service_id=198 ]
+12-21 11:29:14.202  5552  5603 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 23 uptime_millis: 23 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+12-21 11:29:14.214  5552  5853 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+12-21 11:29:14.218  5552  5603 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+12-21 11:29:14.224   520   549 W ziparchive: Unable to open '/data/app/~~voZamxHUVDiWA4DYlM_L8A==/com.jarvis.assistant.debug-tIWOeoitXncFtwCRnkaVeQ==/base.dm': No such file or directory
+12-21 11:29:14.228   520   549 I ActivityTaskManager: Displayed com.jarvis.assistant.debug/com.jarvis.assistant.MainActivity for user 0: +586ms
+12-21 11:29:14.232  5572  5994 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-21 11:29:14.232  5572  5994 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:14.236  5572  5994 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-21 11:29:14.238   842   894 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@174c6c2
+12-21 11:29:14.263   520  2192 W InputManager-JNI: Input channel object 'bc5eb0d Splash Screen com.jarvis.assistant.debug (client)' was disposed without first being removed with the input manager!
+12-21 11:29:14.264  5552  5643 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+12-21 11:29:14.300  5552  5620 I TapAndPay: Disabling TapAndPay HCE service [CONTEXT service_id=79 ]
+12-21 11:29:14.310  5572  5757 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-21 11:29:14.310  5572  5757 E Pay     : [Migration operation] Active tapandpay account not found! [CONTEXT service_id=198 ]
+12-21 11:29:14.311  5572  5757 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-21 11:29:14.324  5572  5757 I Pay     : Migration already completed. [CONTEXT service_id=198 ]
+12-21 11:29:14.326  5572  5757 I Pay     : Migration already completed. [CONTEXT service_id=198 ]
+12-21 11:29:14.326  5572  5757 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-21 11:29:14.326  5572  5757 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-21 11:29:14.327  5572  5757 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-21 11:29:14.330  5572  5757 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-21 11:29:14.330  5572  5757 I Pay     : [SeTosMigration] walletJpEligibility is not enabled [CONTEXT service_id=198 ]
+12-21 11:29:14.330  5572  5757 I Pay     : Wallet install state NOT_INSTALLED [CONTEXT service_id=198 ]
+12-21 11:29:14.331  5572  5757 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-21 11:29:14.343  5552  5603 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 79 uptime_millis: 79 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+12-21 11:29:14.346   520  2286 I ImeTracker: com.jarvis.assistant.debug:bf3fad0c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-21 11:29:14.347   520  2286 I ImeTracker: com.jarvis.assistant.debug:bf3fad0c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-21 11:29:14.348  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-21 11:29:14.350  1073  2176 D OneSearchSuggestProvider: Shut down the binder channel
+12-21 11:29:14.351  1073  1138 I ImeTracker: com.google.android.apps.nexuslauncher:8612e88b: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: *~*~*~ Channel {0} was not shutdown properly!!! ~*~*~*
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1:     Make sure to call shutdown()/shutdownNow() and wait until awaitTermination() returns true.
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: java.lang.RuntimeException: ManagedChannel allocation site
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at io.grpc.internal.y1.<init>(Unknown Source:20)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at io.grpc.internal.z1.<init>(Unknown Source:9)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at io.grpc.binder.d.a(Unknown Source:211)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at com.google.android.apps.nexuslauncher.allapps.N0.d(Unknown Source:88)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at com.google.android.apps.nexuslauncher.allapps.N0.c(Unknown Source:0)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at com.google.android.apps.nexuslauncher.allapps.A0.run(Unknown Source:22)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at com.android.launcher3.util.LooperExecutor.execute(Unknown Source:12)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at com.google.android.apps.nexuslauncher.allapps.y0.apply(Unknown Source:34)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at java.util.concurrent.CompletableFuture.uniExceptionally(CompletableFuture.java:966)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at java.util.concurrent.CompletableFuture$UniExceptionally.tryFire(CompletableFuture.java:950)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at com.google.android.apps.nexuslauncher.allapps.H0.onResult(Unknown Source:59)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(SearchSessionUtil.java:129)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$_nlk9WiPjSfaAsqKYmp0aPvSRC0(SearchSessionUtil.java:1)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:13)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at android.os.Looper.loop(Looper.java:294)
+12-21 11:29:14.358  1073  2176 E io.grpc.internal.z1: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-21 11:29:14.359  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-21 11:29:14.362  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=0 fieldName=null extras=null}, false)
+12-21 11:29:14.363  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-21 11:29:14.363   520  2696 I ImeTracker: com.google.android.apps.nexuslauncher:8612e88b: onCancelled at PHASE_SERVER_CLIENT_FOCUSED
+12-21 11:29:14.365  1715  3211 I PBSessionCacheImpl: Deleted sessionId[7544447618987935] from persistence.
+12-21 11:29:14.365  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-21 11:29:14.369  1033  1359 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-21 11:29:14.369  1033  1359 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 2
+12-21 11:29:14.370  5051  5188 W SurfaceComposerClient: Sync transaction timed out waiting for commit callback.
+12-21 11:29:14.380  1073  3015 I IPCThreadState: oneway function results for code 2 on binder at 0x78c4867965d0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-21 11:29:14.422  1715  2762 W SearchServiceCore: Abort, client detached.
+12-21 11:29:14.422  1715  2762 W SearchServiceCore: Abort, client detached.
+12-21 11:29:14.422  1715  2762 W SearchServiceCore: Abort, client detached.
+12-21 11:29:14.422  1715  2762 W SearchServiceCore: Abort, client detached.
+12-21 11:29:14.423  1715  2762 W SearchServiceCore: Abort, client detached.
+12-21 11:29:14.423  1715  2762 W SearchServiceCore: Abort, client detached.
+12-21 11:29:14.423  1715  2762 W SearchServiceCore: Abort, client detached.
+12-21 11:29:14.423  1715  2762 W SearchServiceCore: Abort, client detached.
+12-21 11:29:14.423  1715  2762 W SearchServiceCore: Abort, client detached.
+12-21 11:29:14.423  1715  2762 W SearchServiceCore: Abort, client detached.
+12-21 11:29:14.423  1715  2762 W SearchServiceCore: Abort, client detached.
+12-21 11:29:14.506  5572  5994 I Checkin : [CheckinRequestProcessor] updateCheckinIdTokenFileFromResponse, Reading existing AID
+12-21 11:29:14.509  5572  5994 I Checkin : [CheckinRequestProcessor] Default Task : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
+12-21 11:29:14.517  5552  5643 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService started execution. cause:5 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+12-21 11:29:14.523  5572  5994 I Checkin : [CheckinOperation] Checkin Operation finished with result: SUCCESS finish time: 137854.
+12-21 11:29:14.529  5572  5993 I AccountSeedingPrefetchI: AccountSeedingPrefetchInit intent operation started. [CONTEXT service_id=42 ]
+12-21 11:29:14.544  5552  5853 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService finished executing. cause:5 result: 1 elapsed_millis: 40 uptime_millis: 40 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+12-21 11:29:14.553   397   413 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:14.557   397  3782 D audioserver: FGS Logger Transaction failed
+12-21 11:29:14.557   397  3782 D audioserver: -129
+12-21 11:29:14.595   397   498 D AudioFlinger: mixer(0x73add8733930) throttle end: throttle time(21)
+12-21 11:29:14.674  5051  5051 I ImeTracker: com.jarvis.assistant.debug:20c9fd26: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+12-21 11:29:14.674  5051  5051 D InsetsController: show(ime(), fromIme=false)
+12-21 11:29:14.674  5051  5051 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{307cff9 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-21 11:29:14.678  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-21 11:29:14.679  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-21 11:29:14.679  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, false)
+12-21 11:29:14.679  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-21 11:29:14.679  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-21 11:29:14.680  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+12-21 11:29:14.680  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-21 11:29:14.680  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-21 11:29:14.680  1517  1517 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-21 11:29:14.710  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
+12-21 11:29:14.710  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-21 11:29:14.710  1517  1517 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
+12-21 11:29:14.711  1517  1596 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-21 11:29:14.781  5051  5051 I ImeTracker: com.jarvis.assistant.debug:901ea7cd: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+12-21 11:29:14.782  5051  5051 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{307cff9 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-21 11:29:14.796   397   498 D AudioFlinger: mixer(0x73add8733930) throttle end: throttle time(23)
+12-21 11:29:14.820  1517  1517 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1451 IPC IC_GET_SURROUNDING_TEXT took 109 ms
+12-21 11:29:14.820  1517  1517 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+12-21 11:29:14.820  1517  1517 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
+12-21 11:29:14.821  1517  1517 I Delight5Facilitator: Delight5Facilitator.initializeForIme():777 initializeForIme() : Locale = [en_US], layout = qwerty
+12-21 11:29:14.821  1517  1517 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+12-21 11:29:14.821  1517  1517 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+12-21 11:29:14.821  1517  1517 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1003 inline flag updated to:false
+12-21 11:29:14.823  1517  5389 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():205 maybeScheduleAutoPackDownloadForFallback()
+12-21 11:29:14.823  1517  5389 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():195 maybeScheduleAutoPackDownload() for language tag en-US
+12-21 11:29:14.824  1517  1517 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+12-21 11:29:14.830  1517  1517 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-21 11:29:14.830  1517  1517 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-21 11:29:14.830  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_OPTIONAL
+12-21 11:29:14.830  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-21 11:29:14.831  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+12-21 11:29:14.831  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-21 11:29:14.831  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+12-21 11:29:14.831  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+12-21 11:29:14.841  1517  1517 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-21 11:29:14.841  1517  1517 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-21 11:29:14.841  1517  1517 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-21 11:29:14.842  1517  1517 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+12-21 11:29:14.842  1517  1517 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-21 11:29:14.842  1517  1517 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-21 11:29:14.842  1517  1517 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-21 11:29:14.844  1517  1517 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-21 11:29:14.844  1517  1517 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-21 11:29:14.847  1517  1517 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
+12-21 11:29:14.875  1517  1517 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-21 11:29:14.876   520   910 I ImeTracker: com.jarvis.assistant.debug:20c9fd26: onFailed at PHASE_WM_SHOW_IME_RUNNER
+12-21 11:29:14.876  1517  2317 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
+12-21 11:29:14.887  5572  5572 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:14.887  5572  5572 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:14.889  5572  5572 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:14.941  5051  5051 D InsetsController: show(ime(), fromIme=true)
+12-21 11:29:14.959  5572  5572 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:14.959  5572  5572 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:14.971  5572  5572 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:14.984  5051  5051 I ImeTracker: com.jarvis.assistant.debug:901ea7cd: onShown
+12-21 11:29:15.006   520   539 I system_server: Background concurrent copying GC freed 1321001(30MB) AllocSpace objects, 3(52KB) LOS objects, 46% free, 27MB/51MB, paused 34us,97us total 222.772ms
+12-21 11:29:15.051  5051  5051 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@com.jarvis.assistant.debug>
+12-21 11:29:15.098   520   619 I RoleService: Granting default roles...
+12-21 11:29:15.100  1058  1058 D CarrierSvcBindHelper: onPackageModified: com.google.android.gms
+12-21 11:29:15.100  1033  1033 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-21 11:29:15.100  1033  1033 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-21 11:29:15.113   843  4952 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-21 11:29:15.113   843  4952 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-21 11:29:15.113   843  4952 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-21 11:29:15.114   843  4952 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-21 11:29:15.121   397   498 D AudioFlinger: mixer(0x73add8733930) throttle end: throttle time(11)
+12-21 11:29:15.121   842   842 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-21 11:29:15.121  1058  1058 D CarrierSvcBindHelper: No carrier app for: 0
+12-21 11:29:15.129   843  5300 I PermissionControllerServiceImpl: Updating user sensitive for uid 10131
+12-21 11:29:15.134  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_MANDATORY_WITH_ANIMATION
+12-21 11:29:15.136  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-21 11:29:15.145   520   630 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-21 11:29:15.161  1517  1517 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-21 11:29:15.175  1058  1313 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gms
+12-21 11:29:15.209  5051  5051 I JARVIS  : submit: saving user message
+12-21 11:29:15.214  5552  5552 W ChimeraUtils: Module com.google.android.gms.location__nonwearable missing resource location_module_display_name(0)
+12-21 11:29:15.217  2723  2723 W JobService: onNetworkChanged() not implemented in com.android.voicemail.impl.scheduling.TaskSchedulerJobService. Must override in a subclass.
+12-21 11:29:15.218   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.219   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.221   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.222   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.225   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.225   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.225   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.225   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.225   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.226   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.226   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.226   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.226   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.226   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.226   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.226   397  3782 D AF::TrackHandle: OpPlayAudio: track:65 usage:13 not muted
+12-21 11:29:15.267   843   861 I ssioncontroller: Background young concurrent copying GC freed 113504(6130KB) AllocSpace objects, 0(0B) LOS objects, 45% free, 7202KB/12MB, paused 45us,7us total 103.668ms
+12-21 11:29:15.269   842   842 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-21 11:29:15.272   842   915 D EGL_emulation: app_time_stats: avg=1832.35ms min=1832.35ms max=1832.35ms count=1
+12-21 11:29:15.273  1715  1715 W JobService: onNetworkChanged() not implemented in com.google.android.apps.gsa.tasks.BackgroundTasksJobService. Must override in a subclass.
+12-21 11:29:15.282   520  1932 I ImeTracker: com.jarvis.assistant.debug:84a2af15: onRequestShow at ORIGIN_SERVER_START_INPUT reason ATTACH_NEW_INPUT
+12-21 11:29:15.300   842   913 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-21 11:29:15.305  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+12-21 11:29:15.305  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-21 11:29:15.306  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-21 11:29:15.306  1517  1517 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-21 11:29:15.306  1517  1517 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1797852554820, INPUT_SESSION=1797852554681, INPUT_VIEW_SESSION=1797852554710, TRAINING_CACHE_SESSION=1797852554821}], ending it now.
+12-21 11:29:15.306  1517  1517 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1797852554820, INPUT_SESSION=1797852554681, INPUT_VIEW_SESSION=1797852554710, TRAINING_CACHE_SESSION=1797852554821}], ending it now.
+12-21 11:29:15.307  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, true)
+12-21 11:29:15.308  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-21 11:29:15.309  1517  1596 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-21 11:29:15.311  1517  1517 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
+12-21 11:29:15.339   842   913 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-21 11:29:15.345   842   913 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-21 11:29:15.349   842   913 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-21 11:29:15.351   842   913 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-21 11:29:15.354   842   913 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-21 11:29:15.356   842   913 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-21 11:29:15.358   842   913 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-21 11:29:15.360   842   913 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-21 11:29:15.361   842   913 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-21 11:29:15.365  5051  5051 I JARVIS  : submit: parsing
+12-21 11:29:15.366   842   913 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-21 11:29:15.367  5051  5051 I JARVIS  : submit: executing AddReminder
+12-21 11:29:15.367  5051  5051 I JARVIS  : submit: reply ready (INFO)
+12-21 11:29:15.371   397   498 D AudioFlinger: mixer(0x73add8733930) throttle end: throttle time(107)
+12-21 11:29:15.376  1610  1610 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-21 11:29:15.376  1610  2985 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-21 11:29:15.376  1610  2985 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-21 11:29:15.410  5051  5238 D EGL_emulation: app_time_stats: avg=100.55ms min=40.16ms max=158.60ms count=12
+12-21 11:29:15.412  1517  1517 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1451 IPC IC_GET_SURROUNDING_TEXT took 101 ms
+12-21 11:29:15.413  1517  1517 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+12-21 11:29:15.414  1517  1517 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-21 11:29:15.414  1517  1517 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+12-21 11:29:15.417  1517  1517 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+12-21 11:29:15.418  1517  1517 I AndroidIME: AbstractIme.onDeactivate():207 LatinIme.onDeactivate()
+12-21 11:29:15.418  1517  1517 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+12-21 11:29:15.418  1517  1517 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
+12-21 11:29:15.419  1517  1517 I Delight5Facilitator: Delight5Facilitator.initializeForIme():777 initializeForIme() : Locale = [en_US], layout = qwerty
+12-21 11:29:15.419  1517  1517 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+12-21 11:29:15.419  1517  1517 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+12-21 11:29:15.420  1517  1517 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1003 inline flag updated to:false
+12-21 11:29:15.420  1517  1596 W ModuleManager: ModuleManager.loadModule():450 Module jjj is not available
+12-21 11:29:15.420  1517  5389 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():205 maybeScheduleAutoPackDownloadForFallback()
+12-21 11:29:15.421  1517  5389 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():195 maybeScheduleAutoPackDownload() for language tag en-US
+12-21 11:29:15.422  1517  1517 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+12-21 11:29:15.424  1517  1517 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-21 11:29:15.425  1517  1517 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-21 11:29:15.425  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_OPTIONAL
+12-21 11:29:15.425  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-21 11:29:15.425  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+12-21 11:29:15.425  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-21 11:29:15.425  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+12-21 11:29:15.425  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+12-21 11:29:15.426  1517  1517 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-21 11:29:15.426  1517  1517 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-21 11:29:15.427  1517  1517 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-21 11:29:15.427  1517  1517 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+12-21 11:29:15.427  1517  1517 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-21 11:29:15.427  1517  1517 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-21 11:29:15.427  1517  1517 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-21 11:29:15.428  1517  1517 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-21 11:29:15.428  1517  1517 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-21 11:29:15.429  1517  1517 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
+12-21 11:29:15.433  1517  1517 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-21 11:29:15.435  5051  5051 D InsetsController: show(ime(), fromIme=true)
+12-21 11:29:15.435  5051  5051 I ImeTracker: com.jarvis.assistant.debug:84a2af15: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-21 11:29:15.437  1517  2317 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
+12-21 11:29:15.458  5572  5572 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:15.458  5572  5572 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:15.470  5572  5572 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:15.477  5572  5572 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:15.477  5572  5572 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:15.480  5572  5572 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:15.578  5572  6077 I PeopleGalProvider: Gal directories started.
+12-21 11:29:15.583  5572  6077 I PeopleGalProvider: Method 1 completed.
+12-21 11:29:15.584  5572  6077 I PeopleGalProvider: Method 1 finished successfully.
+12-21 11:29:15.589  5552  6018 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-21 11:29:15.601  5552  6018 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-21 11:29:15.619  5051  5051 I JARVIS  : submit: reply saved
+12-21 11:29:15.619  3079  3140 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 11:29:15.620  3079  3140 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 11:29:15.621  3079  3140 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 11:29:15.621  3079  3140 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 11:29:15.622  3079  3140 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 11:29:15.623  1517  1517 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-21 11:29:15.623  3079  3140 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 11:29:15.624  3079  3140 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 11:29:15.625  3079  3140 I GoogleTTSServiceImpl: For default lang en-in is name en-IN-language (en-in-x-enc-server)
+12-21 11:29:15.626  3079  3140 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 11:29:15.627  3079  3140 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 11:29:15.643   397   498 D AudioFlinger: mixer(0x73add8733930) throttle end: throttle time(42)
+12-21 11:29:15.763  5051  5062 W System  : A resource failed to call release.
+12-21 11:29:15.811  3079  5263 I GoogleTTSServiceImpl: Synthesis request for locale eng-IND and name en-IN-language
+12-21 11:29:15.811  3079  5263 I GoogleTTSServiceImpl: TTS dispatch: en-in-x-enc-lstm-embedded
+12-21 11:29:15.860   397   413 D AudioFlinger: Client defaulted notificationFrames to 2048 for frameCount 4096
+12-21 11:29:15.860   397   413 D AF::TrackHandle: OpPlayAudio: track:66 usage:1 not muted
+12-21 11:29:15.863   397   413 D audioserver: FGS Logger Transaction failed
+12-21 11:29:15.863   397   413 D audioserver: -129
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.gms.playlog.uploader failed
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at bwch.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at bwch.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at bwch.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.init.ClearcutInitChimeraIntentService.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at zdm.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.init.DefaultPriorityClearcutInitChimeraIntentService.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-21 11:29:15.903  5572  5654 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:1012)
+12-21 11:29:15.916  5552  5603 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction init
+12-21 11:29:15.924  5552  5603 I GCoreUlr: WorldUpdater:init: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-21 11:29:15.925  5552  5603 I GCoreUlr: Unbound from all signal providers.
+12-21 11:29:15.927  5552  5552 I GCoreUlr: Unbound from all signal providers.
+12-21 11:29:15.927  5552  5552 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-21 11:29:16.066  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_MANDATORY_WITH_ANIMATION
+12-21 11:29:16.066  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-21 11:29:16.172   397   498 D audioserver: FGS Logger Transaction failed
+12-21 11:29:16.172   397   498 D audioserver: -129
+12-21 11:29:16.188   397   498 D audioserver: FGS Logger Transaction failed
+12-21 11:29:16.188   397   498 D audioserver: -129
+12-21 11:29:16.250  1517  1517 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-21 11:29:16.257  3079  3148 D AudioTrack: stop(26): called with 12800 frames delivered
+12-21 11:29:16.261  5552  5552 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-21 11:29:16.264  5051  5051 I JARVIS  : submit: saving user message
+12-21 11:29:16.271   520  2714 I ImeTracker: com.jarvis.assistant.debug:25520782: onRequestShow at ORIGIN_SERVER_START_INPUT reason ATTACH_NEW_INPUT
+12-21 11:29:16.271  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+12-21 11:29:16.271  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-21 11:29:16.273  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-21 11:29:16.273  1517  1517 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-21 11:29:16.273  1517  1517 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1797852555418, INPUT_SESSION=1797852555306, INPUT_VIEW_SESSION=1797852555307, TRAINING_CACHE_SESSION=1797852555418}], ending it now.
+12-21 11:29:16.273  1517  1517 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1797852555418, INPUT_SESSION=1797852555306, INPUT_VIEW_SESSION=1797852555307, TRAINING_CACHE_SESSION=1797852555418}], ending it now.
+12-21 11:29:16.275  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, true)
+12-21 11:29:16.276  1517  1596 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-21 11:29:16.276  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-21 11:29:16.277  1517  1517 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
+12-21 11:29:16.306  1517  1517 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+12-21 11:29:16.307  1517  1517 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-21 11:29:16.308  1517  1517 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+12-21 11:29:16.308  1517  1517 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+12-21 11:29:16.309  1517  1517 I AndroidIME: AbstractIme.onDeactivate():207 LatinIme.onDeactivate()
+12-21 11:29:16.309  1517  1517 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+12-21 11:29:16.309  1517  1517 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.jarvis.assistant.debug fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
+12-21 11:29:16.310  1517  1517 I Delight5Facilitator: Delight5Facilitator.initializeForIme():777 initializeForIme() : Locale = [en_US], layout = qwerty
+12-21 11:29:16.311  1517  1517 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+12-21 11:29:16.311  1517  1517 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+12-21 11:29:16.311  1517  5389 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():205 maybeScheduleAutoPackDownloadForFallback()
+12-21 11:29:16.311  1517  5389 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():195 maybeScheduleAutoPackDownload() for language tag en-US
+12-21 11:29:16.311  1517  1517 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1003 inline flag updated to:false
+12-21 11:29:16.313  1517  1517 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+12-21 11:29:16.315  1517  1517 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-21 11:29:16.315  1517  1517 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-21 11:29:16.315  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_OPTIONAL
+12-21 11:29:16.316  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-21 11:29:16.316  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+12-21 11:29:16.316  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-21 11:29:16.316  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+12-21 11:29:16.316  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+12-21 11:29:16.317  1517  1517 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-21 11:29:16.317  1517  1517 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-21 11:29:16.318  1517  1517 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-21 11:29:16.318  1517  1517 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+12-21 11:29:16.318  1517  1517 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-21 11:29:16.318  1517  1517 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-21 11:29:16.319  1517  1517 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-21 11:29:16.319  1517  1517 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-21 11:29:16.319  1517  1517 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-21 11:29:16.321  1517  1517 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
+12-21 11:29:16.328  1517  1596 W ModuleManager: ModuleManager.loadModule():450 Module jjj is not available
+12-21 11:29:16.331  5572  5572 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:16.332  5572  5572 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:16.332  1517  1596 I ProtoXDBBufferWrapper: ProtoXDBBufferWrapper.lambda$addDataItems$0():51 The pending queue size hits the cache size limit, flushing the cached data to storage now.
+12-21 11:29:16.334  1517  1648 D EGL_emulation: app_time_stats: avg=365.53ms min=207.90ms max=581.30ms count=4
+12-21 11:29:16.338  5572  5572 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:16.340  1517  1517 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-21 11:29:16.341  1517  2317 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
+12-21 11:29:16.343  5051  5051 I JARVIS  : submit: parsing
+12-21 11:29:16.346  5572  5572 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:16.346  5572  5572 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:16.346  5051  5051 I JARVIS  : submit: executing AddReminder
+12-21 11:29:16.367  1517  1596 I ProtoXDBBufferWrapper: ProtoXDBBufferWrapper.flushToStorage():153 Flushed 55 data item(s) to storage.
+12-21 11:29:16.367  1517  1596 I ProtoXDBBufferWrapper: ProtoXDBBufferWrapper.lambda$addDataItems$0():51 The pending queue size hits the cache size limit, flushing the cached data to storage now.
+12-21 11:29:16.367  1517  1596 I ProtoXDBBufferWrapper: ProtoXDBBufferWrapper.lambda$addDataItems$0():51 The pending queue size hits the cache size limit, flushing the cached data to storage now.
+12-21 11:29:16.367  1517  1596 I ProtoXDBBufferWrapper: ProtoXDBBufferWrapper.lambda$addDataItems$0():51 The pending queue size hits the cache size limit, flushing the cached data to storage now.
+12-21 11:29:16.367  1517  1596 I ProtoXDBBufferWrapper: ProtoXDBBufferWrapper.lambda$addDataItems$0():51 The pending queue size hits the cache size limit, flushing the cached data to storage now.
+12-21 11:29:16.367  1517  1596 I ProtoXDBBufferWrapper: ProtoXDBBufferWrapper.lambda$addDataItems$0():51 The pending queue size hits the cache size limit, flushing the cached data to storage now.
+12-21 11:29:16.380   397   498 D audioserver: FGS Logger Transaction failed
+12-21 11:29:16.380   397   498 D audioserver: -129
+12-21 11:29:16.382  5572  5572 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-21 11:29:16.386  5051  5051 D InsetsController: show(ime(), fromIme=true)
+12-21 11:29:16.386  5051  5051 I ImeTracker: com.jarvis.assistant.debug:25520782: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-21 11:29:16.392  5552  5552 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-21 11:29:16.392  5051  5051 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 11:29:16.395   397   498 D audioserver: FGS Logger Transaction failed
+12-21 11:29:16.396   397   498 D audioserver: -129
+12-21 11:29:16.454  5051  5238 D EGL_emulation: app_time_stats: avg=115.18ms min=63.26ms max=308.46ms count=9
+12-21 11:29:16.460  5051  5051 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@com.jarvis.assistant.debug>
+12-21 11:29:16.516  1517  1517 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-21 11:29:16.645  5051  5051 I JARVIS  : submit: reply saved
+12-21 11:29:16.646  3079  3148 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 11:29:16.646  3079  3148 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 11:29:16.647  3079  3140 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 11:29:16.647  3079  3140 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 11:29:16.647  3079  3148 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 11:29:16.648  3079  3148 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 11:29:16.648  3079  3148 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 11:29:16.648  3079  3148 I GoogleTTSServiceImpl: For default lang en-in is name en-IN-language (en-in-x-enc-server)
+12-21 11:29:16.648  3079  3148 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 11:29:16.649  3079  3148 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 11:29:16.781  5572  5572 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-21 11:29:16.796  3079  5263 I GoogleTTSServiceImpl: Synthesis request for locale eng-IND and name en-IN-language
+12-21 11:29:16.797  3079  5263 I GoogleTTSServiceImpl: TTS dispatch: en-in-x-enc-lstm-embedded
+12-21 11:29:16.905   842   896 D SplashScreenView: Build android.window.SplashScreenView{2d22fed V.E...... ......ID 0,0-0,0}
+12-21 11:29:16.905   842   896 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-21 11:29:16.905   842   896 D SplashScreenView: Branding: view: android.view.View{c66ce22 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-21 11:29:16.911  5051  5051 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@8aa3289 in: PAUSED
+12-21 11:29:16.911  5051  5051 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.jarvis.assistant.MainActivity@8aa3289
+12-21 11:29:16.964   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-21 11:29:17.091   397  3782 D AudioFlinger: Client defaulted notificationFrames to 2048 for frameCount 4096
+12-21 11:29:17.093   397  3782 D AF::TrackHandle: OpPlayAudio: track:67 usage:1 not muted
+12-21 11:29:17.126   397  3782 D audioserver: FGS Logger Transaction failed
+12-21 11:29:17.126   397  3782 D audioserver: -129
+12-21 11:29:17.232  5552  5782 I Nearby  : [MBleClient] Start ble scanning from NearbyDirect:BluetoothAdapterWrapper, context tag = nearby_messages [CONTEXT service_id=49 ]
+12-21 11:29:17.245  5552  5782 D BluetoothAdapter: isLeEnabled(): ON
+12-21 11:29:17.256  5845  5894 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-21 11:29:17.256   397   498 D AudioFlinger: mixer(0x73add8733930) throttle end: throttle time(26)
+12-21 11:29:17.258  5051  5051 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@com.jarvis.assistant.debug>
+12-21 11:29:17.258  1033  1370 D BtGatt.GattService: stopScan() - queue size =2
+12-21 11:29:17.259  1033  1370 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-21 11:29:17.259  1033  1370 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
+12-21 11:29:17.267  1033  1359 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10131]]
+12-21 11:29:17.270  1033  1359 D BtGatt.ScanManager: stop gattClientScanNative
+12-21 11:29:17.271  1033  1359 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
+12-21 11:29:17.271  1033  1262 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:193 unregister_client: Client unregistered
+12-21 11:29:17.271  1033  1262 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:197 unregister_client: Cancelled address rotation alarm
+12-21 11:29:17.271  1033  1359 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-21 11:29:17.272  1033  1329 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-21 11:29:17.272  1033  1329 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-21 11:29:17.272  1033  1359 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-21 11:29:17.272  1033  1329 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-21 11:29:17.272  1033  1329 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-21 11:29:17.272  1033  1359 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-21 11:29:17.272  1033  1329 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-21 11:29:17.272  1033  1329 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-21 11:29:17.272  1033  1359 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-21 11:29:17.272  1033  1329 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-21 11:29:17.273  1033  1329 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-21 11:29:17.273  1033  1359 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-21 11:29:17.273  1033  1329 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-21 11:29:17.273  1033  1329 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-21 11:29:17.273  1033  1359 D BtGatt.ScanManager: configureRegularScanParams() - queue=1
+12-21 11:29:17.273  1033  1359 D BtGatt.ScanManager: configureRegularScanParams() - queue empty, scan stopped
+12-21 11:29:17.274  1033  1370 D BtGatt.GattService: unregisterScanner() - scannerId=2
+12-21 11:29:17.274  1033  1370 I bt_stack: [INFO:le_scanning_manager.cc(162)] Unregister in shim layer, scanner_id:2
+12-21 11:29:17.275  5552  5782 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= OPPORTUNISTIC, filters size = 5 [CONTEXT service_id=49 ]
+12-21 11:29:17.275  5552  5782 D BluetoothAdapter: isLeEnabled(): ON
+12-21 11:29:17.275  1033  1370 D BtGatt.GattService: registerScanner() - UUID=71a5a653-cd5d-4b06-91ca-81356f6f9c54
+12-21 11:29:17.276  1033  1370 I bt_stack: [INFO:le_scanning_manager.cc(155)] RegisterScanner in shim layer
+12-21 11:29:17.276  1033  1329 D BtGatt.GattService: onScannerRegistered() - UUID=71a5a653-cd5d-4b06-91ca-81356f6f9c54, scannerId=2, status=0
+12-21 11:29:17.276  5552  5761 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=2 mScannerId=0
+12-21 11:29:17.276  1033  1370 D BtGatt.GattService: start scan with filters
+12-21 11:29:17.277  1033  1370 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+12-21 11:29:17.279   397   498 D AudioFlinger: mixer(0x73add8733930) throttle end: throttle time(11)
+12-21 11:29:17.285  1033  1370 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10131]]
+12-21 11:29:17.285  1033  1370 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-21 11:29:17.285  1033  1370 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
+12-21 11:29:17.286  1033  1359 D BtGatt.ScanManager: handling starting scan
+12-21 11:29:17.393  1033  1359 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-21 11:29:17.393  1033  1359 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-21 11:29:17.404  5552  5557 I .gms.persistent: Compiler allocated 5018KB to compile void bwhy.C(java.util.Set, long, dmuh, dmui, java.util.List, java.util.LinkedHashMap, dzew, bwhx, boolean)
+12-21 11:29:17.690  5572  5572 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdh.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-21 11:29:17.690  5572  5572 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdh.service.listener.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-21 11:29:17.714  1715  2250 I A       : group apa_head_suggest not present without account in *
+12-21 11:29:17.715  1715  2250 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.002S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT1M55.972S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT36.23S (THIRTY_SECONDS_TO_ONE_MINUTE))
+12-21 11:29:17.716   520  1656 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-21 11:29:17.719  1715  2250 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
+12-21 11:29:17.794  1073  2176 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=29, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@ed2b1fe
+12-21 11:29:17.850   397   498 D AudioFlinger: mixer(0x73add8733930) throttle end: throttle time(31)
+12-21 11:29:17.886  1715  2762 I A       : Using proto config with mendel
+12-21 11:29:17.896  1610  2049 I AiAiEcho: Predicting[0]:
+12-21 11:29:17.896  1610  2049 I AiAiEcho: EchoTargets:
+12-21 11:29:17.896  1610  2049 I AiAiEcho: Filtered by AiAi flag check:
+12-21 11:29:17.896  1610  2049 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-21 11:29:17.896  1610  2049 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-21 11:29:17.920   520  1932 I ImeTracker: com.google.android.apps.nexuslauncher:1554b440: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-21 11:29:17.937  5572  5572 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-21 11:29:17.990  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():2241
+12-21 11:29:17.992   397   498 D AudioFlinger: mixer(0x73add8733930) throttle end: throttle time(33)
+12-21 11:29:17.992  1517  1517 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-21 11:29:17.992  1517  1517 I InputBundle: InputBundle.consumeEvent():923 Skip consuming an event as keyboard status is 0
+12-21 11:29:17.993  1517  1517 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+12-21 11:29:17.993  1517  1517 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+12-21 11:29:17.995  1517  1517 I AndroidIME: AbstractIme.onDeactivate():207 LatinIme.onDeactivate()
+12-21 11:29:17.996  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-21 11:29:17.997  5845  5845 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@575198b
+12-21 11:29:17.999   520  2718 W InputManager-JNI: Input channel object '3204bc1 com.jarvis.assistant.debug.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-21 11:29:18.000   842   894 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@1aedde9
+12-21 11:29:18.001   520  2714 W InputManager-JNI: Input channel object 'e327924 Splash Screen com.jarvis.assistant.debug.test (client)' was disposed without first being removed with the input manager!
+12-21 11:29:18.013  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-21 11:29:18.014  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+12-21 11:29:18.025  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-21 11:29:18.045   397   498 D AudioFlinger: mixer(0x73add8733930) throttle end: throttle time(7)
+12-21 11:29:18.057  1517  1517 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-21 11:29:18.062  1517  1596 W ModuleManager: ModuleManager.loadModule():450 Module jjj is not available
+12-21 11:29:18.062  1517  1596 I NebulaeTrainingCacheMetricsProcessor: NebulaeTrainingCacheMetricsProcessor.processEndSession():447 No input action collection in this session, skip logging.
+12-21 11:29:18.093   397   498 D AudioFlinger: mixer(0x73add8733930) throttle end: throttle time(33)
+12-21 11:29:18.097  1715  2762 I A       : Using proto config with mendel
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil:  query= size=15
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=prince william kate christmas card,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=prince william kate christmas card searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: e4733ae4-c1f9-4c35-87b0-486cbfada7ec
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=anthropic rattle programming language,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=anthropic rattle programming language searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 7a0a77dc-15a6-4350-bcba-bb3b5c657beb
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=iceland polar bears,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=iceland polar bears searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 12ca06dd-e2af-4ba4-b00f-a9c171d2ae07
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=cleveland browns playoff chances,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=cleveland browns playoff chances searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: ad4fb10a-4871-4c28-8dff-af07a7002106
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=power outages,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=power outages searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 5fb780d0-df31-4ce0-8628-dc67ba7d73f7
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=samsung galaxy s27 ultra,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=samsung galaxy s27 ultra searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: a495fc3a-eee8-4387-a1d2-c1e1bf86261b
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=mukesh gowda bigg boss,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=mukesh gowda bigg boss searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 8fd14ddc-4fcf-46a5-b9c3-5252e7e5ef23
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=devin haney vs liam paro fight,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=devin haney vs liam paro fight searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: a7a6e874-fd96-408e-b453-f3b8ab271fb6
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=birch swinnerton dyer conjecture openai,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=birch swinnerton dyer conjecture openai searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: e33a19a5-d49a-49e0-a99a-f5914c9d6f3c
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=ukraine crimea bridge attack,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=ukraine crimea bridge attack searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 89d92db9-6e03-4708-8d20-e456cb230fbe
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nicole kidman messy updo waves,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=nicole kidman messy updo waves searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 78f49ef2-c3de-4eae-aa81-8a2af0ebbc6f
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=seattle airport flights,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=seattle airport flights searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: eb857219-86db-4fe9-809f-67ea41793288
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=denver broncos vs buffalo bills,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=denver broncos vs buffalo bills searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 33149e26-606e-4a54-ac44-89be6529bce9
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=santa barbara half marathon 2026,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=santa barbara half marathon 2026 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 22b2d853-b3a6-495d-8c0d-60085168d9a2
+12-21 11:29:18.162  1073  1073 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=csg forte cyber attack,group_id=web31421,response_id=761ecdb2-6e05-43a6-846b-2fe12d4b6f29,support_query_builder=false,} searchAction=csg forte cyber attack searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 9a7f0703-8fb6-4de3-81af-7e7583d0e4ff
+12-21 11:29:18.170  5051  5051 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@8aa3289 in: STOPPED
+12-21 11:29:18.170   842   915 D EGL_emulation: app_time_stats: avg=2898.33ms min=2898.33ms max=2898.33ms count=1
+12-21 11:29:18.174  5051  5051 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.jarvis.assistant.MainActivity@8aa3289
+12-21 11:29:18.194  1517  1648 D EGL_emulation: app_time_stats: avg=1859.44ms min=1859.44ms max=1859.44ms count=1
+12-21 11:29:18.280   397   498 D AudioFlinger: mixer(0x73add8733930) throttle end: throttle time(10)
+12-21 11:29:18.289  3079  3140 D AudioTrack: stop(27): called with 28576 frames delivered
+12-21 11:29:18.290  3079  5263 I EventProcessor: synthesizeMarkup call to callback.audioAvailable failed: -1
+12-21 11:29:18.292  3079  5263 E LocalSynthesizer: synthesizeWithoutLoadingVoice() failed
+12-21 11:29:18.296  5051  5051 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@8aa3289 in: DESTROYED
+12-21 11:29:18.296  5051  5051 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-21 11:29:18.302  5051  5051 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@85894559 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@62335b5
+12-21 11:29:18.303  5051  5051 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@6c292bd
+12-21 11:29:18.304   520  1932 W InputManager-JNI: Input channel object '280074b com.jarvis.assistant.debug/com.jarvis.assistant.MainActivity (client)' was disposed without first being removed with the input manager!
+12-21 11:29:18.307  5051  5188 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@2d365d5]
+12-21 11:29:18.310  5051  5051 I ImeTracker: com.google.android.apps.nexuslauncher:1554b440: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-21 11:29:18.311  5051  5051 I ImeTracker: com.jarvis.assistant.debug:f3e4aed7: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-21 11:29:18.312  5051  5051 I ImeTracker: com.jarvis.assistant.debug:f3e4aed7: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-21 11:29:18.313  5051  5188 I TestRunner: finished: reminderNeedsTimeThenIsScheduled(com.jarvis.assistant.SmokeTest)
