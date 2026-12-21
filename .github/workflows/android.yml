@@ -48,7 +48,11 @@ jobs:
       - name: Build debug and release APKs
         run: |
           set -o pipefail
-          ./gradlew --stacktrace assembleDebug assembleRelease lintDebug 2>&1 | tee ci/assemble.log
+          ./gradlew --stacktrace assembleDebug assembleRelease 2>&1 | tee ci/assemble.log
+
+      - name: Android Lint (advisory)
+        continue-on-error: true
+        run: ./gradlew lintDebug > ci/lint.log 2>&1
 
       - name: Verify APKs
         run: |

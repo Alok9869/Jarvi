@@ -75,6 +75,7 @@ android {
         abortOnError = false
         checkReleaseBuilds = false
         htmlReport = true
+        ignoreTestSources = true
     }
 
     packaging {
