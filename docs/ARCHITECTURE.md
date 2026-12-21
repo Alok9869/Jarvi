@@ -20,7 +20,9 @@ UI (Compose screens) ──► ViewModels ──► Repositories ──► Room 
 | `data.prefs` | `SettingsRepository` on DataStore Preferences. |
 | `system` | `AlarmScheduler` (exact alarms when permitted, inexact fallback), `AlarmReceiver` (reminder/focus notifications, Done/Snooze actions), `BootReceiver` (restore alarms after reboot, update, time or time-zone change), `BriefingScheduler` + WorkManager workers, notification channels, connectivity and battery-saver status. |
 | `voice` | `SpeechController` (Android `SpeechRecognizer`, push-to-talk, offline preferred, RMS level for the orb), `TtsController` (Android TTS, word-boundary ticks for the waveform), `SoundSynth` (start-up chime synthesised at runtime). |
-| `ui` | Theme, the animated `JarvisOrb`, and screens: assistant, Command Center, Schedule, Finance, Knowledge (notes + Markdown editor/preview), Memory, Settings. |
+| `tools` | **Pure Kotlin.** JSON parser/formatter/diff, XML formatter, Base64/UUID, cron parser with next-run calculation, ICS export/import, and the HTTP client for the REST tester (credential masking). JVM unit-tested. |
+| `system/Automations.kt` | `AutomationEngine`: trigger → condition → action, with a 15-minute WorkManager check, duplicate-run keys, a mutex against overlap, run history, and event hooks via `AppEvents`. |
+| `ui` | Theme, the animated `JarvisOrb`, charts, and screens: assistant, Command Center, Schedule (list/day/week/month), Finance, More hub, Developer, Knowledge, Lifestyle, Adventure (+ trip detail), Automations, Memory, Settings. |
 
 ## Command flow
 
@@ -44,7 +46,7 @@ The same `AssistantBackend` interface is the intended boundary for the Phase 3 o
 
 ## Privacy
 
-- No `INTERNET` permission; only `ACCESS_NETWORK_STATE` for the status chip.
+- `INTERNET` is used only by the REST client on Send; `ACCESS_NETWORK_STATE` drives the status chip. No analytics or background network calls.
 - `allowBackup=false` and data-extraction rules exclude all app data from cloud backup and device transfer.
 - Microphone is used only between tapping the mic and the end of the utterance.
 - Memories are stored only on explicit request and can be inspected, edited, exported or deleted.
@@ -52,4 +54,8 @@ The same `AssistantBackend` interface is the intended boundary for the Phase 3 o
 
 ## Database
 
-Room version 1 with exported schema JSON. `JarvisDatabase.MIGRATIONS` is where versioned migrations are added; there are none yet because this is the first schema.
+Room version 2. Schemas are exported to `app/schemas` by the Room Gradle plugin and committed. v1 → v2 is a Room `AutoMigration` (new tables plus nullable/defaulted columns: `tasks.parentId`, `tasks.tags`, `transactions.tripId`), verified by `MigrationTest` on the CI emulator with real v1 data. Backups include every table; Phase 2 tables are dumped generically with their ids so relationships survive a restore.
+
+## Network
+
+The only network code is `tools/ApiClient` (HttpURLConnection), called from the REST client screen when the user presses Send. Header values that look like credentials (Authorization, Cookie, API keys, tokens, secrets) are masked before history is saved, and masked values aren't restored when a request is reloaded.

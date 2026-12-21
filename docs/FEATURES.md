@@ -2,56 +2,55 @@
 
 ✅ implemented in this build · ◐ partial (see note) · ⏳ planned for a later phase
 
-## Core (Phase 1)
+## Phases 1 and 2
 
 | Area | Feature | Status |
 |---|---|---|
 | Platform | Native Kotlin + Compose, Material 3 custom theme, Room, Flow, Hilt, MVVM, DataStore, WorkManager, AlarmManager | ✅ |
-| Platform | Works offline, data on device, no sign-in, no paid APIs, no INTERNET permission | ✅ |
-| Visuals | Black OLED background, blue/cyan/violet accents, 4 selectable themes | ✅ |
-| Visuals | Animated 3-D orb, rotating rings, particles; idle/listening/processing/speaking/success/error states | ✅ |
-| Visuals | Listening waves follow microphone level; speaking waveform pulses on TTS word boundaries | ✅ |
-| Visuals | Online/offline status chip | ✅ |
-| Visuals | Animation intensity slider, low-power mode, auto low-power with Battery Saver, pause in background | ✅ |
-| Visuals | Haptics toggle, synthesised start-up chime, immersive full-screen toggle | ✅ |
-| Voice | Push-to-talk, speech-to-text, text-to-speech, typed commands | ✅ |
-| Voice | Voice selection, speed and pitch | ✅ |
-| Voice | Conversation history (stored locally, clearable) | ✅ |
-| Voice | Context-aware follow-ups | ✅ |
-| Voice | English, Hindi, Kannada | ◐ Recognition/TTS use the device's language packs; command grammar is English plus some Hindi/Kannada keywords |
-| Voice | Wake word | ⏳ Not implemented (no always-on mic) |
-| Voice | Vosk / whisper.cpp offline STT | ⏳ |
-| Engine | Deterministic intent engine, date/time parsing, amount/category extraction, undo | ✅ (37 JVM unit tests) |
-| AI | Standard mode (rule-based) | ✅ |
-| AI | Advanced mode (llama.cpp, GGUF import, streaming) | ⏳ Phase 3 |
-| Dashboard | Clock, greeting, agenda, reminders, tasks, monthly expenses vs budgets, savings, notes, focus timer, quick actions | ✅ |
+| Platform | Works offline, data on device, no sign-in, no paid APIs | ✅ |
+| Platform | Database v1 → v2 upgrade keeps existing data (Room AutoMigration, tested on emulator) | ✅ |
+| Visuals | Black OLED UI, 4 themes, animated 3-D orb with idle/listening/processing/speaking/success/error states | ✅ |
+| Visuals | Mic-reactive waves, speech waveform, online/offline chip, intensity slider, low-power mode, pause in background | ✅ |
+| Visuals | Haptics, synthesised start-up chime, immersive mode | ✅ |
+| Navigation | JARVIS · Center · Schedule · Finance · More (Developer, Knowledge, Lifestyle, Adventure, Automations, Memory, Settings) | ✅ |
+| Voice | Push-to-talk, speech-to-text, TTS, typed commands, voice/speed/pitch, history, follow-ups, undo | ✅ |
+| Voice | English, Hindi, Kannada | ◐ Recognition/TTS use device language packs; grammar is English plus some Hindi/Kannada keywords |
+| Voice | Phase 2 commands: health logs, habits, fuel/odometer, DSA/learning items, Pomodoro, project status, finance summary, UUID | ✅ |
+| Voice | Wake word; Vosk / whisper.cpp offline STT | ⏳ |
+| AI | Standard mode (deterministic engine) | ✅ |
+| AI | Advanced mode (llama.cpp, GGUF, streaming) | ⏳ Phase 3 |
+| Dashboard | Clock, greeting, agenda, reminders, tasks, expenses vs budgets, savings, notes, focus/Pomodoro, quick actions, habit progress, active projects | ✅ |
 | Dashboard | Reorder/hide cards, choose quick actions | ✅ |
-| Dashboard | Active projects, habit progress, weather | ⏳ (modules not in this phase; weather would need network) |
-| Schedule | Tasks and reminders, priorities, deadlines, recurrence (daily/weekly/monthly), notifications with Done/Snooze | ✅ |
-| Schedule | Today / Upcoming / Overdue / All / Done views, overdue notification | ✅ |
-| Schedule | Exact-alarm, notification and battery-optimisation status with fix links | ✅ |
-| Schedule | Reminders restored after reboot, update, time/zone change | ✅ |
-| Schedule | Focus timer with completion notification | ✅ |
-| Schedule | Subtasks, tags, day/week/month calendar views, ICS import/export, full Pomodoro cycles | ⏳ Phase 2 |
-| Finance | Income and expenses, ₹ default with Indian digit grouping | ✅ |
-| Finance | Default + custom categories, monthly budgets, savings goals | ✅ |
-| Finance | Category donut, 6-month trend, month-over-month comparison, search | ✅ |
-| Finance | CSV import and export | ✅ |
-| Finance | Recurring expenses, EMI tracking | ⏳ Phase 2 |
-| Knowledge | Markdown notes with preview, code highlighting, tags, favourites, search, [[note links]] | ✅ |
-| Knowledge | Assistant can create and search notes | ✅ |
-| Knowledge | Folders, journal, bookmarks, attachments, FTS index | ⏳ |
-| Memory | Explicit "remember that…", recall, inspect/edit/export/delete UI | ✅ |
-| Briefings | Morning/evening briefings from real data (spoken + visual); optional daily notifications | ✅ (notifications are approximate-time) |
-| Privacy | Confirm destructive actions, JSON backup/restore, delete all data, excluded from cloud backup | ✅ |
+| Dashboard | Weather | ⏳ (would need a network weather source) |
+| Schedule | Tasks, reminders, priorities, deadlines, recurrence, notifications with Done/Snooze, overdue alerts | ✅ |
+| Schedule | List, day, week and month views (recurring items shown on every occurrence) | ✅ |
+| Schedule | Subtasks, tags with tag filter | ✅ |
+| Schedule | ICS export and import | ✅ |
+| Schedule | Focus timer and Pomodoro (4 × 25 min with 5/15 min breaks, automatic) | ✅ |
+| Schedule | Reminders restored after reboot, update, time/zone change; permission status with fixes | ✅ |
+| Finance | Income/expenses, ₹ with Indian grouping, categories, budgets, savings goals, charts, comparisons, search, CSV import/export | ✅ |
+| Finance | Trip expenses linked to trips; fuel/service costs recorded from the motorcycle log | ✅ |
+| Finance | Recurring expenses, EMI tracking | ⏳ |
+| Developer | Projects with deadlines and milestones | ✅ |
+| Developer | Java, Spring Boot, DSA (with difficulty stats), system design and interview trackers, with starter roadmaps | ✅ |
+| Developer | Code snippet manager with highlighting and copy | ✅ |
+| Developer | JSON format/minify/validate/compare, XML formatter, Base64, UUID, cron explainer with next runs (all offline) | ✅ |
+| Developer | REST client: methods, headers, body, formatted response, history with credentials masked | ✅ |
+| Developer | GitHub repository and link bookmarks (opened only after confirmation) | ✅ |
+| Knowledge | Markdown notes, preview, code highlighting, tags, favourites, search, note links | ✅ |
+| Knowledge | Folders, journal, attachments, FTS index | ⏳ |
+| Memory | Explicit remember/recall, inspect/edit/export/delete | ✅ |
+| Lifestyle | Habits with weekly targets, 7-day grid and streaks | ✅ |
+| Lifestyle | Workout, sleep, blood glucose, insulin, smoking and health-note logs with charts and trends (records only, no medical advice) | ✅ |
+| Adventure | Trips with dates, budget vs spend, auto riding checklist, journal with photos | ✅ |
+| Adventure | Motorcycle log: fuel, service, repair, odometer; mileage, monthly fuel spend, next-service warnings and reminders | ✅ |
+| Adventure | Location-based trip recording | ⏳ |
+| Automations | Triggers (daily, weekly, expense added, task completed, deadline approaching), conditions, validated actions | ✅ |
+| Automations | Visual builder, 6 templates, enable/disable, test run, execution history, duplicate-run prevention | ✅ |
+| Briefings | Morning/evening briefings with habits and study; choose sections; optional notifications | ✅ |
+| Privacy | Confirm destructive actions; backup/restore includes all modules; delete all data; excluded from cloud backup | ✅ |
 | Privacy | PIN/biometric lock, Keystore encryption, encrypted backups | ⏳ |
 
-## Later phases
+## Phase 3 (next)
 
-| Phase | Module |
-|---|---|
-| 2 | Developer workspace (projects, trackers, snippets, JSON/XML/Base64/UUID/cron tools, REST client, GitHub bookmarks) |
-| 2 | Calendar views, ICS, subtasks, habits, Lifestyle/health journal, Travel & motorcycle, Automation engine |
-| 3 | llama.cpp native inference, model manager, local document retrieval, streaming responses, thermal monitoring |
-
-Asking JARVIS to open a later-phase section (e.g. "Open my developer workspace") gets an honest "not in this build yet" reply; there are no placeholder screens or dead buttons for them.
+On-device language model via llama.cpp (GGUF import, model manager, streaming, context, thermal/memory monitoring, automatic fallback), local document retrieval, app lock and encrypted backups.

@@ -8,6 +8,8 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performImeAction
 import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.printToLog
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Rule
 import org.junit.Test
@@ -29,14 +31,25 @@ class SmokeTest {
         rule.waitUntilAtLeastOneExists(hasText("₹321", substring = true), 10_000)
     }
 
-    private fun say(text: String, expect: String) {
+    private fun say(text: String, expect: String?) {
         rule.onNode(hasSetTextAction()).performTextInput(text)
         rule.onNode(hasSetTextAction()).performImeAction()
-        rule.waitUntilAtLeastOneExists(hasText(expect, substring = true), 10_000)
+        if (expect != null) waitFor(hasText(expect, substring = true))
+    }
+
+    /** Waits generously (first launch on a CI emulator is slow) and dumps the screen if it fails. */
+    private fun waitFor(matcher: androidx.compose.ui.test.SemanticsMatcher, timeoutMs: Long = 30_000) {
+        try {
+            rule.waitUntilAtLeastOneExists(matcher, timeoutMs)
+        } catch (e: Throwable) {
+            rule.onRoot().printToLog("JARVIS_TREE")
+            throw e
+        }
     }
 
     @Test fun phase2VoiceCommands() {
-        rule.waitUntilAtLeastOneExists(hasSetTextAction(), 10_000)
+        waitFor(hasSetTextAction())
+        rule.waitForIdle()
         say("I slept 7 hours", "Logged 7 hours of sleep")
         say("add dsa problem two sum easy", "Two sum")
         say("log fuel 450 rupees 4 litres at 12000 km", "Fuel logged")
@@ -46,8 +59,9 @@ class SmokeTest {
 
     @Test fun developerJsonFormatter() {
         rule.waitUntilAtLeastOneExists(hasSetTextAction(), 10_000)
-        say("open my developer workspace", "Opening Developer workspace")
-        rule.waitUntilAtLeastOneExists(hasText("Tools"), 10_000)
+        // The reply navigates straight to the workspace, so wait for the screen, not the chat text.
+        say("open my developer workspace", null)
+        waitFor(hasText("Tools"))
         rule.onNodeWithText("Tools").performClick()
         rule.waitUntilAtLeastOneExists(hasSetTextAction(), 10_000)
         rule.onNode(hasSetTextAction()).performTextInput("{\"b\":1,\"a\":[true]}")

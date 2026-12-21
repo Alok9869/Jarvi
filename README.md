@@ -1,8 +1,8 @@
 # JARVIS — on-device personal assistant for Android
 
-JARVIS is a native Android app (Kotlin, Jetpack Compose) that works entirely on your phone: no account, no server, no paid API, and no internet permission. You talk to it (push-to-talk) or type, and a deterministic command engine turns what you say into reminders, tasks, expenses, notes and memories stored locally in Room.
+JARVIS is a native Android app (Kotlin, Jetpack Compose) that works entirely on your phone: no account, no server, no paid API. You talk to it (push-to-talk) or type, and a deterministic command engine turns what you say into reminders, tasks, expenses, notes, health logs and more, stored locally in Room. The only network use is the developer REST client, when you press Send.
 
-This is the **Phase 1** build: the assistant, Command Center, Schedule, Finance, Knowledge and Memory. Later phases are listed in [docs/FEATURES.md](docs/FEATURES.md).
+This is the **Phase 2** build: assistant, Command Center, Schedule (with calendar, subtasks, ICS, Pomodoro), Finance, Developer workspace, Knowledge, Lifestyle, Adventure, Automations and Memory. See [docs/FEATURES.md](docs/FEATURES.md).
 
 ## Install the APK
 
@@ -33,6 +33,12 @@ The APK is a debug-signed build, so it installs directly but can't be updated by
 | "Take a note: buy chain lube" / "Search my notes for Kafka" | Notes |
 | "Mark learn Kafka as done" | Completes a task |
 | "Give me my morning briefing" / "How was my day?" | Briefings built from real data |
+| "Start a pomodoro" | 4 × 25-minute rounds with automatic breaks |
+| "I worked out for 30 minutes" / "I slept 7 hours" / "blood sugar 110 fasting" | Health journal entries |
+| "Mark habit meditation done" | Ticks today's habit |
+| "Log fuel 500 rupees 4 litres at 12400 km" | Motorcycle log + Petrol expense, mileage, service warning |
+| "Add DSA problem two sum easy" | DSA tracker |
+| "Show my projects" / "Weekly finance summary" | Summaries from your data |
 | "Undo" | Reverses the last thing JARVIS created |
 
 Hindi and Kannada: speech recognition and speech output use those languages when your phone has them installed. The command grammar is English, with a small set of Hindi/Kannada keywords (e.g. "पेट्रोल के लिए 300 रुपये जोड़ो").
