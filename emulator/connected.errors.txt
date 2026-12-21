@@ -1,6 +1,6 @@
-99:com.jarvis.assistant.SmokeTest > phase2VoiceCommands[emulator-5554 - 14] [31mFAILED [0m
-100:	androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 30000 ms
-108:Tests on emulator-5554 - 14 failed: There was 1 failure(s).
-110:> Task :app:connectedDebugAndroidTest FAILED
-117:* What went wrong:
-133:BUILD FAILED in 2m 6s
+102:com.jarvis.assistant.SmokeTest > phase2VoiceCommands[emulator-5554 - 14] [31mFAILED [0m
+103:	androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 30000 ms
+110:Tests on emulator-5554 - 14 failed: There was 1 failure(s).
+112:> Task :app:connectedDebugAndroidTest FAILED
+119:* What went wrong:
+135:BUILD FAILED in 5m 26s

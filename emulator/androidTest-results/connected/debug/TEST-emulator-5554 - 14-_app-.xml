@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<testsuite name="com.jarvis.assistant.MigrationTest" tests="5" failures="1" errors="0" skipped="0" time="56.642" timestamp="2026-12-21T10:52:32" hostname="localhost">
+<testsuite name="com.jarvis.assistant.MigrationTest" tests="5" failures="1" errors="0" skipped="0" time="66.212" timestamp="2026-12-21T11:08:24" hostname="localhost">
   <properties>
     <property name="device" value="emulator-5554 - 14" />
     <property name="flavor" value="" />
     <property name="project" value=":app" />
   </properties>
-  <testcase name="v1ToV2KeepsData" classname="com.jarvis.assistant.MigrationTest" time="0.162" />
-  <testcase name="phase2VoiceCommands" classname="com.jarvis.assistant.SmokeTest" time="36.318">
+  <testcase name="v1ToV2KeepsData" classname="com.jarvis.assistant.MigrationTest" time="0.143" />
+  <testcase name="phase2VoiceCommands" classname="com.jarvis.assistant.SmokeTest" time="39.821">
     <failure>androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 30000 ms
 at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
 at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
@@ -17,7 +17,7 @@ at com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:37)
 at com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:53)
 </failure>
   </testcase>
-  <testcase name="developerJsonFormatter" classname="com.jarvis.assistant.SmokeTest" time="8.492" />
-  <testcase name="typedExpenseCommandIsRecorded" classname="com.jarvis.assistant.SmokeTest" time="4.524" />
-  <testcase name="reminderNeedsTimeThenIsScheduled" classname="com.jarvis.assistant.SmokeTest" time="6.194" />
+  <testcase name="developerJsonFormatter" classname="com.jarvis.assistant.SmokeTest" time="10.527" />
+  <testcase name="typedExpenseCommandIsRecorded" classname="com.jarvis.assistant.SmokeTest" time="7.804" />
+  <testcase name="reminderNeedsTimeThenIsScheduled" classname="com.jarvis.assistant.SmokeTest" time="7.023" />
 </testsuite>

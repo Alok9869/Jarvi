@@ -2,6 +2,6 @@ Starting: Intent { cmp=com.jarvis.assistant.debug/com.jarvis.assistant.MainActiv
 Status: ok
 LaunchState: COLD
 Activity: com.jarvis.assistant.debug/com.jarvis.assistant.MainActivity
-TotalTime: 4300
-WaitTime: 4307
+TotalTime: 5744
+WaitTime: 5758
 Complete

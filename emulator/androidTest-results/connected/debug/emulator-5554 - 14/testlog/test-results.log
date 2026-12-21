@@ -91,7 +91,7 @@ INSTRUMENTATION_STATUS: test=reminderNeedsTimeThenIsScheduled
 INSTRUMENTATION_STATUS_CODE: 0
 INSTRUMENTATION_RESULT: stream=
 
-Time: 55.77
+Time: 65.559
 There was 1 failure:
 1) phase2VoiceCommands(com.jarvis.assistant.SmokeTest)
 androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 30000 ms
