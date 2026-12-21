@@ -22,8 +22,8 @@
 > Task :app:compileDebugJavaWithJavac UP-TO-DATE
 > Task :app:preReleaseBuild UP-TO-DATE
 > Task :app:generateReleaseBuildConfig FROM-CACHE
-> Task :app:generateReleaseResValues FROM-CACHE
 > Task :app:checkReleaseAarMetadata
+> Task :app:generateReleaseResValues FROM-CACHE
 > Task :app:mapReleaseSourceSetPaths
 > Task :app:generateReleaseResources FROM-CACHE
 > Task :app:mergeReleaseResources FROM-CACHE
@@ -31,8 +31,10 @@
 > Task :app:parseReleaseLocalResources FROM-CACHE
 > Task :app:createReleaseCompatibleScreenManifests
 > Task :app:extractDeepLinksRelease FROM-CACHE
-> Task :app:processReleaseMainManifest
-> Task :app:processReleaseManifest
+> Task :app:processReleaseMainManifest FROM-CACHE
+> Task :app:processReleaseManifest FROM-CACHE
+> Task :app:processReleaseManifestForPackage FROM-CACHE
+> Task :app:processReleaseResources FROM-CACHE
 > Task :app:javaPreCompileRelease FROM-CACHE
 > Task :app:mergeDebugShaders UP-TO-DATE
 > Task :app:compileDebugShaders NO-SOURCE
@@ -43,12 +45,11 @@
 > Task :app:hiltAggregateDepsDebug UP-TO-DATE
 > Task :app:hiltJavaCompileDebug UP-TO-DATE
 > Task :app:transformDebugClassesWithAsm UP-TO-DATE
+> Task :app:kspReleaseKotlin
 > Task :app:dexBuilderDebug
 > Task :app:mergeDebugGlobalSynthetics FROM-CACHE
 > Task :app:processDebugJavaRes UP-TO-DATE
-> Task :app:processReleaseManifestForPackage
 > Task :app:checkDebugDuplicateClasses
-> Task :app:processReleaseResources
 > Task :app:mergeDebugJavaResource
 
 > Task :app:configureCMakeRelease[arm64-v8a]
@@ -57,21 +58,20 @@ C/C++: CMAKE_BUILD_TYPE=Release
 > Task :app:mergeExtDexDebug FROM-CACHE
 > Task :app:mergeLibDexDebug FROM-CACHE
 > Task :app:mergeProjectDexDebug
-> Task :app:kspReleaseKotlin
-> Task :app:buildCMakeRelease[arm64-v8a]
-
-> Task :app:configureCMakeRelease[x86_64]
-C/C++: CMAKE_BUILD_TYPE=Release
-
 > Task :app:compileReleaseKotlin
-> Task :app:buildCMakeRelease[x86_64]
+> Task :app:buildCMakeRelease[arm64-v8a]
 
 > Task :app:compileReleaseKotlin
 w: file:///home/runner/work/Jarvi/Jarvi/app/src/main/java/com/jarvis/assistant/ai/LlmEngine.kt:240:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
 w: file:///home/runner/work/Jarvi/Jarvi/app/src/main/java/com/jarvis/assistant/ui/assistant/AssistantScreen.kt:160:86 'val Icons.Filled.VolumeOff: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.VolumeOff.
 
-> Task :app:compileReleaseJavaWithJavac
+> Task :app:compileReleaseJavaWithJavac FROM-CACHE
 > Task :app:copyRoomSchemas NO-SOURCE
+
+> Task :app:configureCMakeRelease[x86_64]
+C/C++: CMAKE_BUILD_TYPE=Release
+
+> Task :app:buildCMakeRelease[x86_64]
 > Task :app:mergeDebugJniLibFolders
 > Task :app:validateSigningDebug
 > Task :app:writeDebugAppMetadata
@@ -80,14 +80,14 @@ w: file:///home/runner/work/Jarvi/Jarvi/app/src/main/java/com/jarvis/assistant/u
 > Task :app:checkReleaseDuplicateClasses
 > Task :app:mergeReleaseArtProfile
 > Task :app:buildKotlinToolingMetadata
-> Task :app:hiltAggregateDepsRelease FROM-CACHE
-> Task :app:mergeReleaseNativeLibs
 > Task :app:mergeDebugNativeLibs
-> Task :app:hiltJavaCompileRelease
+> Task :app:mergeReleaseNativeLibs
+> Task :app:hiltAggregateDepsRelease FROM-CACHE
+> Task :app:hiltJavaCompileRelease FROM-CACHE
 > Task :app:extractProguardFiles
-> Task :app:processReleaseJavaRes
 > Task :app:stripReleaseDebugSymbols
 > Task :app:stripDebugDebugSymbols
+> Task :app:processReleaseJavaRes
 > Task :app:mergeReleaseJavaResource
 > Task :app:mergeReleaseStartupProfile
 > Task :app:mergeReleaseShaders
@@ -100,22 +100,22 @@ w: file:///home/runner/work/Jarvi/Jarvi/app/src/main/java/com/jarvis/assistant/u
 > Task :app:mergeReleaseGeneratedProguardFiles
 > Task :app:collectReleaseDependencies
 > Task :app:sdkReleaseDependencyData
-> Task :app:writeReleaseAppMetadata
-> Task :app:writeReleaseSigningConfigVersions
 > Task :app:packageDebug
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
 > Task :app:extractReleaseNativeSymbolTables
 > Task :app:expandReleaseArtProfileWildcards
 > Task :app:mergeReleaseNativeDebugMetadata
 > Task :app:minifyReleaseWithR8
-> Task :app:convertShrunkResourcesToBinaryRelease
-> Task :app:optimizeReleaseResources
+> Task :app:convertShrunkResourcesToBinaryRelease FROM-CACHE
+> Task :app:optimizeReleaseResources FROM-CACHE
 > Task :app:compileReleaseArtProfile
 > Task :app:packageRelease
 > Task :app:createReleaseApkListingFileRedirect
 > Task :app:assembleRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797858486534.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797859876725.json
 
-BUILD SUCCESSFUL in 6m 17s
-94 actionable tasks: 55 executed, 15 from cache, 24 up-to-date
+BUILD SUCCESSFUL in 4m 26s
+94 actionable tasks: 47 executed, 23 from cache, 24 up-to-date

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.jarvis.assistant.ai.AiCoreTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-21T13:07:55.198Z" hostname="runnervmee2he" time="0.194">
+<testsuite name="com.jarvis.assistant.ai.AiCoreTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-21T13:31:09.307Z" hostname="ip-10-0-129-96" time="0.11">
   <properties/>
-  <testcase name="promptStaysInsideContextWindow" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.136"/>
-  <testcase name="rejectsNonGguf" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.004"/>
-  <testcase name="readsGgufHeader" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.015"/>
-  <testcase name="retrievalRanksRelevantNote" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.021"/>
-  <testcase name="otherTools" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.005"/>
+  <testcase name="promptStaysInsideContextWindow" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.065"/>
+  <testcase name="rejectsNonGguf" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.003"/>
+  <testcase name="readsGgufHeader" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.012"/>
+  <testcase name="retrievalRanksRelevantNote" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.015"/>
+  <testcase name="otherTools" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.003"/>
   <testcase name="reminderToolUsesDeterministicTimeParser" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.002"/>
-  <testcase name="rejectsUnsafeOrInvalidCalls" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.005"/>
-  <testcase name="parsesAndValidatesExpenseTool" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.005"/>
+  <testcase name="rejectsUnsafeOrInvalidCalls" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.004"/>
+  <testcase name="parsesAndValidatesExpenseTool" classname="com.jarvis.assistant.ai.AiCoreTest" time="0.004"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
