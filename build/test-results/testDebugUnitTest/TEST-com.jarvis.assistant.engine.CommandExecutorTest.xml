@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.jarvis.assistant.engine.CommandExecutorTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-21T08:11:15.448Z" hostname="runnervmee2he" time="0.128">
+<testsuite name="com.jarvis.assistant.engine.CommandExecutorTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-21T10:08:47.052Z" hostname="ip-10-0-143-81" time="0.127">
   <properties/>
-  <testcase name="undoRemovesLastExpense" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.058"/>
-  <testcase name="pastReminderRejected" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.005"/>
+  <testcase name="undoRemovesLastExpense" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.057"/>
+  <testcase name="pastReminderRejected" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.002"/>
   <testcase name="completeTaskByVoice" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.005"/>
-  <testcase name="unavailableSectionIsHonest" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.003"/>
-  <testcase name="reminderFlowAndSchedule" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.025"/>
-  <testcase name="expenseAndBudgetMath" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.022"/>
-  <testcase name="morningBriefingUsesRealData" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.008"/>
+  <testcase name="unavailableSectionIsHonest" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.004"/>
+  <testcase name="reminderFlowAndSchedule" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.028"/>
+  <testcase name="expenseAndBudgetMath" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.021"/>
+  <testcase name="morningBriefingUsesRealData" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.007"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

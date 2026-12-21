@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.jarvis.assistant.engine.IntentParserTest" tests="25" skipped="0" failures="0" errors="0" timestamp="2026-12-21T08:11:15.582Z" hostname="runnervmee2he" time="0.03">
+<testsuite name="com.jarvis.assistant.engine.IntentParserTest" tests="25" skipped="0" failures="0" errors="0" timestamp="2026-12-21T10:08:47.182Z" hostname="ip-10-0-143-81" time="0.035">
   <properties/>
-  <testcase name="expenseSynonymKeepsNote" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.003"/>
-  <testcase name="reminderWithEveningTime" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.0"/>
+  <testcase name="expenseSynonymKeepsNote" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.002"/>
+  <testcase name="reminderWithEveningTime" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
   <testcase name="deadlines" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.0"/>
-  <testcase name="reminderRelative" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
-  <testcase name="income" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
+  <testcase name="reminderRelative" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.002"/>
+  <testcase name="income" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.0"/>
   <testcase name="reminderWithoutTimeThenFollowUp" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
   <testcase name="focusTimer" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
   <testcase name="spendingWeekAndFollowUp" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.002"/>
-  <testcase name="rememberAndRecall" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
+  <testcase name="rememberAndRecall" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.002"/>
   <testcase name="schedule" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
   <testcase name="completeTask" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
-  <testcase name="openDeveloper" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.0"/>
-  <testcase name="budgetRemaining" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
+  <testcase name="openDeveloper" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
+  <testcase name="budgetRemaining" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.0"/>
   <testcase name="misc" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
   <testcase name="expenseFollowUp" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
   <testcase name="notes" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
   <testcase name="expenseRupees" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
   <testcase name="briefing" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
-  <testcase name="reminderWithWakeWordAndTomorrow" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
-  <testcase name="expenseHindi" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.003"/>
+  <testcase name="reminderWithWakeWordAndTomorrow" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.003"/>
+  <testcase name="expenseHindi" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.002"/>
   <testcase name="reminderBareHourAfterMorningMeansEvening" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.0"/>
   <testcase name="expenseNumberWords" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
   <testcase name="createTask" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
-  <testcase name="createTaskWithDeadlineAndPriority" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.003"/>
+  <testcase name="createTaskWithDeadlineAndPriority" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.002"/>
   <testcase name="spendingThisMonth" classname="com.jarvis.assistant.engine.IntentParserTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>

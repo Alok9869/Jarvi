@@ -1,4 +1,4 @@
-/home/runner/work/Jarvi/Jarvi/app/build.gradle.kts:27: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+/home/runner/work/Jarvi/Jarvi/app/build.gradle.kts:28: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
         targetSdk = 35
         ~~~~~~~~~~~~~~
 
@@ -56,6 +56,9 @@ lifecycle = "2.8.7"
 /home/runner/work/Jarvi/Jarvi/gradle/libs.versions.toml:11: Warning: A newer version of androidx.navigation:navigation-compose than 2.8.5 is available: 2.10.2 [GradleDependency]
 navigation = "2.8.5"
              ~~~~~~~
+/home/runner/work/Jarvi/Jarvi/gradle/libs.versions.toml:12: Warning: A newer version of androidx.room than 2.6.1 is available: 2.8.5 [GradleDependency]
+room = "2.6.1"
+       ~~~~~~~
 /home/runner/work/Jarvi/Jarvi/gradle/libs.versions.toml:12: Warning: A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.5 [GradleDependency]
 room = "2.6.1"
        ~~~~~~~
@@ -205,4 +208,4 @@ androidxTestRunner = "1.6.2"
    </lint>
    ```
 
-0 errors, 26 warnings
+0 errors, 27 warnings
