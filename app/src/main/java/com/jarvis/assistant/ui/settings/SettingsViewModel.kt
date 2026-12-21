@@ -63,6 +63,10 @@ class SettingsViewModel @Inject constructor(
         repo.setQuickActions(if (a in cur) cur - a else cur + a)
     }
 
+    fun toggleBriefingSection(key: String) = io {
+        val cur = settings.value.briefingSections
+        repo.setBriefingSections(if (key in cur) cur - key else cur + key)
+    }
     fun setMorning(enabled: Boolean, time: String) = io { repo.setMorningBriefing(enabled, time); briefings.reschedule() }
     fun setEvening(enabled: Boolean, time: String) = io { repo.setEveningBriefing(enabled, time); briefings.reschedule() }
 

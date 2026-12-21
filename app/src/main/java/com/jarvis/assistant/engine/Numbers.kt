@@ -52,7 +52,7 @@ object NumberWords {
 object AmountParser {
     private const val CURRENCY = "(?:₹|rs\\.?|inr|rupees?|rupaye|rupaiya|bucks)"
     private val numberCore = "(\\d{1,3}(?:,\\d{2,3})+|\\d+)(?:\\.(\\d{1,2}))?\\s*(k|lakh|lakhs|thousand)?"
-    private val prefixed = Regex("$CURRENCY\\s*$numberCore", RegexOption.IGNORE_CASE)
+    private val prefixed = Regex("(?:₹|\\brs\\.?|\\binr)\\s*$numberCore", RegexOption.IGNORE_CASE)
     private val suffixed = Regex("\\b$numberCore\\s*$CURRENCY", RegexOption.IGNORE_CASE)
     private val bare = Regex("\\b$numberCore\\b", RegexOption.IGNORE_CASE)
 

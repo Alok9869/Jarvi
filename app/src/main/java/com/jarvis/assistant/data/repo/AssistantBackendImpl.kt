@@ -1,6 +1,12 @@
 package com.jarvis.assistant.data.repo
 
+import com.jarvis.assistant.data.db.HealthLogEntity
+import com.jarvis.assistant.data.db.LearningItemEntity
 import com.jarvis.assistant.data.db.TaskEntity
+import com.jarvis.assistant.data.db.VehicleLogEntity
+import com.jarvis.assistant.engine.HealthType
+import com.jarvis.assistant.engine.LearningTrack
+import com.jarvis.assistant.engine.ProjectInfo
 import com.jarvis.assistant.data.db.TransactionEntity
 import com.jarvis.assistant.data.prefs.SettingsRepository
 import com.jarvis.assistant.engine.AssistantBackend
@@ -9,6 +15,7 @@ import com.jarvis.assistant.engine.TaskInfo
 import com.jarvis.assistant.engine.UndoAction
 import com.jarvis.assistant.util.toEpochMillis
 import com.jarvis.assistant.util.toLocalDateTime
+import kotlinx.coroutines.flow.first
 import java.time.Clock
 import java.time.LocalDate
 import java.time.LocalDateTime
@@ -25,6 +32,10 @@ class AssistantBackendImpl @Inject constructor(
     private val memory: MemoryRepository,
     private val focus: FocusRepository,
     private val settings: SettingsRepository,
+    private val lifestyle: LifestyleRepository,
+    private val adventure: AdventureRepository,
+    private val dev: DevRepository,
+    private val db: com.jarvis.assistant.data.db.JarvisDatabase,
     private val clock: Clock,
 ) : AssistantBackend {
     private val zone get() = clock.zone
@@ -68,7 +79,7 @@ class AssistantBackendImpl @Inject constructor(
 
     override suspend fun completeTask(id: Long) = tasks.setCompleted(id, true)
 
-    override suspend fun startFocus(minutes: Int, label: String?) = focus.start(minutes, label).toLocalDateTime(zone)
+    override suspend fun startFocus(minutes: Int, label: String?, pomodoro: Boolean) = focus.start(minutes, label, pomodoro).toLocalDateTime(zone)
 
     override suspend fun stopFocus() = settings.current().focusSessionId != 0L && run { focus.finish(completed = false); true }
 
@@ -90,7 +101,54 @@ class AssistantBackendImpl @Inject constructor(
         is UndoAction.Transaction -> finance.delete(action.id)
         is UndoAction.Memory -> memory.delete(action.id)
         is UndoAction.Note -> notes.delete(action.id)
+        is UndoAction.Health -> lifestyle.deleteHealth(action.id)
+        is UndoAction.Vehicle -> adventure.deleteVehicle(action.id)
+        is UndoAction.Learning -> { dev.deleteLearning(action.id); true }
     }
 
     override suspend fun userName() = settings.current().userName
+
+    // ------------------------------------------------------------------ Phase 2
+
+    override suspend fun briefingSections() = settings.current().briefingSections
+
+    override suspend fun logHealth(type: HealthType, value: Double?, text: String, at: LocalDateTime) =
+        lifestyle.addHealth(HealthLogEntity(type = type.name, at = at.ms(), value = value, text = text))
+
+    override suspend fun markHabit(name: String, date: LocalDate): String? {
+        val q = name.trim().lowercase()
+        val habits = lifestyle.habitsNow()
+        val h = habits.firstOrNull { it.name.equals(q, true) }
+            ?: habits.firstOrNull { it.name.lowercase().contains(q) || q.contains(it.name.lowercase()) }
+            ?: return null
+        lifestyle.setHabitDone(h.id, date, true)
+        return h.name
+    }
+
+    override suspend fun habitStatus(date: LocalDate) = lifestyle.habitsNow().map { it.name to lifestyle.doneOn(it.id, date) }
+
+    override suspend fun logFuel(amount: Double?, liters: Double?, odometerKm: Double?, at: LocalDateTime) =
+        adventure.addVehicleLog(VehicleLogEntity(kind = "FUEL", at = at.ms(), odometerKm = odometerKm, liters = liters, cost = amount), recordExpense = true)
+
+    override suspend fun logOdometer(km: Double, at: LocalDateTime) =
+        adventure.addVehicleLog(VehicleLogEntity(kind = "ODOMETER", at = at.ms(), odometerKm = km), recordExpense = false)
+
+    override suspend fun nextServiceDueKm() = adventure.nextServiceDueKm()
+
+    override suspend fun addLearning(track: LearningTrack, title: String, difficulty: String) =
+        dev.saveLearning(LearningItemEntity(track = track.name, title = title, difficulty = difficulty, sortOrder = Int.MAX_VALUE / 2))
+
+    override suspend fun studyInProgress() = dev.inProgress(5).map { it.title } +
+        tasks.openWithTag("study").map { it.title }
+
+    override suspend fun studyCompletedOn(date: LocalDate) =
+        dev.completedBetween(date.atStartOfDay().ms(), date.plusDays(1).atStartOfDay().ms())
+
+    override suspend fun projects(): List<ProjectInfo> {
+        val progress = db.dev().projectProgress().first().associateBy { it.projectId }
+        return dev.allProjects().map { p ->
+            val pr = progress[p.id]
+            ProjectInfo(p.name, p.status, pr?.done ?: 0, pr?.total ?: 0, p.deadline?.toLocalDateTime(zone)?.toLocalDate())
+        }
+    }
 }

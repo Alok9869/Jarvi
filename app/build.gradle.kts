@@ -79,6 +79,9 @@ android {
         unitTests.isIncludeAndroidResources = true
     }
 
+    // Exported Room schemas are used by MigrationTestHelper in instrumented tests.
+    sourceSets.getByName("androidTest").assets.srcDir("$projectDir/schemas")
+
     lint {
         abortOnError = false
         checkReleaseBuilds = false

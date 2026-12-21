@@ -9,8 +9,10 @@
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.VIBRATE" />
-    <!-- Only used to show the online/offline status chip. JARVIS has no INTERNET permission. -->
+    <!-- Online/offline status chip -->
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Used only by the REST client in the Developer workspace, when the user presses Send -->
+    <uses-permission android:name="android.permission.INTERNET" />
 
     <!-- Lets the app see the system speech recogniser and TTS engines on Android 11+ -->
     <queries>
@@ -31,6 +33,7 @@
         android:roundIcon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:supportsRtl="true"
+        android:networkSecurityConfig="@xml/network_security_config"
         android:theme="@style/Theme.Jarvis"
         tools:targetApi="35">
 

@@ -69,6 +69,7 @@ import com.jarvis.assistant.BuildConfig
 import com.jarvis.assistant.data.prefs.AccentTheme
 import com.jarvis.assistant.data.prefs.DashboardWidget
 import com.jarvis.assistant.data.prefs.QuickAction
+import com.jarvis.assistant.engine.BriefingSections
 import com.jarvis.assistant.system.DeviceStatus
 import com.jarvis.assistant.system.Notifications
 import com.jarvis.assistant.ui.components.ConfirmDialog
@@ -241,6 +242,15 @@ fun SettingsScreen(
                     "Scheduled by Android's WorkManager, so delivery can drift by several minutes. Say “Give me my morning briefing” any time for an instant one.",
                     style = MaterialTheme.typography.bodySmall, color = c.textSecondary,
                 )
+                Spacer(Modifier.height(8.dp))
+                Text("Morning briefing includes", style = MaterialTheme.typography.bodyMedium)
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    BriefingSections.MORNING.forEach { k -> FilterChip(k in s.briefingSections, { vm.toggleBriefingSection(k) }, label = { Text(sectionLabel(k)) }) }
+                }
+                Text("Evening summary includes", style = MaterialTheme.typography.bodyMedium)
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    BriefingSections.EVENING.forEach { k -> FilterChip(k in s.briefingSections, { vm.toggleBriefingSection(k) }, label = { Text(sectionLabel(k)) }) }
+                }
             }
         }
 
@@ -279,7 +289,7 @@ fun SettingsScreen(
             Panel(title = "About") {
                 Text("JARVIS ${BuildConfig.VERSION_NAME}", style = MaterialTheme.typography.bodyMedium)
                 Text(
-                    "All data is stored only on this device. JARVIS has no internet permission, no analytics and no account.",
+                    "All data is stored only on this device. There's no account and no analytics. The only network use is the REST client in the Developer workspace, and only when you press Send.",
                     style = MaterialTheme.typography.bodySmall, color = c.textSecondary,
                 )
             }
@@ -296,6 +306,20 @@ fun SettingsScreen(
             "Restore", onConfirm = { vm.restore(text) }, onDismiss = { confirmRestore = null },
         )
     }
+}
+
+private fun sectionLabel(k: String) = when (k) {
+    BriefingSections.SCHEDULE -> "Today's schedule"
+    BriefingSections.OVERDUE -> "Overdue tasks"
+    BriefingSections.DEADLINES -> "Deadlines"
+    BriefingSections.PRIORITY -> "Top priorities"
+    BriefingSections.HABITS -> "Habits"
+    BriefingSections.STUDY -> "Study"
+    BriefingSections.COMPLETED -> "Completed tasks"
+    BriefingSections.EXPENSES -> "Expenses"
+    BriefingSections.FOCUS -> "Focus time"
+    BriefingSections.TOMORROW -> "Tomorrow"
+    else -> k
 }
 
 @Composable

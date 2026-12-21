@@ -169,7 +169,48 @@ class DataPortability @Inject constructor(
             }
         })
         root.put("memories", JSONArray(memoriesJson()))
+        root.put("tables", JSONObject().apply { PHASE2_TABLES.forEach { put(it, dumpTable(it)) } })
         return root.toString(2)
+    }
+
+    /** Generic row dump for the Phase 2 tables (ids kept so links between rows survive a restore). */
+    private fun dumpTable(table: String): JSONArray {
+        val out = JSONArray()
+        db.query("SELECT * FROM `$table`", null).use { c ->
+            while (c.moveToNext()) {
+                val o = JSONObject()
+                for (i in 0 until c.columnCount) {
+                    val name = c.getColumnName(i)
+                    when (c.getType(i)) {
+                        android.database.Cursor.FIELD_TYPE_NULL -> o.put(name, JSONObject.NULL)
+                        android.database.Cursor.FIELD_TYPE_INTEGER -> o.put(name, c.getLong(i))
+                        android.database.Cursor.FIELD_TYPE_FLOAT -> o.put(name, c.getDouble(i))
+                        else -> o.put(name, c.getString(i))
+                    }
+                }
+                out.put(o)
+            }
+        }
+        return out
+    }
+
+    private fun restoreTable(table: String, rows: JSONArray) {
+        val w = db.openHelper.writableDatabase
+        for (i in 0 until rows.length()) {
+            val o = rows.getJSONObject(i)
+            val cv = android.content.ContentValues()
+            o.keys().forEach { k ->
+                when (val v = o.get(k)) {
+                    JSONObject.NULL -> cv.putNull(k)
+                    is Int -> cv.put(k, v.toLong())
+                    is Long -> cv.put(k, v)
+                    is Double -> cv.put(k, v)
+                    is Boolean -> cv.put(k, if (v) 1L else 0L)
+                    else -> cv.put(k, v.toString())
+                }
+            }
+            w.insert("`$table`", android.database.sqlite.SQLiteDatabase.CONFLICT_REPLACE, cv)
+        }
     }
 
     /** Replaces all local data with the backup's contents. */
@@ -215,6 +256,7 @@ class DataPortability @Inject constructor(
                     count++
                 }
             }
+            root.optJSONObject("tables")?.let { t -> PHASE2_TABLES.forEach { name -> t.optJSONArray(name)?.let { restoreTable(name, it); count += it.length() } } }
             root.optJSONArray("memories")?.let { a ->
                 for (i in 0 until a.length()) a.getJSONObject(i).let {
                     db.memories().insert(MemoryEntity(text = it.getString("text"), category = it.optString("category", "General"),
@@ -233,6 +275,17 @@ class DataPortability @Inject constructor(
         db.tasks().clear(); db.transactions().clear(); db.budgets().clear(); db.savings().clear()
         db.notes().clear(); db.memories().clear(); db.chat().clear(); db.focus().clear()
         db.categories().all().forEach { db.categories().delete(it.name) }
+        // Children before parents because of foreign keys.
+        PHASE2_TABLES.reversed().forEach { db.openHelper.writableDatabase.execSQL("DELETE FROM `$it`") }
+    }
+
+    companion object {
+        /** Parents first, so a restore satisfies foreign keys. */
+        val PHASE2_TABLES = listOf(
+            "projects", "milestones", "learning_items", "snippets", "bookmarks", "api_requests",
+            "habits", "habit_logs", "health_logs", "trips", "checklist_items", "trip_journal",
+            "vehicle_logs", "automations", "automation_runs",
+        )
     }
 
     /** Permanently deletes every record and setting stored by the app. */

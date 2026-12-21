@@ -18,7 +18,7 @@ sealed interface AssistantIntent {
     data class BudgetRemaining(val category: String?) : AssistantIntent
     data class ShowSchedule(val date: LocalDate) : AssistantIntent
     data object UpcomingDeadlines : AssistantIntent
-    data class StartFocus(val minutes: Int, val label: String?) : AssistantIntent
+    data class StartFocus(val minutes: Int, val label: String?, val pomodoro: Boolean = false) : AssistantIntent
     data object StopFocus : AssistantIntent
     data class Remember(val fact: String) : AssistantIntent
     data class Recall(val query: String?) : AssistantIntent
@@ -33,6 +33,14 @@ sealed interface AssistantIntent {
     data object Help : AssistantIntent
     data object Thanks : AssistantIntent
     data object Undo : AssistantIntent
+    data class LogHealth(val type: HealthType, val value: Double?, val text: String) : AssistantIntent
+    data class HabitDone(val name: String) : AssistantIntent
+    data class LogFuel(val amount: Double?, val liters: Double?, val odometerKm: Double?) : AssistantIntent
+    data class LogOdometer(val km: Double) : AssistantIntent
+    data class AddLearning(val track: LearningTrack, val title: String, val difficulty: String) : AssistantIntent
+    data object GenerateUuid : AssistantIntent
+    data object FinanceSummary : AssistantIntent
+    data object ProjectStatus : AssistantIntent
     data class Unknown(val text: String) : AssistantIntent
 }
 
@@ -47,6 +55,15 @@ enum class Period(val label: String) {
 
 enum class BriefingKind { MORNING, EVENING }
 
+enum class HealthType(val label: String, val unit: String) {
+    WORKOUT("Workout", "min"), SLEEP("Sleep", "h"), GLUCOSE("Blood glucose", "mg/dL"),
+    INSULIN("Insulin", "units"), SMOKING("Cigarettes", ""), NOTE("Health note", ""),
+}
+
+enum class LearningTrack(val label: String) {
+    JAVA("Java"), SPRING("Spring Boot"), DSA("DSA"), SYSTEM_DESIGN("System design"), INTERVIEW("Interview prep"),
+}
+
 /** App sections. [available] is false for sections planned for a later phase. */
 enum class Section(val title: String, val available: Boolean) {
     ASSISTANT("JARVIS", true),
@@ -56,10 +73,10 @@ enum class Section(val title: String, val available: Boolean) {
     KNOWLEDGE("Knowledge", true),
     MEMORY("Memory", true),
     SETTINGS("Settings", true),
-    DEVELOPER("Developer workspace", false),
-    LIFESTYLE("Lifestyle", false),
-    ADVENTURE("Adventure", false),
-    AUTOMATIONS("Automations", false),
+    DEVELOPER("Developer workspace", true),
+    LIFESTYLE("Lifestyle", true),
+    ADVENTURE("Adventure", true),
+    AUTOMATIONS("Automations", true),
 }
 
 /** Remembers what was last said so follow-ups like "what about last month?" work. */
@@ -73,4 +90,7 @@ sealed interface UndoAction {
     data class Transaction(val id: Long) : UndoAction
     data class Memory(val id: Long) : UndoAction
     data class Note(val id: Long) : UndoAction
+    data class Health(val id: Long) : UndoAction
+    data class Vehicle(val id: Long) : UndoAction
+    data class Learning(val id: Long) : UndoAction
 }

@@ -22,7 +22,7 @@ class IntentParser(private val clock: Clock) {
         "आज" to "today", "ಇಂದು" to "today", "ನಾಳೆ" to "tomorrow",
     )
 
-    fun normalize(raw: String): String {
+    fun normalize(raw: String, numberWords: Boolean = true): String {
         var t = raw.lowercase().trim()
         for ((from, to) in aliases) t = t.replace(from, to)
         t = t.replace('’', '\'').replace("what's", "what is").replace("whats", "what is")
@@ -30,7 +30,7 @@ class IntentParser(private val clock: Clock) {
         t = t.replace(Regex("^(?:please|can you|could you|would you|will you)\\s+"), "")
         t = t.replace(Regex("[?!]+$"), "").replace(Regex("\\.$"), "")
         t = t.replace(Regex("\\s+please$"), "")
-        t = NumberWords.replaceWithDigits(t)
+        if (numberWords) t = NumberWords.replaceWithDigits(t)
         // "45-minute" -> "45 minute"
         t = t.replace(Regex("(\\d)-(minute|min|hour)"), "$1 $2")
         return t.replace(Regex("\\s+"), " ").trim()
@@ -44,6 +44,7 @@ class IntentParser(private val clock: Clock) {
 
         val intent = undo(t)
             ?: simple(t)
+            ?: phase2(t, normalize(raw, numberWords = false))
             ?: focus(t)
             ?: reminder(t)
             ?: remember(t)
@@ -78,6 +79,8 @@ class IntentParser(private val clock: Clock) {
             is AssistantIntent.CreateNote -> intent.copy(text = fix(intent.text))
             is AssistantIntent.AddExpense -> intent.copy(note = intent.note?.let(::fix))
             is AssistantIntent.AddIncome -> intent.copy(source = intent.source?.let(::fix))
+            is AssistantIntent.AddLearning -> intent.copy(title = fix(intent.title))
+            is AssistantIntent.HabitDone -> intent.copy(name = fix(intent.name))
             else -> intent
         }
     }
@@ -144,7 +147,78 @@ class IntentParser(private val clock: Clock) {
         } ?: if (Regex("\\b(start|begin|set)\\b|pomodoro").containsMatchIn(t)) 25 else return null
         if (minutes !in 1..600) return null
         val label = Regex("\\b(?:for|on)\\s+(?!\\d)(.+)$").find(t)?.groupValues?.get(1)?.trim()
-        return AssistantIntent.StartFocus(minutes, label?.takeIf { it.isNotBlank() })
+        val pomodoro = Regex("\\bpomodoro\\b").containsMatchIn(t)
+        return AssistantIntent.StartFocus(minutes, label?.takeIf { it.isNotBlank() }, pomodoro)
+    }
+
+    // ---------------------------------------------------------------- phase 2 modules
+
+    private val num = "(\\d+(?:\\.\\d+)?)"
+
+    private fun phase2(t: String, words: String): AssistantIntent? {
+        if (Regex("\\b(generate|create|give me|new)\\b.*\\buuid\\b").containsMatchIn(t)) return AssistantIntent.GenerateUuid
+        if (Regex("\\b(finance|financial|money|spending) (summary|report)\\b").containsMatchIn(t)) return AssistantIntent.FinanceSummary
+        if (Regex("\\b(project status|my projects|show (my )?projects|how are my projects)\\b").containsMatchIn(t)) return AssistantIntent.ProjectStatus
+        if (Regex("\\b(remind|reminder|task|note|to-?do)\\b").containsMatchIn(t)) return null
+
+        // Health log (records only)
+        Regex("\\b(?:worked out|exercised|did (?:a )?workout|log(?:ged)? (?:a )?workout|workout)\\b.*?$num\\s*(minutes?|mins?|hours?|hrs?)").find(t)?.let { m ->
+            val v = m.groupValues[1].toDouble() * if (m.groupValues[2].startsWith("h")) 60 else 1
+            val activity = Regex("\\b(running|walk(?:ing)?|cycling|gym|yoga|swimming|cricket|football|badminton|strength|cardio)\\b").find(t)?.value.orEmpty()
+            return AssistantIntent.LogHealth(HealthType.WORKOUT, v, activity.replaceFirstChar { it.uppercase() })
+        }
+        Regex("\\b(?:slept|log(?:ged)? sleep|sleep(?: was)?)\\b\\D*?$num\\s*(?:hours?|hrs?|h)\\b").find(t)?.let { m ->
+            return AssistantIntent.LogHealth(HealthType.SLEEP, m.groupValues[1].toDouble(), "")
+        }
+        Regex("\\b(?:blood sugar|blood glucose|glucose|sugar level|sugar)\\b\\D*?$num").find(t)?.takeIf { !Regex("\\b(rupees?|budget|spent)\\b").containsMatchIn(t) }?.let { m ->
+            val ctx = Regex("\\b(fasting|before (?:breakfast|lunch|dinner)|after (?:breakfast|lunch|dinner|meal)|post[- ]meal|random|bedtime)\\b").find(t)?.value.orEmpty()
+            return AssistantIntent.LogHealth(HealthType.GLUCOSE, m.groupValues[1].toDouble(), ctx.replaceFirstChar { it.uppercase() })
+        }
+        Regex("\\b(?:took|take|taken|log(?:ged)?)\\b\\D*?$num\\s*units?\\b(?:\\s+of)?\\s*(.*?)\\s*(?:insulin)?$").find(t)?.takeIf { "insulin" in t || "unit" in t }?.let { m ->
+            val name = m.groupValues[2].replace("insulin", "").trim()
+            return AssistantIntent.LogHealth(HealthType.INSULIN, m.groupValues[1].toDouble(), name.replaceFirstChar { it.uppercase() })
+        }
+        Regex("\\b(?:smoked|had)\\s+$num\\s+(?:cigarettes?|cigs?|smokes?)\\b").find(t)?.let { m ->
+            return AssistantIntent.LogHealth(HealthType.SMOKING, m.groupValues[1].toDouble(), "")
+        }
+        if (Regex("\\b(didn't smoke|did not smoke|no cigarettes|smoke[- ]free)\\b.*\\btoday\\b").containsMatchIn(t)) {
+            return AssistantIntent.LogHealth(HealthType.SMOKING, 0.0, "")
+        }
+
+        // Habits
+        Regex("^(?:mark|log|tick)\\s+(?:the\\s+)?habit\\s+(.+?)(?:\\s+(?:as\\s+)?(?:done|complete|completed))?(?:\\s+today)?$").find(t)?.let {
+            return AssistantIntent.HabitDone(it.groupValues[1].trim())
+        }
+        Regex("^(?:habit\\s+)(.+?)\\s+(?:done|complete)(?:\\s+today)?$").find(t)?.let { return AssistantIntent.HabitDone(it.groupValues[1].trim()) }
+
+        // Motorcycle
+        if (Regex("\\b(log fuel|fuel log|filled (?:up )?(?:the )?(?:petrol|fuel|tank)|refuel(?:led)?|fuel fill)\\b").containsMatchIn(t)) {
+            val liters = Regex("$num\\s*(?:litres?|liters?|l)\\b").find(t)?.groupValues?.get(1)?.toDouble()
+            val odo = Regex("$num\\s*(?:km|kms|kilometers?|kilometres?)\\b").find(t)?.groupValues?.get(1)?.toDouble()
+                ?: Regex("\\bodometer\\D*$num").find(t)?.groupValues?.get(1)?.toDouble()
+            val amount = AmountParser.find(t, allowBare = false)?.amount
+            return AssistantIntent.LogFuel(amount, liters, odo)
+        }
+        Regex("\\bodometer\\b(?:\\s+(?:is|reading|at))?\\D*?$num").find(t)?.let { return AssistantIntent.LogOdometer(it.groupValues[1].toDouble()) }
+
+        // Learning trackers
+        Regex("^add\\s+(?:a\\s+)?(?:dsa|leetcode|coding)\\s+(?:problem|question)\\s+(.+?)(?:\\s+(easy|medium|hard))?$").find(words)?.let {
+            return AssistantIntent.AddLearning(LearningTrack.DSA, capitalize(it.groupValues[1].trim()), it.groupValues[2].uppercase())
+        }
+        Regex("^add\\s+(?:an?\\s+)?interview\\s+(?:question|topic|prep)\\s+(.+)$").find(words)?.let {
+            return AssistantIntent.AddLearning(LearningTrack.INTERVIEW, capitalize(it.groupValues[1].trim()), "")
+        }
+        Regex("^add\\s+(.+?)\\s+to\\s+(?:my\\s+)?(java|spring(?: boot)?|system design|dsa|interview)\\s*(?:tracker|roadmap|list)?$").find(words)?.let {
+            val track = when {
+                it.groupValues[2].startsWith("java") -> LearningTrack.JAVA
+                it.groupValues[2].startsWith("spring") -> LearningTrack.SPRING
+                it.groupValues[2].startsWith("system") -> LearningTrack.SYSTEM_DESIGN
+                it.groupValues[2] == "dsa" -> LearningTrack.DSA
+                else -> LearningTrack.INTERVIEW
+            }
+            return AssistantIntent.AddLearning(track, capitalize(it.groupValues[1].trim()), "")
+        }
+        return null
     }
 
     // ---------------------------------------------------------------- reminders

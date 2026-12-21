@@ -21,6 +21,25 @@ data class TaskInfo(
 
 data class NoteInfo(val id: Long, val title: String, val snippet: String)
 
+data class ProjectInfo(val name: String, val status: String, val milestonesDone: Int, val milestonesTotal: Int, val deadline: LocalDate?)
+
+/** Sections the user can switch on or off for each briefing. */
+object BriefingSections {
+    const val SCHEDULE = "schedule"
+    const val OVERDUE = "overdue"
+    const val DEADLINES = "deadlines"
+    const val PRIORITY = "priority"
+    const val HABITS = "habits"
+    const val STUDY = "study"
+    const val COMPLETED = "completed"
+    const val EXPENSES = "expenses"
+    const val FOCUS = "focus"
+    const val TOMORROW = "tomorrow"
+    val MORNING = listOf(SCHEDULE, OVERDUE, DEADLINES, PRIORITY, HABITS, STUDY)
+    val EVENING = listOf(COMPLETED, EXPENSES, STUDY, FOCUS, HABITS, TOMORROW)
+    val ALL = (MORNING + EVENING).toSet()
+}
+
 /**
  * The validated tool registry. These are the only actions the assistant (and, in a later phase,
  * an on-device model) can take. Each is a narrow, typed operation; there is no raw SQL,
@@ -42,7 +61,7 @@ interface AssistantBackend {
     suspend fun completedOn(date: LocalDate): List<TaskInfo>
     suspend fun findOpenTasks(query: String): List<TaskInfo>
     suspend fun completeTask(id: Long)
-    suspend fun startFocus(minutes: Int, label: String?): LocalDateTime
+    suspend fun startFocus(minutes: Int, label: String?, pomodoro: Boolean = false): LocalDateTime
     suspend fun stopFocus(): Boolean
     suspend fun focusMinutesOn(date: LocalDate): Int
     suspend fun remember(fact: String): Long
@@ -51,6 +70,19 @@ interface AssistantBackend {
     suspend fun searchNotes(query: String): List<NoteInfo>
     suspend fun undo(action: UndoAction): Boolean
     suspend fun userName(): String?
+
+    // Phase 2
+    suspend fun briefingSections(): Set<String> = BriefingSections.ALL
+    suspend fun logHealth(type: HealthType, value: Double?, text: String, at: LocalDateTime): Long
+    suspend fun markHabit(name: String, date: LocalDate): String?
+    suspend fun habitStatus(date: LocalDate): List<Pair<String, Boolean>>
+    suspend fun logFuel(amount: Double?, liters: Double?, odometerKm: Double?, at: LocalDateTime): Long
+    suspend fun logOdometer(km: Double, at: LocalDateTime): Long
+    suspend fun nextServiceDueKm(): Double?
+    suspend fun addLearning(track: LearningTrack, title: String, difficulty: String): Long
+    suspend fun studyInProgress(): List<String>
+    suspend fun studyCompletedOn(date: LocalDate): Int
+    suspend fun projects(): List<ProjectInfo>
 }
 
 enum class Outcome { SUCCESS, INFO, ERROR }
@@ -99,8 +131,9 @@ class CommandExecutor(
         is AssistantIntent.ShowSchedule -> schedule(intent.date)
         AssistantIntent.UpcomingDeadlines -> deadlines()
         is AssistantIntent.StartFocus -> {
-            val end = backend.startFocus(intent.minutes, intent.label)
-            AssistantReply("Focus timer started for ${intent.minutes} minutes${intent.label?.let { " on $it" } ?: ""}. I'll notify you at ${end.format(timeFmt)}.", Outcome.SUCCESS)
+            val end = backend.startFocus(intent.minutes, intent.label, intent.pomodoro)
+            if (intent.pomodoro) AssistantReply("Pomodoro started: ${intent.minutes} minutes of focus, then a short break. Four rounds, with a longer break after the fourth. First round ends at ${end.format(timeFmt)}.", Outcome.SUCCESS)
+            else AssistantReply("Focus timer started for ${intent.minutes} minutes${intent.label?.let { " on $it" } ?: ""}. I'll notify you at ${end.format(timeFmt)}.", Outcome.SUCCESS)
         }
         AssistantIntent.StopFocus ->
             if (backend.stopFocus()) AssistantReply("Focus timer stopped.", Outcome.SUCCESS)
@@ -140,6 +173,13 @@ class CommandExecutor(
                 "Remember that I have an interview tomorrow",
                 "Take a note: buy chain lube",
                 "Give me my morning briefing",
+                "Start a pomodoro",
+                "I worked out for 30 minutes / I slept 7 hours",
+                "Mark habit meditation done",
+                "Log fuel 500 rupees 4 litres at 12400 km",
+                "Add DSA problem two sum easy",
+                "Show my projects / Weekly finance summary",
+                "Open my developer workspace",
                 "Undo",
             ),
         )
@@ -149,6 +189,51 @@ class CommandExecutor(
             if (u == null) AssistantReply("There's nothing I can undo right now.")
             else if (backend.undo(u)) AssistantReply("Done, I've undone that.", Outcome.SUCCESS)
             else AssistantReply("I couldn't undo that; it may already be gone.", Outcome.ERROR)
+        }
+        is AssistantIntent.LogHealth -> logHealth(intent)
+        is AssistantIntent.HabitDone -> {
+            val matched = backend.markHabit(intent.name, now().toLocalDate())
+            if (matched != null) AssistantReply("Marked $matched done for today.", Outcome.SUCCESS)
+            else AssistantReply("I couldn't find a habit called \"${intent.name}\". You can add habits in Lifestyle.", Outcome.ERROR)
+        }
+        is AssistantIntent.LogFuel -> {
+            val id = backend.logFuel(intent.amount, intent.liters, intent.odometerKm, now())
+            val parts = listOfNotNull(
+                intent.amount?.let { Money.format(it) },
+                intent.liters?.let { "${trim(it)} L" },
+                intent.odometerKm?.let { "at ${trim(it)} km" },
+            )
+            val sb = StringBuilder("Fuel logged" + if (parts.isEmpty()) "." else ": ${parts.joinToString(", ")}.")
+            if (intent.amount != null) sb.append(" Also added to your petrol expenses.")
+            if (intent.amount != null && intent.liters != null && intent.liters > 0) sb.append(" That's ${Money.format(intent.amount / intent.liters)} per litre.")
+            serviceWarning(intent.odometerKm)?.let { sb.append(" ").append(it) }
+            AssistantReply(sb.toString(), Outcome.SUCCESS, undo = UndoAction.Vehicle(id))
+        }
+        is AssistantIntent.LogOdometer -> {
+            val id = backend.logOdometer(intent.km, now())
+            AssistantReply("Odometer recorded at ${trim(intent.km)} km." + (serviceWarning(intent.km)?.let { " $it" } ?: ""), Outcome.SUCCESS, undo = UndoAction.Vehicle(id))
+        }
+        is AssistantIntent.AddLearning -> {
+            val id = backend.addLearning(intent.track, intent.title, intent.difficulty)
+            val diff = intent.difficulty.takeIf { it.isNotBlank() }?.let { " (${it.lowercase()})" } ?: ""
+            AssistantReply("Added \"${intent.title}\"$diff to your ${intent.track.label} tracker.", Outcome.SUCCESS, undo = UndoAction.Learning(id))
+        }
+        AssistantIntent.GenerateUuid -> {
+            val u = java.util.UUID.randomUUID().toString()
+            AssistantReply("Here's a new UUID. You can copy it from the Developer tools too.", details = listOf(u))
+        }
+        AssistantIntent.FinanceSummary -> financeSummary()
+        AssistantIntent.ProjectStatus -> {
+            val ps = backend.projects().filter { it.status != "DONE" }
+            if (ps.isEmpty()) AssistantReply("You have no active projects. Add one in the Developer workspace.")
+            else AssistantReply(
+                "You have ${plural(ps.size, "active project")}.",
+                details = ps.map { p ->
+                    val ms = if (p.milestonesTotal > 0) "${p.milestonesDone}/${p.milestonesTotal} milestones" else "no milestones"
+                    val dl = p.deadline?.let { " · due ${describeDay(it)}" } ?: ""
+                    "${p.name} — $ms$dl" + if (p.status == "PAUSED") " (paused)" else ""
+                },
+            )
         }
         is AssistantIntent.Unknown -> AssistantReply(
             "I didn't catch a command in that. Try \"remind me to…\", \"add 200 rupees for food\", or say \"help\".",
@@ -271,7 +356,9 @@ class CommandExecutor(
     private suspend fun completeTask(i: AssistantIntent.CompleteTask): AssistantReply {
         val matches = backend.findOpenTasks(i.query)
         return when {
-            matches.isEmpty() -> AssistantReply("I couldn't find an open task matching \"${i.query}\".", Outcome.ERROR)
+            matches.isEmpty() -> backend.markHabit(i.query, now().toLocalDate())
+                ?.let { AssistantReply("Marked $it done for today.", Outcome.SUCCESS) }
+                ?: AssistantReply("I couldn't find an open task matching \"${i.query}\".", Outcome.ERROR)
             matches.size == 1 -> {
                 backend.completeTask(matches[0].id)
                 AssistantReply("Marked \"${matches[0].title}\" as done.", Outcome.SUCCESS)
@@ -289,41 +376,133 @@ class CommandExecutor(
     suspend fun morningBriefing(): AssistantReply {
         val n = now()
         val today = n.toLocalDate()
+        val on = backend.briefingSections()
         val name = backend.userName()?.takeIf { it.isNotBlank() }
-        val items = backend.itemsOn(today).filter { !it.completed }.sortedBy { it.due }
-        val overdue = backend.overdue(n.toLocalDate().atStartOfDay())
-        val deadlines = backend.upcoming(today.plusDays(1).atStartOfDay(), today.plusDays(4).atStartOfDay()).filter { !it.isReminder }
-        val important = backend.openTasks(50).filter { it.priority == 2 && (it.due == null || it.due.toLocalDate() != today) }.take(3)
         val sb = StringBuilder("${greeting()}${name?.let { ", $it" } ?: ""}. Today is ${today.format(dayFmt)}.")
-        sb.append(if (items.isEmpty()) " Nothing is scheduled today." else " You have ${plural(items.size, "item")} today.")
-        if (overdue.isNotEmpty()) sb.append(" ${plural(overdue.size, "task")} overdue.")
-        if (deadlines.isNotEmpty()) sb.append(" ${plural(deadlines.size, "deadline")} in the next three days.")
-        if (important.isNotEmpty()) sb.append(" Top priority: ${important.first().title}.")
-        val details = items.map { line(it) } +
-            overdue.map { "Overdue: ${it.title}" } +
-            deadlines.map { "Due ${describe(it.due!!)}: ${it.title}" } +
-            important.map { "High priority: ${it.title}" }
+        val details = mutableListOf<String>()
+        if (BriefingSections.SCHEDULE in on) {
+            val items = backend.itemsOn(today).filter { !it.completed }.sortedBy { it.due }
+            sb.append(if (items.isEmpty()) " Nothing is scheduled today." else " You have ${plural(items.size, "item")} today.")
+            details += items.map { line(it) }
+        }
+        if (BriefingSections.OVERDUE in on) {
+            val overdue = backend.overdue(today.atStartOfDay())
+            if (overdue.isNotEmpty()) sb.append(" ${plural(overdue.size, "task")} overdue.")
+            details += overdue.map { "Overdue: ${it.title}" }
+        }
+        if (BriefingSections.DEADLINES in on) {
+            val deadlines = backend.upcoming(today.plusDays(1).atStartOfDay(), today.plusDays(4).atStartOfDay()).filter { !it.isReminder }
+            if (deadlines.isNotEmpty()) sb.append(" ${plural(deadlines.size, "deadline")} in the next three days.")
+            details += deadlines.map { "Due ${describe(it.due!!)}: ${it.title}" }
+        }
+        if (BriefingSections.PRIORITY in on) {
+            val important = backend.openTasks(50).filter { it.priority == 2 && (it.due == null || it.due.toLocalDate() != today) }.take(3)
+            if (important.isNotEmpty()) sb.append(" Top priority: ${important.first().title}.")
+            details += important.map { "High priority: ${it.title}" }
+        }
+        if (BriefingSections.HABITS in on) {
+            val habits = backend.habitStatus(today)
+            if (habits.isNotEmpty()) {
+                sb.append(" Habits to do today: ${habits.count { !it.second }} of ${habits.size}.")
+                details += habits.filter { !it.second }.map { "Habit: ${it.first}" }
+            }
+        }
+        if (BriefingSections.STUDY in on) {
+            val study = backend.studyInProgress()
+            if (study.isNotEmpty()) {
+                sb.append(" Currently studying: ${study.first()}.")
+                details += study.take(3).map { "Study: $it" }
+            }
+        }
         return AssistantReply(sb.toString(), details = details.distinct())
     }
 
     suspend fun eveningBriefing(): AssistantReply {
         val n = now()
         val today = n.toLocalDate()
-        val done = backend.completedOn(today)
-        val remaining = backend.itemsOn(today).filter { !it.completed }
-        val (from, to) = range(Period.TODAY)
-        val spent = backend.spending(from, to, null)
-        val focus = backend.focusMinutesOn(today)
-        val tomorrow = backend.itemsOn(today.plusDays(1)).sortedBy { it.due }
+        val on = backend.briefingSections()
         val sb = StringBuilder("Here's your evening summary.")
-        sb.append(" You completed ${plural(done.size, "task")}")
-        sb.append(if (remaining.isEmpty()) " and nothing is left for today." else ", and ${remaining.size} ${if (remaining.size == 1) "is" else "are"} still open.")
-        sb.append(if (spent > 0) " You spent ${Money.format(spent)} today." else " No spending recorded today.")
-        if (focus > 0) sb.append(" You focused for $focus minutes.")
-        sb.append(if (tomorrow.isEmpty()) " Tomorrow is clear." else " Tomorrow you have ${plural(tomorrow.size, "item")}.")
-        val details = done.map { "Done: ${it.title}" } + remaining.map { "Open: ${it.title}" } + tomorrow.map { "Tomorrow: ${line(it)}" }
+        val details = mutableListOf<String>()
+        if (BriefingSections.COMPLETED in on) {
+            val done = backend.completedOn(today)
+            val remaining = backend.itemsOn(today).filter { !it.completed }
+            sb.append(" You completed ${plural(done.size, "task")}")
+            sb.append(if (remaining.isEmpty()) " and nothing is left for today." else ", and ${remaining.size} ${if (remaining.size == 1) "is" else "are"} still open.")
+            details += done.map { "Done: ${it.title}" } + remaining.map { "Open: ${it.title}" }
+        }
+        if (BriefingSections.EXPENSES in on) {
+            val (from, to) = range(Period.TODAY)
+            val spent = backend.spending(from, to, null)
+            sb.append(if (spent > 0) " You spent ${Money.format(spent)} today." else " No spending recorded today.")
+        }
+        if (BriefingSections.STUDY in on) {
+            val studied = backend.studyCompletedOn(today)
+            if (studied > 0) sb.append(" You finished ${plural(studied, "study item")}.")
+        }
+        if (BriefingSections.FOCUS in on) {
+            val focus = backend.focusMinutesOn(today)
+            if (focus > 0) sb.append(" You focused for $focus minutes.")
+        }
+        if (BriefingSections.HABITS in on) {
+            val habits = backend.habitStatus(today)
+            if (habits.isNotEmpty()) sb.append(" Habits: ${habits.count { it.second }} of ${habits.size} done.")
+        }
+        if (BriefingSections.TOMORROW in on) {
+            val tomorrow = backend.itemsOn(today.plusDays(1)).sortedBy { it.due }
+            sb.append(if (tomorrow.isEmpty()) " Tomorrow is clear." else " Tomorrow you have ${plural(tomorrow.size, "item")}.")
+            details += tomorrow.map { "Tomorrow: ${line(it)}" }
+        }
         return AssistantReply(sb.toString(), details = details)
     }
+
+    /** Spending this week against last week, with the biggest categories. */
+    suspend fun financeSummary(): AssistantReply {
+        val (from, to) = range(Period.THIS_WEEK)
+        val (lf, lt) = range(Period.LAST_WEEK)
+        val thisWeek = backend.spending(from, to, null)
+        val lastWeek = backend.spending(lf, lt, null)
+        val (mf, mt) = range(Period.THIS_MONTH)
+        val month = backend.spending(mf, mt, null)
+        val income = backend.income(mf, mt)
+        val byCat = backend.categories().map { it to backend.spending(from, to, it) }.filter { it.second > 0 }.sortedByDescending { it.second }
+        val sb = StringBuilder("This week you've spent ${Money.format(thisWeek)}")
+        sb.append(
+            when {
+                lastWeek == 0.0 -> "."
+                thisWeek >= lastWeek -> ", ${Money.format(thisWeek - lastWeek)} more than last week."
+                else -> ", ${Money.format(lastWeek - thisWeek)} less than last week."
+            },
+        )
+        sb.append(" Month to date: ${Money.format(month)} spent")
+        sb.append(if (income > 0) " against ${Money.format(income)} income." else ".")
+        return AssistantReply(sb.toString(), details = byCat.take(5).map { "${it.first}: ${Money.format(it.second)}" })
+    }
+
+    private suspend fun logHealth(i: AssistantIntent.LogHealth): AssistantReply {
+        val id = backend.logHealth(i.type, i.value, i.text, now())
+        val v = i.value?.let { trim(it) }
+        val text = when (i.type) {
+            HealthType.WORKOUT -> "Logged a $v-minute workout${if (i.text.isNotBlank()) " (${i.text.lowercase()})" else ""}."
+            HealthType.SLEEP -> "Logged $v hours of sleep."
+            HealthType.GLUCOSE -> "Recorded blood glucose $v mg/dL${if (i.text.isNotBlank()) ", ${i.text.lowercase()}" else ""}. This is a record only; talk to your doctor about what readings mean for you."
+            HealthType.INSULIN -> "Recorded $v units of insulin${if (i.text.isNotBlank()) " (${i.text})" else ""}. This is a record only; I don't give dosing advice."
+            HealthType.SMOKING -> if (i.value == 0.0) "Logged a smoke-free day. Well done." else "Logged $v cigarette${if (i.value == 1.0) "" else "s"} today."
+            HealthType.NOTE -> "Health note saved."
+        }
+        return AssistantReply(text, Outcome.SUCCESS, undo = UndoAction.Health(id))
+    }
+
+    private suspend fun serviceWarning(km: Double?): String? {
+        val due = backend.nextServiceDueKm() ?: return null
+        val current = km ?: return null
+        return when {
+            current >= due -> "Your motorcycle service was due at ${trim(due)} km."
+            due - current <= 300 -> "Service is due in ${trim(due - current)} km."
+            else -> null
+        }
+    }
+
+    private fun trim(d: Double): String = if (d % 1.0 == 0.0) d.toLong().toString() else "%.1f".format(Locale.ENGLISH, d)
 
     // ---------------------------------------------------------------- formatting
 
@@ -345,7 +524,7 @@ class CommandExecutor(
         return if (at.toLocalTime() == LocalTime.of(23, 59)) day else "$day at ${at.format(timeFmt)}"
     }
 
-    private fun describeDay(d: LocalDate): String {
+    fun describeDay(d: LocalDate): String {
         val today = now().toLocalDate()
         return when (d) {
             today -> "today"

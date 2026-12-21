@@ -37,7 +37,7 @@ class FakeBackend(private val clock: Clock) : AssistantBackend {
     override suspend fun completedOn(date: LocalDate) = tasks.filter { it.completed }
     override suspend fun findOpenTasks(query: String) = tasks.filter { !it.completed && it.title.contains(query, true) }
     override suspend fun completeTask(id: Long) { tasks.replaceAll { if (it.id == id) it.copy(completed = true) else it } }
-    override suspend fun startFocus(minutes: Int, label: String?) = LocalDateTime.now(clock).plusMinutes(minutes.toLong()).also { focusEnd = it }
+    override suspend fun startFocus(minutes: Int, label: String?, pomodoro: Boolean) = LocalDateTime.now(clock).plusMinutes(minutes.toLong()).also { focusEnd = it }
     override suspend fun stopFocus() = (focusEnd != null).also { focusEnd = null }
     override suspend fun focusMinutesOn(date: LocalDate) = 0
     override suspend fun remember(fact: String) = nextId++.also { memories += it to fact }
@@ -49,8 +49,29 @@ class FakeBackend(private val clock: Clock) : AssistantBackend {
         is UndoAction.Transaction -> txs.removeIf { it.id == action.id }
         is UndoAction.Memory -> memories.removeIf { it.first == action.id }
         is UndoAction.Note -> true
+        is UndoAction.Health -> health.removeIf { it.first == action.id }
+        is UndoAction.Vehicle -> vehicle.removeIf { it.first == action.id }
+        is UndoAction.Learning -> true
     }
     override suspend fun userName() = "Arjun"
+
+    val health = mutableListOf<Pair<Long, Triple<HealthType, Double?, String>>>()
+    val vehicle = mutableListOf<Pair<Long, String>>()
+    val habits = mutableMapOf("Meditation" to false, "Reading" to false)
+    var serviceDueKm: Double? = null
+    override suspend fun logHealth(type: HealthType, value: Double?, text: String, at: LocalDateTime) = nextId++.also { health += it to Triple(type, value, text) }
+    override suspend fun markHabit(name: String, date: LocalDate) = habits.keys.firstOrNull { it.equals(name, true) }?.also { habits[it] = true }
+    override suspend fun habitStatus(date: LocalDate) = habits.map { it.key to it.value }
+    override suspend fun logFuel(amount: Double?, liters: Double?, odometerKm: Double?, at: LocalDateTime) = nextId++.also {
+        vehicle += it to "fuel"
+        if (amount != null) txs += Tx(nextId++, amount, false, "Petrol", "Fuel", at)
+    }
+    override suspend fun logOdometer(km: Double, at: LocalDateTime) = nextId++.also { vehicle += it to "odo" }
+    override suspend fun nextServiceDueKm() = serviceDueKm
+    override suspend fun addLearning(track: LearningTrack, title: String, difficulty: String) = nextId++
+    override suspend fun studyInProgress() = listOf("Java streams")
+    override suspend fun studyCompletedOn(date: LocalDate) = 1
+    override suspend fun projects() = listOf(ProjectInfo("Jarvis", "ACTIVE", 2, 5, LocalDate.of(2026, 12, 31)))
 }
 
 class CommandExecutorTest {
@@ -116,9 +137,35 @@ class CommandExecutorTest {
         assertTrue(r.text, r.text.contains("1 item today"))
     }
 
-    @Test fun unavailableSectionIsHonest() {
+    @Test fun developerWorkspaceOpens() {
         val r = say("open my developer workspace")
-        assertTrue(r.text.contains("isn't part of this build"))
-        assertEquals(null, r.navigateTo)
+        assertEquals(Section.DEVELOPER, r.navigateTo)
+    }
+
+    @Test fun healthHabitsAndFuel() {
+        assertTrue(say("I worked out for 45 minutes running").text.startsWith("Logged a 45-minute workout (running)"))
+        assertTrue(say("blood sugar 112 fasting").text.contains("record only"))
+        assertEquals(HealthType.GLUCOSE, backend.health.last().second.first)
+        assertTrue(say("mark habit meditation done").text.startsWith("Marked Meditation done"))
+        assertTrue(say("I've done with reading").text.startsWith("Marked Reading done")) // falls back from tasks to habits
+        backend.serviceDueKm = 12500.0
+        val fuel = say("log fuel 500 rupees 4 litres at 12400 km")
+        assertTrue(fuel.text, fuel.text.contains("₹125 per litre") && fuel.text.contains("Service is due in 100 km"))
+        assertEquals(500.0, backend.txs.single().amount, 0.0)
+        say("undo")
+        assertEquals(0, backend.vehicle.size)
+    }
+
+    @Test fun briefingIncludesHabitsAndStudy() {
+        val r = say("give me my morning briefing")
+        assertTrue(r.text, r.text.contains("Habits to do today: 2 of 2") && r.text.contains("Currently studying: Java streams"))
+    }
+
+    @Test fun pomodoroAndSummaries() {
+        assertTrue(say("start a pomodoro").text.startsWith("Pomodoro started: 25 minutes"))
+        say("add 300 rupees for food")
+        assertTrue(say("weekly finance summary").text.startsWith("This week you've spent ₹300"))
+        assertTrue(say("show my projects").details.single().startsWith("Jarvis — 2/5 milestones"))
+        assertEquals(36, say("generate a uuid").details.single().length)
     }
 }

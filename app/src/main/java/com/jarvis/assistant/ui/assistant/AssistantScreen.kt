@@ -88,6 +88,9 @@ private val suggestions = listOf(
     "How much have I spent this month?",
     "Start a 45 minute focus timer",
     "Give me my morning briefing",
+    "Start a pomodoro",
+    "I slept 7 hours",
+    "Show my projects",
     "Help",
 )
 

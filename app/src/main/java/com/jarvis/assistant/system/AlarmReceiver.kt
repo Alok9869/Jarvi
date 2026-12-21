@@ -51,12 +51,8 @@ class AlarmReceiver : BroadcastReceiver() {
                         Notifications.cancel(context, notificationId(id))
                     }
                     ACTION_FOCUS_END -> {
-                        val minutes = focus.finish(completed = true)
-                        Notifications.post(
-                            context, FOCUS_NOTIFICATION, Notifications.CH_FOCUS,
-                            "Focus session complete",
-                            if (minutes > 0) "Well done. You focused for $minutes minutes." else "Your focus timer has ended.",
-                        )
+                        val (title, text) = focus.onAlarm()
+                        Notifications.post(context, FOCUS_NOTIFICATION, Notifications.CH_FOCUS, title, text)
                     }
                 }
             } finally {

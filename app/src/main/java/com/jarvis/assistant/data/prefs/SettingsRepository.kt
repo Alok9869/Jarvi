@@ -30,6 +30,8 @@ enum class DashboardWidget(val label: String) {
     NOTES("Quick notes"),
     FOCUS("Focus timer"),
     QUICK_ACTIONS("Quick actions"),
+    HABITS("Habit progress"),
+    PROJECTS("Active projects"),
 }
 
 enum class QuickAction(val label: String, val command: String) {
@@ -68,6 +70,9 @@ data class Settings(
     val focusLabel: String = "",
     val focusSessionId: Long = 0L,
     val focusMinutes: Int = 0,
+    val pomodoroRound: Int = 0,
+    val pomodoroOnBreak: Boolean = false,
+    val briefingSections: Set<String> = com.jarvis.assistant.engine.BriefingSections.ALL,
 )
 
 @Singleton
@@ -97,6 +102,9 @@ class SettingsRepository @Inject constructor(@ApplicationContext private val con
         val focusLabel = stringPreferencesKey("focus_label")
         val focusSessionId = longPreferencesKey("focus_session_id")
         val focusMinutes = longPreferencesKey("focus_minutes")
+        val pomodoroRound = longPreferencesKey("pomodoro_round")
+        val pomodoroOnBreak = booleanPreferencesKey("pomodoro_on_break")
+        val briefingSections = stringPreferencesKey("briefing_sections")
     }
 
     private inline fun <reified E : Enum<E>> parseList(raw: String?, default: List<E>): List<E> {
@@ -135,6 +143,9 @@ class SettingsRepository @Inject constructor(@ApplicationContext private val con
             focusLabel = p[K.focusLabel] ?: "",
             focusSessionId = p[K.focusSessionId] ?: 0L,
             focusMinutes = (p[K.focusMinutes] ?: 0L).toInt(),
+            pomodoroRound = (p[K.pomodoroRound] ?: 0L).toInt(),
+            pomodoroOnBreak = p[K.pomodoroOnBreak] ?: false,
+            briefingSections = p[K.briefingSections]?.split(',')?.filter { it.isNotBlank() }?.toSet() ?: d.briefingSections,
         )
     }
 
@@ -159,12 +170,15 @@ class SettingsRepository @Inject constructor(@ApplicationContext private val con
     suspend fun setMorningBriefing(enabled: Boolean, time: String) = context.dataStore.edit { it[K.morningBriefing] = enabled; it[K.morningTime] = time }
     suspend fun setEveningBriefing(enabled: Boolean, time: String) = context.dataStore.edit { it[K.eveningBriefing] = enabled; it[K.eveningTime] = time }
 
-    suspend fun setFocus(endAt: Long, label: String, sessionId: Long, minutes: Int) = context.dataStore.edit {
+    suspend fun setFocus(endAt: Long, label: String, sessionId: Long, minutes: Int, pomodoroRound: Int = 0, onBreak: Boolean = false) = context.dataStore.edit {
         it[K.focusEndAt] = endAt; it[K.focusLabel] = label; it[K.focusSessionId] = sessionId; it[K.focusMinutes] = minutes.toLong()
+        it[K.pomodoroRound] = pomodoroRound.toLong(); it[K.pomodoroOnBreak] = onBreak
     }
     suspend fun clearFocus() = context.dataStore.edit {
         it[K.focusEndAt] = 0L; it[K.focusLabel] = ""; it[K.focusSessionId] = 0L; it[K.focusMinutes] = 0L
+        it[K.pomodoroRound] = 0L; it[K.pomodoroOnBreak] = false
     }
+    suspend fun setBriefingSections(v: Set<String>) = context.dataStore.edit { it[K.briefingSections] = v.joinToString(",") }
 
     suspend fun clearAll() = context.dataStore.edit { it.clear() }
 }

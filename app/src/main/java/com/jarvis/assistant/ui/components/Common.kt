@@ -23,6 +23,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -125,4 +127,61 @@ fun ScreenTitle(title: String, subtitle: String? = null, trailing: (@Composable 
         }
         trailing?.invoke()
     }
+}
+
+/** Horizontally scrolling chip row used as compact tabs. */
+@Composable
+fun ChipTabs(options: List<String>, selected: Int, onSelect: (Int) -> Unit, modifier: Modifier = Modifier) {
+    val c = LocalJarvisColors.current
+    androidx.compose.foundation.lazy.LazyRow(
+        modifier,
+        contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 16.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        items(options.size) { i ->
+            androidx.compose.material3.FilterChip(
+                selected = i == selected, onClick = { onSelect(i) }, label = { Text(options[i], maxLines = 1) },
+                colors = androidx.compose.material3.FilterChipDefaults.filterChipColors(selectedContainerColor = c.primary.copy(alpha = 0.25f), selectedLabelColor = c.textPrimary),
+            )
+        }
+    }
+}
+
+/**
+ * Asks before opening an external link, and only for http(s). Returns a function to call with
+ * the URL; the dialog is shown by this composable.
+ */
+@Composable
+fun rememberLinkOpener(): (String) -> Unit {
+    val context = androidx.compose.ui.platform.LocalContext.current
+    var pending by androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf<String?>(null) }
+    pending?.let { url ->
+        val ok = url.startsWith("https://", true) || url.startsWith("http://", true)
+        AlertDialog(
+            onDismissRequest = { pending = null },
+            title = { Text(if (ok) "Open in browser?" else "Can't open this link") },
+            text = { Text(if (ok) url else "Only http and https links can be opened.") },
+            confirmButton = {
+                if (ok) TextButton(onClick = {
+                    runCatching {
+                        context.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url)).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK))
+                    }
+                    pending = null
+                }) { Text("Open") }
+            },
+            dismissButton = { TextButton(onClick = { pending = null }) { Text(if (ok) "Cancel" else "OK") } },
+            containerColor = LocalJarvisColors.current.panel,
+        )
+    }
+    return { pending = it }
+}
+
+fun copyToClipboard(context: android.content.Context, label: String, text: String, sensitive: Boolean = false) {
+    val cm = context.getSystemService(android.content.ClipboardManager::class.java)
+    val clip = android.content.ClipData.newPlainText(label, text)
+    if (sensitive && android.os.Build.VERSION.SDK_INT >= 33) {
+        clip.description.extras = android.os.PersistableBundle().apply { putBoolean("android.content.extra.IS_SENSITIVE", true) }
+    }
+    cm.setPrimaryClip(clip)
+    if (android.os.Build.VERSION.SDK_INT < 33) android.widget.Toast.makeText(context, "Copied", android.widget.Toast.LENGTH_SHORT).show()
 }

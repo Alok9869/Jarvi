@@ -1,5 +1,6 @@
 package com.jarvis.assistant.data.db
 
+import androidx.room.AutoMigration
 import androidx.room.Database
 import androidx.room.RoomDatabase
 
@@ -8,9 +9,15 @@ import androidx.room.RoomDatabase
         TaskEntity::class, TransactionEntity::class, CategoryEntity::class, BudgetEntity::class,
         SavingsGoalEntity::class, NoteEntity::class, MemoryEntity::class, ChatMessageEntity::class,
         FocusSessionEntity::class,
+        // v2
+        ProjectEntity::class, MilestoneEntity::class, LearningItemEntity::class, SnippetEntity::class,
+        BookmarkEntity::class, ApiRequestEntity::class, HabitEntity::class, HabitLogEntity::class,
+        HealthLogEntity::class, TripEntity::class, ChecklistItemEntity::class, TripJournalEntity::class,
+        VehicleLogEntity::class, AutomationEntity::class, AutomationRunEntity::class,
     ],
-    version = 1,
+    version = 2,
     exportSchema = true,
+    autoMigrations = [AutoMigration(from = 1, to = 2)],
 )
 abstract class JarvisDatabase : RoomDatabase() {
     abstract fun tasks(): TaskDao
@@ -22,12 +29,17 @@ abstract class JarvisDatabase : RoomDatabase() {
     abstract fun memories(): MemoryDao
     abstract fun chat(): ChatDao
     abstract fun focus(): FocusDao
+    abstract fun dev(): DevDao
+    abstract fun lifestyle(): LifestyleDao
+    abstract fun adventure(): AdventureDao
+    abstract fun automations(): AutomationDao
+    abstract fun taskExtras(): TaskExtrasDao
 
     companion object {
         const val NAME = "jarvis.db"
         /**
-         * Migrations are registered here as the schema evolves (schemas are exported to
-         * app/schemas so each version can be tested with MigrationTestHelper).
+         * Manual migrations go here. v1 -> v2 only adds tables and nullable/defaulted columns,
+         * so it is a Room AutoMigration verified against the exported schemas.
          */
         val MIGRATIONS = emptyArray<androidx.room.migration.Migration>()
     }

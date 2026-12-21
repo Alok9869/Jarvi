@@ -22,6 +22,8 @@ class JarvisApp : Application(), Configuration.Provider {
     @Inject lateinit var tasks: TaskRepository
     @Inject lateinit var focus: FocusRepository
     @Inject lateinit var briefings: BriefingScheduler
+    @Inject lateinit var automations: com.jarvis.assistant.system.AutomationEngine
+    @Inject lateinit var events: com.jarvis.assistant.data.repo.AppEvents
 
     val appScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
@@ -36,6 +38,10 @@ class JarvisApp : Application(), Configuration.Provider {
             tasks.rescheduleAll()
             focus.restoreAlarm()
             briefings.reschedule()
+            automations.schedule()
+        }
+        appScope.launch {
+            events.events.collect { e -> runCatching { automations.onEvent(e) } }
         }
     }
 }

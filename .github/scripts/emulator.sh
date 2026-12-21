@@ -19,15 +19,15 @@ grep -nE "^e: |FAILED|Tests on|tests completed|What went wrong|Exception" emu/co
 tail -150 emu/connected.log > emu/connected.tail.txt
 rm emu/connected.log
 i=2
-for r in center schedule finance knowledge; do
+for r in center schedule finance knowledge developer lifestyle adventure automations; do
   adb shell am start -n $ACT --es route $r
   sleep 4
-  adb exec-out screencap -p > "emu/0$i-$r.png"
+  adb exec-out screencap -p > "emu/$(printf %02d $i)-$r.png"
   i=$((i+1))
 done
 adb shell am start -n $ACT --es route assistant
 sleep 3
-adb exec-out screencap -p > emu/09-assistant-after.png
+adb exec-out screencap -p > emu/20-assistant-after.png
 adb logcat -d -b crash > emu/crash-final.txt
 adb logcat -d -t 400 '*:E' > emu/errors-logcat.txt
 exit $STATUS

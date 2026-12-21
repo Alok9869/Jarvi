@@ -1,12 +1,13 @@
 package com.jarvis.assistant.data.db
 
+import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.Index
 import androidx.room.PrimaryKey
 
 /** Times are stored as epoch milliseconds in the device's time zone context. */
 
-@Entity(tableName = "tasks", indices = [Index("dueAt"), Index("completed")])
+@Entity(tableName = "tasks", indices = [Index("dueAt"), Index("completed"), Index("parentId")])
 data class TaskEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
     val title: String,
@@ -24,6 +25,10 @@ data class TaskEntity(
     /** Whether to post a notification at [dueAt]. */
     val notify: Boolean = true,
     val createdAt: Long = System.currentTimeMillis(),
+    /** Parent task for subtasks (added in schema v2). */
+    val parentId: Long? = null,
+    /** Comma-separated lower-case tags (added in schema v2). */
+    @ColumnInfo(defaultValue = "") val tags: String = "",
 )
 
 @Entity(tableName = "transactions", indices = [Index("occurredAt"), Index("category")])
@@ -35,6 +40,8 @@ data class TransactionEntity(
     val note: String = "",
     val occurredAt: Long,
     val createdAt: Long = System.currentTimeMillis(),
+    /** Trip this expense belongs to (added in schema v2). */
+    val tripId: Long? = null,
 )
 
 @Entity(tableName = "categories")

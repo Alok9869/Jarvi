@@ -64,6 +64,8 @@ fun DashboardScreen(
     onOpenFinance: () -> Unit,
     onOpenNotes: () -> Unit,
     onOpenSettings: () -> Unit,
+    onOpenLifestyle: () -> Unit = {},
+    onOpenDeveloper: () -> Unit = {},
 ) {
     val c = LocalJarvisColors.current
     val s by vm.state.collectAsStateWithLifecycle()
@@ -148,6 +150,27 @@ fun DashboardScreen(
                     }
                 }
                 DashboardWidget.FOCUS -> FocusPanel(settings.focusEndAt, settings.focusLabel, settings.focusMinutes, onStop = { vm.stopFocus() }, onStart = { assistant.submit("start a 25 minute focus timer") })
+                DashboardWidget.HABITS -> Panel(title = "Habit progress", onClick = onOpenLifestyle) {
+                    if (s.habits.isEmpty()) EmptyHint("No habits yet. Add them in Lifestyle.")
+                    else {
+                        val done = s.habits.count { it.done }
+                        GlowProgress(done / s.habits.size.toFloat())
+                        Text("$done of ${s.habits.size} done today", style = MaterialTheme.typography.bodySmall, color = c.textSecondary)
+                        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            s.habits.forEach { h ->
+                                androidx.compose.material3.FilterChip(h.done, { vm.toggleHabit(h) }, label = { Text(h.name) })
+                            }
+                        }
+                    }
+                }
+                DashboardWidget.PROJECTS -> Panel(title = "Active projects", onClick = onOpenDeveloper) {
+                    if (s.projects.isEmpty()) EmptyHint("No active projects. Add one in the Developer workspace.")
+                    s.projects.forEach { p ->
+                        StatLine(p.name, if (p.total > 0) "${p.done}/${p.total}" else (p.deadline?.let { "due " + it.toLocalDateTime().toLocalDate().format(Fmt.dayShort) } ?: ""))
+                        if (p.total > 0) GlowProgress(p.done / p.total.toFloat())
+                        Spacer(Modifier.height(6.dp))
+                    }
+                }
                 DashboardWidget.QUICK_ACTIONS -> Panel(title = "Quick actions") {
                     if (settings.quickActions.isEmpty()) EmptyHint("Choose quick actions in Settings.")
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

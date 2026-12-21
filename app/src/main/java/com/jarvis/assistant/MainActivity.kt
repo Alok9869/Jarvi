@@ -15,7 +15,7 @@ import androidx.compose.material.icons.filled.AccountBalanceWallet
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.CalendarMonth
 import androidx.compose.material.icons.filled.Dashboard
-import androidx.compose.material.icons.automirrored.filled.MenuBook
+import androidx.compose.material.icons.filled.Apps
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -52,7 +52,13 @@ import com.jarvis.assistant.ui.assistant.AssistantScreen
 import com.jarvis.assistant.ui.assistant.AssistantViewModel
 import com.jarvis.assistant.ui.dashboard.DashboardScreen
 import com.jarvis.assistant.ui.finance.FinanceScreen
+import com.jarvis.assistant.ui.adventure.AdventureScreen
+import com.jarvis.assistant.ui.adventure.TripDetailScreen
+import com.jarvis.assistant.ui.automations.AutomationsScreen
+import com.jarvis.assistant.ui.developer.DeveloperScreen
 import com.jarvis.assistant.ui.knowledge.KnowledgeScreen
+import com.jarvis.assistant.ui.lifestyle.LifestyleScreen
+import com.jarvis.assistant.ui.more.MoreScreen
 import com.jarvis.assistant.ui.knowledge.NoteEditorScreen
 import com.jarvis.assistant.ui.knowledge.NotesViewModel
 import com.jarvis.assistant.ui.schedule.ScheduleScreen
@@ -75,7 +81,7 @@ private val tabs = listOf(
     Tab("center", "Center", Icons.Filled.Dashboard),
     Tab("schedule", "Schedule", Icons.Filled.CalendarMonth),
     Tab("finance", "Finance", Icons.Filled.AccountBalanceWallet),
-    Tab("knowledge", "Knowledge", Icons.AutoMirrored.Filled.MenuBook),
+    Tab("more", "More", Icons.Filled.Apps),
 )
 
 @AndroidEntryPoint
@@ -132,7 +138,13 @@ private fun JarvisRoot(assistant: AssistantViewModel, routeRequest: MutableState
     val voices by assistant.tts.voices.collectAsStateWithLifecycle()
 
     LaunchedEffect(requested) {
-        requested?.let { r -> if (tabs.any { it.route == r }) nav.switchTab(r); routeRequest.value = null }
+        requested?.let { r ->
+            when {
+                tabs.any { it.route == r } -> nav.switchTab(r)
+                r in moreRoutes -> { nav.switchTab("more"); nav.navigate(r) }
+            }
+            routeRequest.value = null
+        }
     }
     LaunchedEffect(Unit) {
         assistant.navigation.collect { section ->
@@ -140,11 +152,14 @@ private fun JarvisRoot(assistant: AssistantViewModel, routeRequest: MutableState
                 Section.COMMAND_CENTER -> nav.switchTab("center")
                 Section.SCHEDULE -> nav.switchTab("schedule")
                 Section.FINANCE -> nav.switchTab("finance")
-                Section.KNOWLEDGE -> nav.switchTab("knowledge")
                 Section.ASSISTANT -> nav.switchTab("assistant")
+                Section.KNOWLEDGE -> nav.navigate("knowledge")
                 Section.SETTINGS -> nav.navigate("settings")
                 Section.MEMORY -> nav.navigate("memory")
-                else -> {}
+                Section.DEVELOPER -> nav.navigate("developer")
+                Section.LIFESTYLE -> nav.navigate("lifestyle")
+                Section.ADVENTURE -> nav.navigate("adventure")
+                Section.AUTOMATIONS -> nav.navigate("automations")
             }
         }
     }
@@ -188,10 +203,20 @@ private fun JarvisRoot(assistant: AssistantViewModel, routeRequest: MutableState
                         onOpenAssistant = { nav.switchTab("assistant") },
                         onOpenSchedule = { nav.switchTab("schedule") },
                         onOpenFinance = { nav.switchTab("finance") },
-                        onOpenNotes = { nav.switchTab("knowledge") },
+                        onOpenNotes = { nav.navigate("knowledge") },
                         onOpenSettings = { nav.navigate("settings") },
+                        onOpenLifestyle = { nav.navigate("lifestyle") },
+                        onOpenDeveloper = { nav.navigate("developer") },
                     )
                 }
+                composable("more") { MoreScreen(onOpen = { nav.navigate(it) }) }
+                composable("developer") { DeveloperScreen(hiltViewModel(), onBack = { nav.popBackStack() }) }
+                composable("lifestyle") { LifestyleScreen(hiltViewModel(), onBack = { nav.popBackStack() }) }
+                composable("adventure") { AdventureScreen(hiltViewModel(), onOpenTrip = { nav.navigate("trip/$it") }, onBack = { nav.popBackStack() }) }
+                composable("trip/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { entry ->
+                    TripDetailScreen(hiltViewModel(), entry.arguments?.getLong("id") ?: 0L, onBack = { nav.popBackStack() })
+                }
+                composable("automations") { AutomationsScreen(hiltViewModel(), onBack = { nav.popBackStack() }) }
                 composable("schedule") { ScheduleScreen(hiltViewModel()) }
                 composable("finance") { FinanceScreen(hiltViewModel()) }
                 composable("knowledge") {
@@ -220,6 +245,8 @@ private fun JarvisRoot(assistant: AssistantViewModel, routeRequest: MutableState
         }
     }
 }
+
+private val moreRoutes = setOf("developer", "knowledge", "lifestyle", "adventure", "automations", "memory", "settings")
 
 private fun NavHostController.switchTab(route: String) {
     navigate(route) {

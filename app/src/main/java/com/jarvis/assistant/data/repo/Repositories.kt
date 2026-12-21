@@ -42,6 +42,7 @@ class TaskRepository @Inject constructor(
     private val db: JarvisDatabase,
     private val alarms: AlarmScheduler,
     private val clock: Clock,
+    private val events: AppEvents,
 ) {
     private val dao get() = db.tasks()
     private fun nowMillis() = clock.millis()
@@ -65,11 +66,19 @@ class TaskRepository @Inject constructor(
 
     suspend fun delete(id: Long): Boolean {
         alarms.cancelTask(id)
+        db.taskExtras().deleteSubtasks(id)
         return dao.deleteById(id) > 0
     }
 
+    fun subtasks(parentId: Long) = db.taskExtras().subtasks(parentId)
+    fun topLevel() = db.taskExtras().topLevel()
+    fun subtaskCounts() = db.taskExtras().subtaskCounts()
+    suspend fun openWithTag(tag: String) = db.taskExtras().openWithTag(tag.lowercase())
+    suspend fun datedTopLevel() = db.taskExtras().datedTopLevel()
+
     suspend fun setCompleted(id: Long, done: Boolean) {
         val t = dao.get(id) ?: return
+        if (done && !t.completed) events.emit(AppEvents.Type.TASK_COMPLETED)
         val recurrence = Recurrence.entries.firstOrNull { it.name == t.recurrence } ?: Recurrence.NONE
         if (done && recurrence != Recurrence.NONE && t.dueAt != null) {
             // Keep a completed record and move the recurring item to its next occurrence.
@@ -115,7 +124,7 @@ class TaskRepository @Inject constructor(
 }
 
 @Singleton
-class FinanceRepository @Inject constructor(private val db: JarvisDatabase) {
+class FinanceRepository @Inject constructor(private val db: JarvisDatabase, private val events: AppEvents) {
     val categories: Flow<List<CategoryEntity>> get() = db.categories().observeAll()
     val budgets: Flow<List<BudgetEntity>> get() = db.budgets().observeAll()
     val savings: Flow<List<SavingsGoalEntity>> get() = db.savings().observeAll()
@@ -126,7 +135,7 @@ class FinanceRepository @Inject constructor(private val db: JarvisDatabase) {
     fun categoryTotals(from: Long, to: Long) = db.transactions().observeCategoryTotals(from, to)
 
     suspend fun categoryNames(): List<String> = db.categories().all().map { it.name }.ifEmpty { Categories.defaults }
-    suspend fun add(tx: TransactionEntity) = db.transactions().insert(tx)
+    suspend fun add(tx: TransactionEntity): Long = db.transactions().insert(tx).also { if (!tx.isIncome) events.emit(AppEvents.Type.EXPENSE_ADDED) }
     suspend fun update(tx: TransactionEntity) = db.transactions().update(tx)
     suspend fun delete(id: Long) = db.transactions().deleteById(id) > 0
     suspend fun expenseTotalNow(from: Long, to: Long) = db.transactions().expenseTotal(from, to)
@@ -228,14 +237,41 @@ class FocusRepository @Inject constructor(
     private val alarms: AlarmScheduler,
     private val clock: Clock,
 ) {
-    suspend fun start(minutes: Int, label: String?): Long {
+    suspend fun start(minutes: Int, label: String?, pomodoro: Boolean = false): Long {
         finish(completed = false)
+        return begin(minutes, label.orEmpty(), if (pomodoro) 1 else 0, onBreak = false)
+    }
+
+    private suspend fun begin(minutes: Int, label: String, round: Int, onBreak: Boolean): Long {
         val start = clock.millis()
         val end = start + minutes * 60_000L
-        val id = db.focus().insert(FocusSessionEntity(label = label.orEmpty(), startedAt = start, plannedMinutes = minutes))
-        settings.setFocus(end, label.orEmpty(), id, minutes)
+        val id = db.focus().insert(FocusSessionEntity(label = if (onBreak) BREAK_LABEL else label, startedAt = start, plannedMinutes = minutes))
+        settings.setFocus(end, label, id, minutes, round, onBreak)
         alarms.scheduleFocusEnd(id, end)
         return end
+    }
+
+    /**
+     * Called when the focus alarm fires. Ends the session and, in Pomodoro mode, starts the
+     * next break or work round. Returns the notification title and text.
+     */
+    suspend fun onAlarm(): Pair<String, String> {
+        val s = settings.current()
+        val minutes = finish(completed = true)
+        if (s.pomodoroRound == 0) {
+            return "Focus session complete" to (if (minutes > 0) "Well done. You focused for $minutes minutes." else "Your focus timer has ended.")
+        }
+        val round = s.pomodoroRound
+        return if (!s.pomodoroOnBreak) {
+            val breakMin = if (round >= POMODORO_ROUNDS) 15 else 5
+            begin(breakMin, s.focusLabel, round, onBreak = true)
+            "Round $round of $POMODORO_ROUNDS done" to "Take a $breakMin-minute break. The next round starts automatically."
+        } else if (round >= POMODORO_ROUNDS) {
+            "Pomodoro complete" to "You finished all $POMODORO_ROUNDS rounds. Nice work."
+        } else {
+            begin(POMODORO_WORK, s.focusLabel, round + 1, onBreak = false)
+            "Break over" to "Round ${round + 1} of $POMODORO_ROUNDS has started: $POMODORO_WORK minutes of focus."
+        }
     }
 
     /** Ends the running session. Returns the minutes focused, or 0 if nothing was running. */
@@ -258,7 +294,13 @@ class FocusRepository @Inject constructor(
         else finish(completed = true)
     }
 
-    suspend fun minutesBetween(from: Long, to: Long): Int = db.focus().between(from, to).sumOf { s ->
+    companion object {
+        const val BREAK_LABEL = "Break"
+        const val POMODORO_ROUNDS = 4
+        const val POMODORO_WORK = 25
+    }
+
+    suspend fun minutesBetween(from: Long, to: Long): Int = db.focus().between(from, to).filter { it.label != BREAK_LABEL }.sumOf { s ->
         val end = s.endedAt ?: return@sumOf 0
         ((end - s.startedAt) / 60_000L).toInt().coerceAtMost(s.plannedMinutes)
     }
