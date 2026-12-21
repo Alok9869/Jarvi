@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.jarvis.assistant.data.DatabaseTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-21T10:21:18.429Z" hostname="runnervmee2he" time="7.958">
-  <properties/>
-  <testcase name="taskQueries" classname="com.jarvis.assistant.data.DatabaseTest" time="7.769"/>
-  <testcase name="notesAndMemorySearch" classname="com.jarvis.assistant.data.DatabaseTest" time="0.061"/>
-  <testcase name="expenseTotalsAreDeterministic" classname="com.jarvis.assistant.data.DatabaseTest" time="0.128"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>
