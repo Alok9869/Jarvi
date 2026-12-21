@@ -22,6 +22,9 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.isImeVisible
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -94,6 +97,7 @@ private val suggestions = listOf(
     "Help",
 )
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun AssistantScreen(vm: AssistantViewModel, onOpenSettings: () -> Unit) {
     val c = LocalJarvisColors.current
@@ -130,7 +134,10 @@ fun AssistantScreen(vm: AssistantViewModel, onOpenSettings: () -> Unit) {
         }
     }
 
-    LaunchedEffect(messages.size) { if (messages.isNotEmpty()) listState.animateScrollToItem(messages.size - 1) }
+    // The list is bottom-anchored (reverseLayout), so the newest message is always on screen;
+    // jump back to it whenever a new message arrives.
+    LaunchedEffect(messages.size) { if (messages.isNotEmpty()) listState.scrollToItem(0) }
+    val imeOpen = WindowInsets.isImeVisible
 
     Column(Modifier.fillMaxSize().imePadding()) {
         // Header
@@ -152,7 +159,11 @@ fun AssistantScreen(vm: AssistantViewModel, onOpenSettings: () -> Unit) {
         }
 
         // Orb
-        val orbHeight = if (messages.isEmpty()) 340.dp else 230.dp
+        val orbHeight = when {
+            imeOpen -> 110.dp
+            messages.isEmpty() -> 340.dp
+            else -> 230.dp
+        }
         Box(
             Modifier.fillMaxWidth().height(orbHeight)
                 .semantics { contentDescription = "JARVIS core, ${orb.name.lowercase()}. Tap to talk." }
@@ -176,7 +187,8 @@ fun AssistantScreen(vm: AssistantViewModel, onOpenSettings: () -> Unit) {
         LazyColumn(
             state = listState,
             modifier = Modifier.weight(1f).fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(8.dp),
+            reverseLayout = true,
+            verticalArrangement = Arrangement.spacedBy(8.dp, Alignment.Bottom),
             contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 16.dp, vertical = 10.dp),
         ) {
             if (messages.isEmpty()) {
@@ -188,7 +200,7 @@ fun AssistantScreen(vm: AssistantViewModel, onOpenSettings: () -> Unit) {
                     )
                 }
             }
-            items(messages, key = { it.id }) { MessageBubble(it) }
+            items(messages.asReversed(), key = { it.id }) { MessageBubble(it) }
         }
 
         LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp), contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 16.dp)) {
