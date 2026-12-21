@@ -32,6 +32,13 @@ android {
     }
 
     signingConfigs {
+        // Shared, non-secret debug key so every CI build installs as an update over the last one.
+        getByName("debug") {
+            storeFile = file("jarvis-debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
         val storeFilePath = signingValue("storeFile", "JARVIS_KEYSTORE_FILE")
         if (storeFilePath != null) {
             create("release") {
