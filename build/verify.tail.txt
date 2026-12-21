@@ -1,14 +1,14 @@
 == APK files
 app/build/outputs/apk/debug/:
 total 18244
--rw-r--r-- 1 runner runner 18673905 Dec 21 08:11 app-debug.apk
--rw-r--r-- 1 runner runner      423 Dec 21 08:11 output-metadata.json
+-rw-r--r-- 1 runner runner 18673905 Dec 21 09:59 app-debug.apk
+-rw-r--r-- 1 runner runner      423 Dec 21 09:59 output-metadata.json
 
 app/build/outputs/apk/release/:
 total 1660
--rw-r--r-- 1 runner runner 1689232 Dec 21 08:13 app-release-unsigned.apk
-drwxr-xr-x 4 runner runner    4096 Dec 21 08:13 baselineProfiles
--rw-r--r-- 1 runner runner     744 Dec 21 08:13 output-metadata.json
+-rw-r--r-- 1 runner runner 1689232 Dec 21 09:59 app-release-unsigned.apk
+drwxr-xr-x 4 runner runner    4096 Dec 21 09:59 baselineProfiles
+-rw-r--r-- 1 runner runner     744 Dec 21 09:59 output-metadata.json
 == badging
 package: name='com.jarvis.assistant.debug' versionCode='1' versionName='1.0.0-phase1-debug' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
 minSdkVersion:'26'
