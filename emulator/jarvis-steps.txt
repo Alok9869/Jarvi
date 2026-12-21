@@ -1,24 +1,61 @@
 --------- beginning of main
-12-21 13:39:29.952  2677  2677 I TextToSpeech: Sucessfully bound to com.google.android.tts
-12-21 13:39:32.555  1761  3042 I TextToSpeech: Sucessfully bound to com.google.android.tts
-12-21 13:39:33.195  1761  3247 I TextToSpeech: Connected to TTS engine
-12-21 13:39:33.208  2677  2719 I TextToSpeech: Connected to TTS engine
-12-21 13:39:33.245  1761  3319 I TextToSpeech: Setting up the connection to TTS engine...
-12-21 13:39:33.642  2677  3321 I TextToSpeech: Setting up the connection to TTS engine...
-12-21 13:39:41.131  1761  2750 I TextToSpeech: Disconnected from TTS engine
-12-21 13:46:25.797  6366  6419 I JarvisLLM: llama backend initialised: CPU : SSE3 = 1 | SSSE3 = 1 | REPACK = 1 | 
-12-21 13:46:25.856  6366  6419 I JarvisLLM: model loaded: n_ctx=512 threads=2
-12-21 13:46:25.858  6366  6404 I LlmEngine: loaded tiny-test-model.gguf: LoadedModelInfo(description=llama ?B all F32, params=4170048, bytes=16680192, trainCtx=2048, ctx=512, hasTemplate=true)
-12-21 13:46:26.125  6366  6419 E JarvisLLM: graph_compute: ggml_backend_sched_graph_compute_async failed with error 1
-12-21 13:46:26.125  6366  6419 E JarvisLLM: process_ubatch: failed to compute graph, compute status: 1
-12-21 13:46:26.125  6366  6419 E JarvisLLM: decode: removing memory module entries for seq_id = 0, pos = [60, +inf)
-12-21 13:46:26.125  6366  6419 E JarvisLLM: llama_process failed: 2
-12-21 13:46:27.988  6366  6366 I TextToSpeech: Sucessfully bound to com.google.android.tts
-12-21 13:46:28.065  6366  6381 I TextToSpeech: Connected to TTS engine
-12-21 13:46:28.713  6366  6495 I TextToSpeech: Setting up the connection to TTS engine...
-12-21 13:46:35.580  6366  6366 I JARVIS  : submit: saving user message
-12-21 13:46:38.534  6366  6419 I JarvisLLM: model loaded: n_ctx=512 threads=2
-12-21 13:46:38.684  6366  6366 I LlmEngine: loaded tiny-test-model.gguf: LoadedModelInfo(description=llama ?B all F32, params=4170048, bytes=16680192, trainCtx=2048, ctx=512, hasTemplate=true)
-12-21 13:46:53.318  7014  7014 I TextToSpeech: Sucessfully bound to com.google.android.tts
-12-21 13:46:53.357  7014  7029 I TextToSpeech: Connected to TTS engine
-12-21 13:46:53.361  7014  7053 I TextToSpeech: Setting up the connection to TTS engine...
+12-21 14:03:16.744  1617  3513 I TextToSpeech: Disconnected from TTS engine
+12-21 14:03:20.725  3523  3523 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-21 14:03:21.043  3523  3550 I TextToSpeech: Connected to TTS engine
+12-21 14:03:21.154  3523  3699 I TextToSpeech: Setting up the connection to TTS engine...
+12-21 14:09:42.137  6227  6335 I JarvisLLM: llama backend initialised: CPU : SSE3 = 1 | SSSE3 = 1 | REPACK = 1 | 
+12-21 14:09:42.171  6227  6335 I JarvisLLM: model loaded: n_ctx=512 threads=2
+12-21 14:09:42.172  6227  6251 I LlmEngine: loaded tiny-test-model.gguf: LoadedModelInfo(description=llama ?B all F32, params=4170048, bytes=16680192, trainCtx=2048, ctx=512, hasTemplate=true)
+12-21 14:09:42.665  6227  6335 E JarvisLLM: graph_compute: ggml_backend_sched_graph_compute_async failed with error 1
+12-21 14:09:42.667  6227  6335 E JarvisLLM: process_ubatch: failed to compute graph, compute status: 1
+12-21 14:09:42.669  6227  6335 E JarvisLLM: decode: removing memory module entries for seq_id = 0, pos = [33, +inf)
+12-21 14:09:42.681  6227  6335 E JarvisLLM: llama_process failed: 2
+12-21 14:09:44.086  6227  6227 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-21 14:09:44.101  6227  6241 I TextToSpeech: Connected to TTS engine
+12-21 14:09:44.180  6227  6531 I TextToSpeech: Setting up the connection to TTS engine...
+12-21 14:09:48.340  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:09:49.014  6227  6335 I JarvisLLM: model loaded: n_ctx=512 threads=2
+12-21 14:09:49.184  6227  6227 I LlmEngine: loaded tiny-test-model.gguf: LoadedModelInfo(description=llama ?B all F32, params=4170048, bytes=16680192, trainCtx=2048, ctx=512, hasTemplate=true)
+12-21 14:09:54.553  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:09:54.566  6227  6227 I JARVIS  : submit: executing AddExpense
+12-21 14:09:54.752  6227  6227 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 14:09:55.007  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:01.043  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:10:01.061  6227  6227 I JARVIS  : submit: executing LogHealth
+12-21 14:10:01.073  6227  6227 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 14:10:01.325  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:02.238  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:10:02.343  6227  6227 I JARVIS  : submit: executing AddLearning
+12-21 14:10:02.412  6227  6227 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 14:10:02.665  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:03.544  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:10:03.557  6227  6227 I JARVIS  : submit: executing LogFuel
+12-21 14:10:03.728  6227  6227 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 14:10:03.981  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:04.959  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:10:05.039  6227  6227 I JARVIS  : submit: executing StartFocus
+12-21 14:10:05.187  6227  6227 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 14:10:05.440  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:06.496  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:10:06.502  6227  6227 I JARVIS  : submit: executing StopFocus
+12-21 14:10:06.722  6227  6227 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 14:10:06.974  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:11.355  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:10:11.366  6227  6227 I JARVIS  : submit: executing OpenSection
+12-21 14:10:11.366  6227  6227 I JARVIS  : submit: reply ready (INFO)
+12-21 14:10:11.622  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:18.485  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:10:18.615  6227  6227 I JARVIS  : submit: executing AddExpense
+12-21 14:10:18.696  6227  6227 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 14:10:18.952  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:25.797  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:10:25.810  6227  6227 I JARVIS  : submit: executing AddReminder
+12-21 14:10:25.810  6227  6227 I JARVIS  : submit: reply ready (INFO)
+12-21 14:10:26.085  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:27.433  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:10:27.440  6227  6227 I JARVIS  : submit: executing AddReminder
+12-21 14:10:27.446  6227  6227 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 14:10:27.702  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:34.052  6966  6966 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-21 14:10:34.057  6966  6979 I TextToSpeech: Connected to TTS engine
+12-21 14:10:34.060  6966  6999 I TextToSpeech: Setting up the connection to TTS engine...

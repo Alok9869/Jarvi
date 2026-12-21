@@ -1,5 +1,27 @@
-> Task :app:generateDebugAndroidTestResValues FROM-CACHE
+Starting a Gradle Daemon (subsequent builds will be faster)
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig FROM-CACHE
+> Task :app:generateDebugResValues FROM-CACHE
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources FROM-CACHE
+> Task :app:mergeDebugResources FROM-CACHE
+> Task :app:packageDebugResources FROM-CACHE
+> Task :app:parseDebugLocalResources FROM-CACHE
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug FROM-CACHE
+> Task :app:processDebugMainManifest FROM-CACHE
+> Task :app:processDebugManifest FROM-CACHE
+> Task :app:processDebugManifestForPackage FROM-CACHE
+> Task :app:processDebugResources FROM-CACHE
+> Task :app:javaPreCompileDebug FROM-CACHE
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:processDebugAndroidTestManifest
+> Task :app:generateDebugAndroidTestBuildConfig FROM-CACHE
 > Task :app:checkDebugAndroidTestAarMetadata
+> Task :app:generateDebugAndroidTestResValues FROM-CACHE
 > Task :app:mapDebugAndroidTestSourceSetPaths
 > Task :app:generateDebugAndroidTestResources FROM-CACHE
 > Task :app:mergeDebugAndroidTestResources FROM-CACHE
@@ -45,9 +67,9 @@ C/C++: CMAKE_BUILD_TYPE=Release
 w: file:///home/runner/work/Jarvi/Jarvi/app/src/main/java/com/jarvis/assistant/ai/LlmEngine.kt:240:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
 w: file:///home/runner/work/Jarvi/Jarvi/app/src/main/java/com/jarvis/assistant/ui/assistant/AssistantScreen.kt:160:86 'val Icons.Filled.VolumeOff: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.VolumeOff.
 
-> Task :app:compileDebugJavaWithJavac FROM-CACHE
+> Task :app:compileDebugJavaWithJavac
 > Task :app:hiltAggregateDepsDebug FROM-CACHE
-> Task :app:hiltJavaCompileDebug FROM-CACHE
+> Task :app:hiltJavaCompileDebug
 > Task :app:processDebugJavaRes
 > Task :app:bundleDebugClassesToCompileJar
 > Task :app:transformDebugClassesWithAsm
@@ -63,10 +85,10 @@ w: file:///home/runner/work/Jarvi/Jarvi/app/src/main/java/com/jarvis/assistant/u
 > Task :app:hiltJavaCompileDebugAndroidTest NO-SOURCE
 > Task :app:processDebugAndroidTestJavaRes
 > Task :app:transformDebugAndroidTestClassesWithAsm
-> Task :app:mergeDebugAndroidTestJavaResource
-> Task :app:dexBuilderDebugAndroidTest
+> Task :app:dexBuilderDebugAndroidTest FROM-CACHE
 > Task :app:mergeDebugAndroidTestGlobalSynthetics FROM-CACHE
-> Task :app:mergeProjectDexDebugAndroidTest
+> Task :app:mergeProjectDexDebugAndroidTest FROM-CACHE
+> Task :app:mergeDebugAndroidTestJavaResource
 > Task :app:packageDebugAndroidTest
 > Task :app:createDebugAndroidTestApkListingFileRedirect
 > Task :app:packageDebug
@@ -77,68 +99,13 @@ w: file:///home/runner/work/Jarvi/Jarvi/app/src/main/java/com/jarvis/assistant/u
 Starting 7 tests on emulator-5554 - 14
 
 emulator-5554 - 14 Tests 1/7 completed. (0 skipped) (0 failed)
-
-> Task :app:connectedDebugAndroidTest
-
-com.jarvis.assistant.AiEngineTest > advancedModeAnswersUnknownRequestsInTheUi[emulator-5554 - 14] [31mFAILED [0m
-	java.lang.ExceptionInInitializerError
-	at com.jarvis.assistant.ai.AdvancedAssistant$respond$1$2.emit(AdvancedAssistant.kt:63)
-
-emulator-5554 - 14 Tests 2/7 completed. (0 skipped) (1 failed)
-Finished 2 tests on emulator-5554 - 14
-
-> Task :app:connectedDebugAndroidTest
-Tests on emulator-5554 - 14 failed: There was 1 failure(s).
-Test run failed to complete. Instrumentation run failed due to Process crashed.
-Logcat of last crash: 
-Process: com.jarvis.assistant.debug, PID: 6366
-java.lang.ExceptionInInitializerError
-	at com.jarvis.assistant.ai.AdvancedAssistant$respond$1$2.emit(AdvancedAssistant.kt:63)
-	at com.jarvis.assistant.ai.AdvancedAssistant$respond$1$2.emit(AdvancedAssistant.kt:57)
-	at kotlinx.coroutines.flow.FlowKt__ChannelsKt.emitAllImpl$FlowKt__ChannelsKt(Channels.kt:33)
-	at kotlinx.coroutines.flow.FlowKt__ChannelsKt.access$emitAllImpl$FlowKt__ChannelsKt(Channels.kt:1)
-	at kotlinx.coroutines.flow.FlowKt__ChannelsKt$emitAllImpl$1.invokeSuspend(Unknown Source:14)
-	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
-	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:101)
-	at android.os.Handler.handleCallback(Handler.java:958)
-	at android.os.Handler.dispatchMessage(Handler.java:99)
-	at android.os.Looper.loopOnce(Looper.java:205)
-	at android.os.Looper.loop(Looper.java:294)
-	at android.app.ActivityThread.main(ActivityThread.java:8177)
-	at java.lang.reflect.Method.invoke(Native Method)
-	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
-	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
-	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [StandaloneCoroutine{Cancelling}@69de1d6, Dispatchers.Main.immediate]
-Caused by: java.util.regex.PatternSyntaxException: Syntax error in regexp pattern near index 16
-<tool>\s*(\{.*?})\s*</tool>
-                ^
-	at com.android.icu.util.regex.PatternNative.compileImpl(Native Method)
-	at com.android.icu.util.regex.PatternNative.<init>(PatternNative.java:53)
-	at com.android.icu.util.regex.PatternNative.create(PatternNative.java:49)
-	at java.util.regex.Pattern.compile(Pattern.java:3533)
-	at java.util.regex.Pattern.<init>(Pattern.java:1419)
-	at java.util.regex.Pattern.compile(Pattern.java:947)
-	at kotlin.text.Regex.<init>(Regex.kt:91)
-	at com.jarvis.assistant.ai.ToolCallParser.<clinit>(Tools.kt:128)
-	... 15 more
-
-
-> Task :app:connectedDebugAndroidTest FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__reactivecircus_android-emulator-runner-1797860398030.json
+emulator-5554 - 14 Tests 3/7 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 4/7 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 5/7 completed. (0 skipped) (0 failed)
+Finished 7 tests on emulator-5554 - 14
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__reactivecircus_android-emulator-runner-1797861827095.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/Jarvi/Jarvi/build/reports/problems/problems-report.html
-
-FAILURE: Build failed with an exception.
-
-* What went wrong:
-Execution failed for task ':app:connectedDebugAndroidTest'.
-> There were failing tests. See the report at: file:///home/runner/work/Jarvi/Jarvi/app/build/reports/androidTests/connected/debug/index.html
-
-* Try:
-> Run with --stacktrace option to get the stack trace.
-> Run with --info or --debug option to get more log output.
-> Run with --scan to get full insights.
-> Get more help at https://help.gradle.org.
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
 
@@ -146,5 +113,5 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 7m 4s
+BUILD SUCCESSFUL in 6m 55s
 76 actionable tasks: 44 executed, 32 from cache

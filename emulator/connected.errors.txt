@@ -1,9 +1,0 @@
-105:com.jarvis.assistant.AiEngineTest > advancedModeAnswersUnknownRequestsInTheUi[emulator-5554 - 14] [31mFAILED [0m
-106:	java.lang.ExceptionInInitializerError
-113:Tests on emulator-5554 - 14 failed: There was 1 failure(s).
-117:java.lang.ExceptionInInitializerError
-133:	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [StandaloneCoroutine{Cancelling}@69de1d6, Dispatchers.Main.immediate]
-134:Caused by: java.util.regex.PatternSyntaxException: Syntax error in regexp pattern near index 16
-148:> Task :app:connectedDebugAndroidTest FAILED
-155:* What went wrong:
-171:BUILD FAILED in 7m 4s

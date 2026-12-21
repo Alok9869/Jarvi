@@ -1,0 +1,306 @@
+12-21 14:09:58.756  6227  6251 I TestRunner: started: phase2VoiceCommands(com.jarvis.assistant.SmokeTest)
+12-21 14:09:58.762  6227  6251 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@5226d7b]
+12-21 14:09:58.771  6227  6251 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-21 14:09:58.802   833   880 D SplashScreenView: Build android.window.SplashScreenView{c99257d V.E...... ......ID 0,0-0,0}
+12-21 14:09:58.802   833   880 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-21 14:09:58.802   833   880 D SplashScreenView: Branding: view: android.view.View{24f3c72 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-21 14:09:58.845  6227  6227 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@14bc94f in: PRE_ON_CREATE
+12-21 14:09:58.846  6227  6227 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-21 14:09:58.861  6227  6227 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@14bc94f in: CREATED
+12-21 14:09:58.861  6227  6227 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.jarvis.assistant.MainActivity@14bc94f
+12-21 14:09:58.862  6227  6227 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@14bc94f in: STARTED
+12-21 14:09:58.863  6227  6227 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.jarvis.assistant.MainActivity@14bc94f
+12-21 14:09:58.864  6227  6227 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@14bc94f in: RESUMED
+12-21 14:09:58.864  6227  6227 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.jarvis.assistant.MainActivity@14bc94f
+12-21 14:09:58.866   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-21 14:09:58.877  6227  6227 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-21 14:09:58.976  1626  1626 I GsaVoiceInteractionSrv: Handling ACTION_STOP_HOTWORD
+12-21 14:09:59.020  1626  2110 E HwDetectorWithState: a: 3
+12-21 14:09:59.305   521  6685 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-21 14:09:59.322   521  1811 D ConnectivityService: requestNetwork for uid/pid:10192/6227 activeRequest: null callbackRequest: 157 [NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-21 14:09:59.333   521   766 D ConnectivityService: NetReassign [158 : null → 100] [c 1] [a 0] [i 1]
+12-21 14:09:59.334   521   759 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]
+12-21 14:09:59.335   521   759 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]
+12-21 14:09:59.335   521   759 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]
+12-21 14:09:59.336   521   759 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.jarvis.assistant.debug UnderlyingNetworks: Null] ]
+12-21 14:09:59.339  6426  6426 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdh.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-21 14:09:59.343  6426  6426 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdh.service.listener.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-21 14:09:59.522  6426  6426 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-21 14:09:59.540  6426  6426 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdd.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-21 14:09:59.592  1093  1105 I s.nexuslauncher: NativeAlloc concurrent copying GC freed 78397(4007KB) AllocSpace objects, 15(1052KB) LOS objects, 49% free, 7921KB/15MB, paused 22us,17us total 202.945ms
+12-21 14:09:59.597  1093  1107 W System  : A resource failed to call release.
+12-21 14:09:59.597  1093  1107 W System  : A resource failed to call release.
+12-21 14:09:59.598  1093  1107 W System  : A resource failed to call release.
+12-21 14:09:59.603  6227  6227 I Choreographer: Skipped 42 frames!  The application may be doing too much work on its main thread.
+12-21 14:09:59.606   521   539 W ziparchive: Unable to open '/data/app/~~sG64XKwB86eNgK_IvBb4qA==/com.jarvis.assistant.debug-Ilmi-OOk_R0uV6shv_nGSg==/base.dm': No such file or directory
+12-21 14:09:59.622  6227  6240 I OpenGLRenderer: Davey! duration=713ms; Flags=1, FrameTimelineVsyncId=34538, IntendedVsync=459235508643, Vsync=459235508643, InputEventId=0, HandleInputStart=459237381727, AnimationStart=459237384912, PerformTraversalsStart=459237387335, DrawStart=459851404826, FrameDeadline=459252175309, FrameInterval=459237364661, FrameStartTime=16666666, SyncQueued=459885098126, SyncStart=459890425193, IssueDrawCommandsStart=459890492963, SwapBuffers=459894964067, FrameCompleted=459954043760, DequeueBufferDuration=3506, QueueBufferDuration=191571, GpuCompleted=459954043760, SwapBuffersCompleted=459951822657, DisplayPresentTime=0, CommandSubmissionCompleted=459894964067,
+12-21 14:09:59.624   521   539 I ActivityTaskManager: Displayed com.jarvis.assistant.debug/com.jarvis.assistant.MainActivity for user 0: +830ms
+12-21 14:09:59.646   833   878 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@46c8735
+12-21 14:09:59.647   521   899 W InputManager-JNI: Input channel object 'abe153b Splash Screen com.jarvis.assistant.debug (client)' was disposed without first being removed with the input manager!
+12-21 14:09:59.692  1093  1152 I ImeTracker: com.google.android.apps.nexuslauncher:4ecafb21: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-21 14:09:59.692  1093  1152 I ImeTracker: com.google.android.apps.nexuslauncher:4ecafb21: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-21 14:09:59.695  1093  2184 D OneSearchSuggestProvider: Shut down the binder channel
+12-21 14:09:59.779  1093  1114 I IPCThreadState: oneway function results for code 2 on binder at 0x71c80fd6c2f0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-21 14:09:59.800  6277  6283 I .gms.persistent: Background concurrent copying GC freed 210284(11MB) AllocSpace objects, 0(0B) LOS objects, 49% free, 11MB/23MB, paused 17us,21us total 300.143ms
+12-21 14:09:59.882  1027  1282 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-21 14:09:59.884  1027  1282 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-21 14:10:00.174  1617  1896 I AiAiEcho: Predicting[0]:
+12-21 14:10:00.178  1617  1896 I AiAiEcho: EchoTargets:
+12-21 14:10:00.178  1617  1896 I AiAiEcho: Filtered by AiAi flag check:
+12-21 14:10:00.178  1617  1896 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-21 14:10:00.182  1617  1896 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-21 14:10:00.183   833   833 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-21 14:10:00.209   833   909 D EGL_emulation: app_time_stats: avg=30042.20ms min=528.53ms max=59555.87ms count=2
+12-21 14:10:00.561   396   396 D AF::TrackHandle: OpPlayAudio: track:57 usage:13 not muted
+12-21 14:10:00.564  6227  6227 I ImeTracker: com.jarvis.assistant.debug:ed4e09ff: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+12-21 14:10:00.564  6227  6227 D InsetsController: show(ime(), fromIme=false)
+12-21 14:10:00.565  6227  6227 I ImeTracker: com.jarvis.assistant.debug:ed4e09ff: onFailed at PHASE_CLIENT_REQUEST_IME_SHOW
+12-21 14:10:00.684   396   396 D audioserver: FGS Logger Transaction failed
+12-21 14:10:00.685   396   396 D audioserver: -129
+12-21 14:10:00.700  6277  6327 E bwel    : Phenotype registration failed [CONTEXT service_id=51 ]
+12-21 14:10:00.700  6277  6327 E bwel    : java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-21 14:10:00.700  6277  6327 E bwel    : 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-21 14:10:00.700  6277  6327 E bwel    : 	at bwel.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+12-21 14:10:00.700  6277  6327 E bwel    : 	at com.google.android.gms.phenotype.sync.HeterodyneSyncTaskChimeraService.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-21 14:10:00.700  6277  6327 E bwel    : 	at com.google.android.gms.phenotype.sync.HeterodyneSyncTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
+12-21 14:10:00.700  6277  6327 E bwel    : 	at avzs.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-21 14:10:00.700  6277  6327 E bwel    : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-21 14:10:00.700  6277  6327 E bwel    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-21 14:10:00.700  6277  6327 E bwel    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-21 14:10:00.700  6277  6327 E bwel    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-21 14:10:00.700  6277  6327 E bwel    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-21 14:10:00.700  6277  6327 E bwel    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-21 14:10:00.700  6277  6327 E bwel    : 	at java.lang.Thread.run(Thread.java:1012)
+12-21 14:10:00.755   396   503 D AudioFlinger: mixer(0x7a261ef4a930) throttle end: throttle time(35)
+12-21 14:10:01.035  6227  6454 D EGL_emulation: app_time_stats: avg=200.38ms min=102.92ms max=421.53ms count=7
+12-21 14:10:01.043  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:10:01.061  6227  6227 I JARVIS  : submit: executing LogHealth
+12-21 14:10:01.073  6227  6227 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 14:10:01.325  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:01.328  2629  3368 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:01.328  2629  3368 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:01.330  2629  3368 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:01.331  2629  3368 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:01.331  2629  3368 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:01.332  2629  3368 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:01.332  2629  3368 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:01.333  2629  3368 I GoogleTTSServiceImpl: For default lang en-in is name en-IN-language (en-in-x-enc-server)
+12-21 14:10:01.334  2629  3368 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:01.334  2629  3368 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:01.335  2629  6529 I PipelineReaderImpl: Initializing en-in-x-cxx-lstm-embedded from disk
+12-21 14:10:01.636  6227  6235 W assistant.debug: Cleared Reference was only reachable from finalizer (only reported once)
+12-21 14:10:01.645  6227  6235 I assistant.debug: Background concurrent copying GC freed 231351(8019KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 9240KB/18MB, paused 2.816ms,3.376ms total 273.346ms
+12-21 14:10:02.138  6227  6454 D EGL_emulation: app_time_stats: avg=275.45ms min=117.39ms max=599.76ms count=4
+12-21 14:10:02.143   396   503 D audioserver: FGS Logger Transaction failed
+12-21 14:10:02.145   396   503 D audioserver: -129
+12-21 14:10:02.203   396   396 D audioserver: FGS Logger Transaction failed
+12-21 14:10:02.203   396   396 D audioserver: -129
+12-21 14:10:02.238  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:10:02.276  6277  6277 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.account.data.service.START pkg=com.google.android.gms }
+12-21 14:10:02.343  6227  6227 I JARVIS  : submit: executing AddLearning
+12-21 14:10:02.412  6227  6227 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 14:10:02.500   833   833 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-21 14:10:02.665  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:02.667  2629  3368 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:02.667  2629  3368 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:02.669  2629  3368 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:02.669  2629  3368 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:02.676  2629  3368 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:02.676  2629  3368 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:02.677  2629  3368 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:02.677  2629  3368 I GoogleTTSServiceImpl: For default lang en-in is name en-IN-language (en-in-x-enc-server)
+12-21 14:10:02.678  2629  3368 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:02.678  2629  3368 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:02.843  2629  6529 E tflite  : third_party/tensorflow/lite/core/subgraph.cc:903 tensor.data.raw != nullptr was not true.
+12-21 14:10:03.149  6227  6454 D EGL_emulation: app_time_stats: avg=201.55ms min=62.11ms max=543.78ms count=5
+12-21 14:10:03.399  2629  6529 I ControllerWrapperImpl: Done initializing en-in-x-cxx-lstm-embedded
+12-21 14:10:03.409  2629  6529 I GoogleTTSServiceImpl: Synthesis request for locale eng-IND and name en-IN-language
+12-21 14:10:03.410  2629  6529 I GoogleTTSServiceImpl: TTS dispatch: en-in-x-enc-lstm-embedded
+12-21 14:10:03.544  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:10:03.557  6227  6227 I JARVIS  : submit: executing LogFuel
+12-21 14:10:03.584   396   396 D AudioFlinger: Client defaulted notificationFrames to 2048 for frameCount 4096
+12-21 14:10:03.585   396   396 D AF::TrackHandle: OpPlayAudio: track:58 usage:1 not muted
+12-21 14:10:03.603   396  4740 D audioserver: FGS Logger Transaction failed
+12-21 14:10:03.603   396  4740 D audioserver: -129
+12-21 14:10:03.633   396   503 D AudioFlinger: mixer(0x7a261ef4a930) throttle end: throttle time(9)
+12-21 14:10:03.728  6227  6227 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 14:10:03.981  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:03.982  2629  3368 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:03.982  2629  3368 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:03.984  2629  3965 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:03.984  2629  3965 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:03.985  2629  3368 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:03.985  2629  3368 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:03.986  2629  3368 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:03.986  2629  3368 I GoogleTTSServiceImpl: For default lang en-in is name en-IN-language (en-in-x-enc-server)
+12-21 14:10:03.987  2629  3368 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:03.987  2629  3368 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:04.344  2629  3368 D AudioTrack: stop(18): called with 21504 frames delivered
+12-21 14:10:04.345  2629  6529 I EventProcessor: synthesizeMarkup call to callback.audioAvailable failed: -1
+12-21 14:10:04.349  2629  6529 E LocalSynthesizer: synthesizeWithoutLoadingVoice() failed
+12-21 14:10:04.350  2629  6529 I GoogleTTSServiceImpl: Synthesis request for locale eng-IND and name en-IN-language
+12-21 14:10:04.353  2629  6529 I LangId  : Detected language from en 0.971155
+12-21 14:10:04.355  2629  6529 I GoogleTTSServiceImpl: TTS dispatch: en-in-x-enc-lstm-embedded
+12-21 14:10:04.472   396   503 D audioserver: FGS Logger Transaction failed
+12-21 14:10:04.472   396   503 D audioserver: -129
+12-21 14:10:04.485   396   503 D audioserver: FGS Logger Transaction failed
+12-21 14:10:04.485   396   503 D audioserver: -129
+12-21 14:10:04.549   396  4740 D AudioFlinger: Client defaulted notificationFrames to 2048 for frameCount 4096
+12-21 14:10:04.550   396  4740 D AF::TrackHandle: OpPlayAudio: track:59 usage:1 not muted
+12-21 14:10:04.556   396   396 D audioserver: FGS Logger Transaction failed
+12-21 14:10:04.557   396   396 D audioserver: -129
+12-21 14:10:04.561  6227  6454 D EGL_emulation: app_time_stats: avg=282.30ms min=98.18ms max=817.20ms count=5
+12-21 14:10:04.953  2629  3965 D AudioTrack: stop(19): called with 13888 frames delivered
+12-21 14:10:04.954  2629  6529 I EventProcessor: synthesizeMarkup call to callback.audioAvailable failed: -1
+12-21 14:10:04.959  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:10:05.039  6227  6227 I JARVIS  : submit: executing StartFocus
+12-21 14:10:05.084   396   503 D audioserver: FGS Logger Transaction failed
+12-21 14:10:05.084   396   503 D audioserver: -129
+12-21 14:10:05.097   396   503 D audioserver: FGS Logger Transaction failed
+12-21 14:10:05.097   396   503 D audioserver: -129
+12-21 14:10:05.187  6227  6227 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 14:10:05.440  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:05.441  2629  3965 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:05.442  2629  3965 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:05.443  2629  3965 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:05.444  2629  3965 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:05.445  2629  3965 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:05.447  2629  3965 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:05.447  2629  3965 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:05.448  2629  3965 I GoogleTTSServiceImpl: For default lang en-in is name en-IN-language (en-in-x-enc-server)
+12-21 14:10:05.449  2629  3965 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:05.450  2629  3965 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:05.750  2629  6529 I GoogleTTSServiceImpl: Synthesis request for locale eng-IND and name en-IN-language
+12-21 14:10:05.751  2629  6529 I GoogleTTSServiceImpl: TTS dispatch: en-in-x-enc-lstm-embedded
+12-21 14:10:05.892   396  4740 D AudioFlinger: Client defaulted notificationFrames to 2048 for frameCount 4096
+12-21 14:10:05.893   396  4740 D AF::TrackHandle: OpPlayAudio: track:60 usage:1 not muted
+12-21 14:10:05.937  6227  6454 D EGL_emulation: app_time_stats: avg=343.81ms min=144.18ms max=835.11ms count=4
+12-21 14:10:05.956   396  4740 D audioserver: FGS Logger Transaction failed
+12-21 14:10:05.956   396  4740 D audioserver: -129
+12-21 14:10:06.042  6227  6235 I assistant.debug: Background young concurrent copying GC freed 199173(9137KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 9400KB/18MB, paused 28us,352us total 303.875ms
+12-21 14:10:06.491  2629  3965 D AudioTrack: stop(20): called with 17152 frames delivered
+12-21 14:10:06.491  2629  6529 I EventProcessor: synthesizeMarkup call to callback.audioAvailable failed: -1
+12-21 14:10:06.493  2629  6529 E LocalSynthesizer: synthesizeWithoutLoadingVoice() failed
+12-21 14:10:06.496  6227  6227 I JARVIS  : submit: saving user message
+12-21 14:10:06.502  6227  6227 I JARVIS  : submit: executing StopFocus
+12-21 14:10:06.625   396   503 D audioserver: FGS Logger Transaction failed
+12-21 14:10:06.626   396   503 D audioserver: -129
+12-21 14:10:06.639   396   503 D audioserver: FGS Logger Transaction failed
+12-21 14:10:06.640   396   503 D audioserver: -129
+12-21 14:10:06.722  6227  6227 I JARVIS  : submit: reply ready (SUCCESS)
+12-21 14:10:06.974  6227  6227 I JARVIS  : submit: reply saved
+12-21 14:10:06.976  2629  3965 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:06.977  2629  3965 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:06.978  2629  3965 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:06.978  2629  3965 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:06.979  2629  3965 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:06.980  2629  3965 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:06.980  2629  3965 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:06.980  2629  3965 I GoogleTTSServiceImpl: For default lang en-in is name en-IN-language (en-in-x-enc-server)
+12-21 14:10:06.981  2629  3965 W RankedDispatcher: The requested voice is not available for this app identifier
+12-21 14:10:06.982  2629  3965 I GoogleTTSServiceImpl: currentLocale = en-IN
+12-21 14:10:07.286  2629  6529 I GoogleTTSServiceImpl: Synthesis request for locale eng-IND and name en-IN-language
+12-21 14:10:07.287  2629  6529 I GoogleTTSServiceImpl: TTS dispatch: en-in-x-enc-lstm-embedded
+12-21 14:10:07.394  6227  6454 D EGL_emulation: app_time_stats: avg=242.78ms min=127.78ms max=676.92ms count=6
+12-21 14:10:07.395   396   396 D AudioFlinger: Client defaulted notificationFrames to 2048 for frameCount 4096
+12-21 14:10:07.396   396   396 D AF::TrackHandle: OpPlayAudio: track:61 usage:1 not muted
+12-21 14:10:07.437   396   396 D audioserver: FGS Logger Transaction failed
+12-21 14:10:07.437   396   396 D audioserver: -129
+12-21 14:10:07.561  2629  2730 I gle.android.tts: Background young concurrent copying GC freed 42857(3947KB) AllocSpace objects, 5(612KB) LOS objects, 46% free, 4852KB/9047KB, paused 35us,17us total 239.421ms
+12-21 14:10:07.586  6277  6422 W .gms.persistent: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.PersistentIntentOperationChimeraService-Executor] processing com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener for action com.google.android.gms.phenotype.COMMITTED (6626) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 9.094s
+12-21 14:10:07.587  6277  6422 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-21 14:10:07.588  6277  6422 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-21 14:10:07.589  6277  6422 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-21 14:10:07.590  6277  6422 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-21 14:10:07.590  6277  6422 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-21 14:10:07.591  6277  6422 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-21 14:10:07.592  6277  6422 I NamespaceManager: Package 1 name not found! Using module version.
+12-21 14:10:07.592  6277  6422 I NamespaceManager: Package rkpd name not found! Using module version.
+12-21 14:10:07.593  6277  6422 I NamespaceManager: Package android.companion name not found! Using module version.
+12-21 14:10:07.593  6277  6422 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-21 14:10:07.594  6277  6422 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-21 14:10:07.594  6277  6422 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-21 14:10:07.595  6277  6422 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-21 14:10:07.596  6277  6422 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-21 14:10:07.596  6277  6422 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-21 14:10:07.596  6277  6422 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-21 14:10:07.597  6277  6422 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-21 14:10:07.597  6277  6422 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-21 14:10:07.598  6277  6422 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-21 14:10:07.598  6277  6422 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-21 14:10:07.598  6277  6422 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-21 14:10:07.599  6277  6422 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-21 14:10:07.603  6426  6440 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10131; state: ENABLED
+12-21 14:10:07.663  1625  1878 I TranscodeHelper: Empty transcode compat stale
+12-21 14:10:07.678  1625  1878 I TranscodeHelper: Parsed 0 packages from resource
+12-21 14:10:07.678  1625  1878 I TranscodeHelper: Parsed 8 packages from device config
+12-21 14:10:07.703  1625  1878 I MediaApplication: PhotoPickerSettingsActivity is now disabled.
+12-21 14:10:07.714  1625  1878 I MediaProvider: Changed PhotoPickerGetContentActivity component state to STATE_ENABLED ( 1 )
+12-21 14:10:07.715   833   880 D SplashScreenView: Build android.window.SplashScreenView{afbe956 V.E...... ......ID 0,0-0,0}
+12-21 14:10:07.715   833   880 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-21 14:10:07.715   833   880 D SplashScreenView: Branding: view: android.view.View{cdebdd7 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-21 14:10:07.721  6227  6227 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@14bc94f in: PAUSED
+12-21 14:10:07.722  6227  6227 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.jarvis.assistant.MainActivity@14bc94f
+12-21 14:10:07.740   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-21 14:10:07.746  1625  1878 I MediaProvider: Changed PhotoPickerUserSelectActivity component state to STATE_ENABLED ( 1 )
+12-21 14:10:07.830   396   503 D AudioFlinger: mixer(0x7a261ef4a930) throttle end: throttle time(1)
+12-21 14:10:07.956   396   503 D AudioFlinger: mixer(0x7a261ef4a930) throttle end: throttle time(11)
+12-21 14:10:07.971   833   833 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-21 14:10:08.009   396   503 D AudioFlinger: mixer(0x7a261ef4a930) throttle end: throttle time(26)
+12-21 14:10:08.124   396   503 D AudioFlinger: mixer(0x7a261ef4a930) throttle end: throttle time(12)
+12-21 14:10:08.160  6651  6667 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-21 14:10:08.208  6227  6227 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@14bc94f in: STOPPED
+12-21 14:10:08.211  6227  6227 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.jarvis.assistant.MainActivity@14bc94f
+12-21 14:10:08.218   521  2408 W system_server: Long monitor contention with owner android.bg (548) at boolean com.android.server.PackageWatchdog.saveToFile()(PackageWatchdog.java:1101) waiters=1 in void com.android.server.PackageWatchdog.onSupportedPackages(java.util.List) for 239ms
+12-21 14:10:08.374  6277  6422 I bwir    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-21 14:10:08.385   521   539 W ziparchive: Unable to open '/data/app/~~yb-mD5ts23t2DcxeYphumg==/com.jarvis.assistant.debug.test--HPloywWP6iXLmyd6Rxjvg==/base.dm': No such file or directory
+12-21 14:10:08.423  6277  6422 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-21 14:10:08.424  6277  6422 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-21 14:10:08.424   521   539 I ActivityTaskManager: Displayed com.jarvis.assistant.debug.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +718ms
+12-21 14:10:08.424  6277  6422 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-21 14:10:08.424  6277  6422 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-21 14:10:08.425  6277  6422 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-21 14:10:08.425  6277  6422 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-21 14:10:08.425  6277  6422 I NamespaceManager: Package 1 name not found! Using module version.
+12-21 14:10:08.426  6277  6422 I NamespaceManager: Package rkpd name not found! Using module version.
+12-21 14:10:08.427  6277  6422 I NamespaceManager: Package android.companion name not found! Using module version.
+12-21 14:10:08.428  6277  6422 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-21 14:10:08.432  6277  6422 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-21 14:10:08.432  6277  6422 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-21 14:10:08.432  6277  6422 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-21 14:10:08.433  6277  6422 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-21 14:10:08.433  6277  6422 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-21 14:10:08.433  6277  6422 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-21 14:10:08.433  6277  6422 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-21 14:10:08.433  6277  6422 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-21 14:10:08.433  6277  6422 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-21 14:10:08.433  6277  6422 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-21 14:10:08.433  6277  6422 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-21 14:10:08.434  6277  6422 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-21 14:10:08.438   833   878 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@5e544e2
+12-21 14:10:08.440   521  2408 W InputManager-JNI: Input channel object '3e60de0 Splash Screen com.jarvis.assistant.debug.test (client)' was disposed without first being removed with the input manager!
+12-21 14:10:08.473   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-21 14:10:08.513   396   503 D AudioFlinger: mixer(0x7a261ef4a930) throttle end: throttle time(5)
+12-21 14:10:08.555   396   503 D AudioFlinger: mixer(0x7a261ef4a930) throttle end: throttle time(18)
+12-21 14:10:08.600  2629  4772 D AudioTrack: stop(21): called with 31296 frames delivered
+12-21 14:10:08.678   521  1667 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-21 14:10:08.678   396   503 D AudioFlinger: mixer(0x7a261ef4a930) throttle end: throttle time(17)
+12-21 14:10:08.682  1626  1626 I GsaVoiceInteractionSrv: Handling ACTION_START_HOTWORD
+12-21 14:10:08.685  1093  2184 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=17, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@c5f3493
+12-21 14:10:08.690  6227  6227 D LifecycleMonitor: Lifecycle status change: com.jarvis.assistant.MainActivity@14bc94f in: DESTROYED
+12-21 14:10:08.693  6227  6227 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-21 14:10:08.694  6227  6227 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@f3c831e
+12-21 14:10:08.719  6227  6251 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@5226d7b]
+12-21 14:10:08.726  1626  2109 I GsaVoiceInteractionSrv: disregardVoiceMatch: false
+12-21 14:10:08.727  1626  2109 I GsaVoiceInteractionSrv: Cannot start hotword, hotword has been explicitly disabled.
+12-21 14:10:08.731  1731  1731 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-21 14:10:08.733   521  1844 W InputManager-JNI: Input channel object '2eeca17 com.jarvis.assistant.debug/com.jarvis.assistant.MainActivity (client)' was disposed without first being removed with the input manager!
+12-21 14:10:08.744  6227  6227 I Choreographer: Skipped 32 frames!  The application may be doing too much work on its main thread.
+12-21 14:10:08.762  1617  1896 I AiAiEcho: Predicting[0]:
+12-21 14:10:08.762  1617  1896 I AiAiEcho: EchoTargets:
+12-21 14:10:08.762  1617  1896 I AiAiEcho: Filtered by AiAi flag check:
+12-21 14:10:08.763  1617  1896 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-21 14:10:08.763  1617  1896 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-21 14:10:08.764  6227  6227 I ImeTracker: com.jarvis.assistant.debug:5cc9331: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-21 14:10:08.765  6227  6227 I ImeTracker: com.jarvis.assistant.debug:5cc9331: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-21 14:10:08.782  6227  6251 I TestRunner: finished: phase2VoiceCommands(com.jarvis.assistant.SmokeTest)
