@@ -1,2 +1,2 @@
-tests=0 failures=0 errors=0 skipped=0
-job_status=failure
+tests=61 failures=0 errors=0 skipped=0
+job_status=success

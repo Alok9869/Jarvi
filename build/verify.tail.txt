@@ -1,0 +1,75 @@
+== APK files
+app/build/outputs/apk/debug/:
+total 28084
+-rw-r--r-- 1 runner runner 28752048 Dec 21 13:12 app-debug.apk
+-rw-r--r-- 1 runner runner      423 Dec 21 13:12 output-metadata.json
+
+app/build/outputs/apk/release/:
+total 10272
+-rw-r--r-- 1 runner runner 10510240 Dec 21 13:14 app-release-unsigned.apk
+drwxr-xr-x 4 runner runner     4096 Dec 21 13:14 baselineProfiles
+-rw-r--r-- 1 runner runner      744 Dec 21 13:14 output-metadata.json
+== badging
+package: name='com.jarvis.assistant.debug' versionCode='1' versionName='1.0.0-phase1-debug' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+minSdkVersion:'26'
+targetSdkVersion:'35'
+uses-permission: name='android.permission.RECORD_AUDIO'
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+uses-permission: name='android.permission.SCHEDULE_EXACT_ALARM'
+uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
+uses-permission: name='android.permission.VIBRATE'
+== permissions
+package: com.jarvis.assistant.debug
+uses-permission: name='android.permission.RECORD_AUDIO'
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+uses-permission: name='android.permission.SCHEDULE_EXACT_ALARM'
+uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
+uses-permission: name='android.permission.VIBRATE'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.WAKE_LOCK'
+uses-permission: name='android.permission.FOREGROUND_SERVICE'
+permission: com.jarvis.assistant.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission: name='com.jarvis.assistant.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+== signature
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v3.2 scheme (APK Signature Scheme v3.2): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+V2 Signer: certificate DN: CN=JARVIS Debug, O=JARVIS, C=IN
+V2 Signer: certificate SHA-256 digest: 60ac05c474e5f87448a8d583f0728d47f12d6a558b0e7e7f9f4f705b8d57d4ba
+V2 Signer: certificate SHA-1 digest: 72a7beb62d63d0d15c9d7405edc1f6f268cff61b
+V2 Signer: certificate MD5 digest: d243cc2cf89b058fb012dd7a9384d709
+V2 Signer: key algorithm: RSA
+V2 Signer: key size (bits): 2048
+V2 Signer: public key SHA-256 digest: dcf38e3b3ced6c41f4cd3983e2f83bd18e523e08377ea07a79da22ce9595ee69
+V2 Signer: public key SHA-1 digest: c7025f9d1bda00dab05d42a74e7e4526cb5fbc7e
+V2 Signer: public key MD5 digest: b8b835bb9f151d3e5df2fad882ac9b6d
+== zipalign
+zipalign OK
+== contents
+ 44346428  1981-01-01 01:01   classes.dex
+   215556  1981-01-01 01:01   classes10.dex
+   324492  1981-01-01 01:01   classes11.dex
+   399948  1981-01-01 01:01   classes12.dex
+   767108  1981-01-01 01:01   classes13.dex
+     1008  1981-01-01 01:01   classes14.dex
+   393644  1981-01-01 01:01   classes15.dex
+   268464  1981-01-01 01:01   classes16.dex
+ 12623936  1981-01-01 01:01   classes17.dex
+  2099024  1981-01-01 01:01   classes18.dex
+    55828  1981-01-01 01:01   classes2.dex
+   512912  1981-01-01 01:01   classes3.dex
+   110196  1981-01-01 01:01   classes4.dex
+   234132  1981-01-01 01:01   classes5.dex
+   185692  1981-01-01 01:01   classes6.dex
+   167780  1981-01-01 01:01   classes7.dex
+   482908  1981-01-01 01:01   classes8.dex
+     3976  1981-01-01 01:01   classes9.dex
+    14932  1981-01-01 01:01   AndroidManifest.xml
+   419180  1981-01-01 01:01   resources.arsc
