@@ -1,115 +1,211 @@
 
-
-emulator-5554primary"ÎPËP
-¶-
-com.google.testing.platform“PLUGIN_ERROR"TEST*ÊErrorName: INSTALL_FAILED_UPDATE_INCOMPATIBLE
-NameSpace: DdmlibAndroidDeviceController
-ErrorCode: 1
-ErrorType: TEST
-Message: Failed to install split APK(s): [/home/runner/work/Jarvi/Jarvi/app/build/outputs/apk/debug/app-debug.apk]:Ñ+com.google.testing.platform.core.error.UtpException: ErrorName: PLUGIN_ERROR
-NameSpace: com.google.testing.platform
-ErrorCode: 2002
-ErrorType: TEST
-Message: ErrorName: INSTALL_FAILED_UPDATE_INCOMPATIBLE
-NameSpace: DdmlibAndroidDeviceController
-ErrorCode: 1
-ErrorType: TEST
-Message: Failed to install split APK(s): [/home/runner/work/Jarvi/Jarvi/app/build/outputs/apk/debug/app-debug.apk]
-	at com.google.testing.platform.plugin.PluginLifecycleKt.invokeOrThrow(PluginLifecycle.kt:553)
-	at com.google.testing.platform.plugin.PluginLifecycleKt.invokeOrThrow$default(PluginLifecycle.kt:519)
-	at com.google.testing.platform.plugin.PluginLifecycle$onBeforeAll$1$1.invoke(PluginLifecycle.kt:241)
-	at com.google.testing.platform.plugin.PluginLifecycle$onBeforeAll$1$1.invoke(PluginLifecycle.kt:235)
-	at com.google.testing.platform.core.telemetry.common.noop.NoopDiagnosticsScope.recordEvent(NoopDiagnosticsScope.kt:35)
-	at com.google.testing.platform.core.telemetry.SequentialEventRecordRequest.record$java_com_google_testing_platform_core_telemetry_telemetry_api(EventRecordRequest.kt:71)
-	at com.google.testing.platform.core.telemetry.DiagnosticsExtKt.record(DiagnosticsExt.kt:27)
-	at com.google.testing.platform.core.telemetry.TelemetryKt.createEvent(Telemetry.kt:60)
-	at com.google.testing.platform.plugin.PluginLifecycle.onBeforeAll(PluginLifecycle.kt:233)
-	at com.google.testing.platform.executor.SingleDeviceExecutor$execute$2$1.invoke(SingleDeviceExecutor.kt:170)
-	at com.google.testing.platform.executor.SingleDeviceExecutor$execute$2$1.invoke(SingleDeviceExecutor.kt:170)
-	at com.google.testing.platform.lib.cancellation.ProcessCancellationContext.runUnlessCancelled(ProcessCancellationContext.kt:159)
-	at com.google.testing.platform.executor.SingleDeviceExecutor.execute(SingleDeviceExecutor.kt:170)
-	at com.google.testing.platform.RunnerImpl.run(RunnerImpl.kt:132)
-	at com.google.testing.platform.server.strategy.NonInteractiveServerStrategy$run$exitCode$1$2.invoke(NonInteractiveServerStrategy.kt:126)
-	at com.google.testing.platform.server.strategy.NonInteractiveServerStrategy$run$exitCode$1$2.invoke(NonInteractiveServerStrategy.kt:126)
-	at com.google.testing.platform.core.telemetry.common.noop.NoopDiagnosticsScope.recordEvent(NoopDiagnosticsScope.kt:35)
-	at com.google.testing.platform.core.telemetry.SequentialEventRecordRequest.record$java_com_google_testing_platform_core_telemetry_telemetry_api(EventRecordRequest.kt:71)
-	at com.google.testing.platform.core.telemetry.DiagnosticsExtKt.record(DiagnosticsExt.kt:27)
-	at com.google.testing.platform.core.telemetry.TelemetryKt.createEvent(Telemetry.kt:60)
-	at com.google.testing.platform.server.strategy.NonInteractiveServerStrategy.run(NonInteractiveServerStrategy.kt:123)
-	at com.google.testing.platform.main.MainKt$main$3.invokeSuspend(Main.kt:74)
-	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
-	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-Caused by: com.google.testing.platform.core.error.UtpException: ErrorName: INSTALL_FAILED_UPDATE_INCOMPATIBLE
-NameSpace: DdmlibAndroidDeviceController
-ErrorCode: 1
-ErrorType: TEST
-Message: Failed to install split APK(s): [/home/runner/work/Jarvi/Jarvi/app/build/outputs/apk/debug/app-debug.apk]
-	at com.android.tools.utp.plugins.deviceprovider.ddmlib.DdmlibAndroidDeviceController$executeAsync$deferred$1.invokeSuspend(DdmlibAndroidDeviceController.kt:290)
-	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
-	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108)
-	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:584)
-	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:793)
-	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:697)
-	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:684)
-Caused by: com.android.ddmlib.InstallException: Failed to commit install session 1550212264 with command package install-commit 1550212264. Error: INSTALL_FAILED_UPDATE_INCOMPATIBLE: Existing package com.jarvis.assistant.debug signatures do not match newer version; ignoring!
-	at com.android.ddmlib.SplitApkInstallerBase.installCommit(SplitApkInstallerBase.java:171)
-	at com.android.ddmlib.SplitApkInstaller.install(SplitApkInstaller.java:85)
-	at com.android.ddmlib.IDeviceSharedImpl.installPackages(IDeviceSharedImpl.java:395)
-	at com.android.ddmlib.internal.DeviceImpl.lambda$installPackages$34(DeviceImpl.java:1491)
-	at com.android.ddmlib.internal.DeviceImpl.logRun3(DeviceImpl.java:1833)
-	at com.android.ddmlib.internal.DeviceImpl.installPackages(DeviceImpl.java:1488)
-	at com.android.ddmlib.internal.DeviceImpl.lambda$installPackages$35(DeviceImpl.java:1503)
-	at com.android.ddmlib.internal.DeviceImpl.logRun3(DeviceImpl.java:1833)
-	at com.android.ddmlib.internal.DeviceImpl.installPackages(DeviceImpl.java:1499)
-	at com.android.tools.utp.plugins.deviceprovider.ddmlib.DdmlibAndroidDevice.installPackages(DdmlibAndroidDevice.kt:76)
-	at com.android.tools.utp.plugins.deviceprovider.ddmlib.DdmlibAndroidDeviceController$executeAsync$deferred$1.invokeSuspend(DdmlibAndroidDeviceController.kt:259)
-	... 6 more
-º#
-≠
-DdmlibAndroidDeviceController"INSTALL_FAILED_UPDATE_INCOMPATIBLE"TEST*iFailed to install split APK(s): [/home/runner/work/Jarvi/Jarvi/app/build/outputs/apk/debug/app-debug.apk]:Úcom.google.testing.platform.core.error.UtpException: ErrorName: INSTALL_FAILED_UPDATE_INCOMPATIBLE
-NameSpace: DdmlibAndroidDeviceController
-ErrorCode: 1
-ErrorType: TEST
-Message: Failed to install split APK(s): [/home/runner/work/Jarvi/Jarvi/app/build/outputs/apk/debug/app-debug.apk]
-	at com.android.tools.utp.plugins.deviceprovider.ddmlib.DdmlibAndroidDeviceController$executeAsync$deferred$1.invokeSuspend(DdmlibAndroidDeviceController.kt:290)
-	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
-	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108)
-	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:584)
-	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:793)
-	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:697)
-	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:684)
-Caused by: com.android.ddmlib.InstallException: Failed to commit install session 1550212264 with command package install-commit 1550212264. Error: INSTALL_FAILED_UPDATE_INCOMPATIBLE: Existing package com.jarvis.assistant.debug signatures do not match newer version; ignoring!
-	at com.android.ddmlib.SplitApkInstallerBase.installCommit(SplitApkInstallerBase.java:171)
-	at com.android.ddmlib.SplitApkInstaller.install(SplitApkInstaller.java:85)
-	at com.android.ddmlib.IDeviceSharedImpl.installPackages(IDeviceSharedImpl.java:395)
-	at com.android.ddmlib.internal.DeviceImpl.lambda$installPackages$34(DeviceImpl.java:1491)
-	at com.android.ddmlib.internal.DeviceImpl.logRun3(DeviceImpl.java:1833)
-	at com.android.ddmlib.internal.DeviceImpl.installPackages(DeviceImpl.java:1488)
-	at com.android.ddmlib.internal.DeviceImpl.lambda$installPackages$35(DeviceImpl.java:1503)
-	at com.android.ddmlib.internal.DeviceImpl.logRun3(DeviceImpl.java:1833)
-	at com.android.ddmlib.internal.DeviceImpl.installPackages(DeviceImpl.java:1499)
-	at com.android.tools.utp.plugins.deviceprovider.ddmlib.DdmlibAndroidDevice.installPackages(DdmlibAndroidDevice.kt:76)
-	at com.android.tools.utp.plugins.deviceprovider.ddmlib.DdmlibAndroidDeviceController$executeAsync$deferred$1.invokeSuspend(DdmlibAndroidDeviceController.kt:259)
-	... 6 more
-â
-Ü*„Failed to commit install session 1550212264 with command package install-commit 1550212264. Error: INSTALL_FAILED_UPDATE_INCOMPATIBLE: Existing package com.jarvis.assistant.debug signatures do not match newer version; ignoring!:ùcom.android.ddmlib.InstallException: Failed to commit install session 1550212264 with command package install-commit 1550212264. Error: INSTALL_FAILED_UPDATE_INCOMPATIBLE: Existing package com.jarvis.assistant.debug signatures do not match newer version; ignoring!
-	at com.android.ddmlib.SplitApkInstallerBase.installCommit(SplitApkInstallerBase.java:171)
-	at com.android.ddmlib.SplitApkInstaller.install(SplitApkInstaller.java:85)
-	at com.android.ddmlib.IDeviceSharedImpl.installPackages(IDeviceSharedImpl.java:395)
-	at com.android.ddmlib.internal.DeviceImpl.lambda$installPackages$34(DeviceImpl.java:1491)
-	at com.android.ddmlib.internal.DeviceImpl.logRun3(DeviceImpl.java:1833)
-	at com.android.ddmlib.internal.DeviceImpl.installPackages(DeviceImpl.java:1488)
-	at com.android.ddmlib.internal.DeviceImpl.lambda$installPackages$35(DeviceImpl.java:1503)
-	at com.android.ddmlib.internal.DeviceImpl.logRun3(DeviceImpl.java:1833)
-	at com.android.ddmlib.internal.DeviceImpl.installPackages(DeviceImpl.java:1499)
-	at com.android.tools.utp.plugins.deviceprovider.ddmlib.DdmlibAndroidDevice.installPackages(DdmlibAndroidDevice.kt:76)
-	at com.android.tools.utp.plugins.deviceprovider.ddmlib.DdmlibAndroidDeviceController$executeAsync$deferred$1.invokeSuspend(DdmlibAndroidDeviceController.kt:259)
-	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
-	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108)
-	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:584)
-	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:793)
-	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:697)
-	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:684)
+
+emulator-5554primaryöA
+v
+	SmokeTestcom.jarvis.assistanttypedExpenseCommandIsRecorded2≥º£ŸÄ˛«˚:ÿº£Ÿ¿—ÍùB
+emulator-5554primaryï;
+¨androidx.compose.ui.test.junit4.android.ComposeNotIdleException: Idling resource timed out: possibly due to compose being busy.
+IdlingResourceRegistry has the following idling resources registered:
+- [busy] ComposeIdlingResource is busy due to pending recompositions.
+- Note: Timeout on pending recomposition means that there are most likely infinite re-compositions happening in the tested code.
+- Debug: hadRecomposerChanges = true, hadSnapshotChanges = false, hadAwaitersOnMainClock = false
+All registered idling resources: Compose-Espresso link
+at androidx.compose.ui.test.EspressoLink_androidKt.rethrowWithMoreInfo(EspressoLink.android.kt:136)
+at androidx.compose.ui.test.EspressoLink_androidKt.runEspressoOnIdle(EspressoLink.android.kt:110)
+at androidx.compose.ui.test.EspressoLink.runUntilIdle(EspressoLink.android.kt:79)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.waitForIdle(ComposeUiTest.android.kt:346)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$waitForIdle(ComposeUiTest.android.kt:219)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidTestOwner.getRoots(ComposeUiTest.android.kt:543)
+at androidx.compose.ui.test.TestContext.getAllSemanticsNodes$ui_test_release(TestOwner.kt:86)
+at androidx.compose.ui.test.TestContext.getAllSemanticsNodes$ui_test_release$default(TestOwner.kt:81)
+at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes(SemanticsNodeInteraction.kt:256)
+at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes$default(SemanticsNodeInteraction.kt:249)
+at androidx.compose.ui.test.ComposeUiTestKt$waitUntilAtLeastOneExists$1.invoke(ComposeUiTest.kt:237)
+at androidx.compose.ui.test.ComposeUiTestKt$waitUntilAtLeastOneExists$1.invoke(ComposeUiTest.kt:236)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:434)
+at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
+at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
+at com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded(SmokeTest.kt:23)
+... 53 trimmed
+Caused by: androidx.test.espresso.IdlingResourceTimeoutException: Wait for [Compose-Espresso link] to become idle timed out
+at androidx.test.espresso.IdlingPolicy.handleTimeout(IdlingPolicy.java:63)
+at androidx.test.espresso.base.UiControllerImpl$5.resourcesHaveTimedOut(UiControllerImpl.java:420)
+at androidx.test.espresso.base.IdlingResourceRegistry$Dispatcher.handleTimeout(IdlingResourceRegistry.java:533)
+at androidx.test.espresso.base.IdlingResourceRegistry$Dispatcher.handleMessage(IdlingResourceRegistry.java:466)
+at android.os.Handler.dispatchMessage(Handler.java:102)
+at androidx.test.espresso.base.Interrogator.loopAndInterrogate(Interrogator.java:156)
+at androidx.test.espresso.base.UiControllerImpl.loopUntil(UiControllerImpl.java:510)
+at androidx.test.espresso.base.UiControllerImpl.loopMainThreadUntilIdle(UiControllerImpl.java:433)
+at androidx.test.espresso.Espresso.lambda$onIdle$2(Espresso.java:340)
+at androidx.test.espresso.Espresso$$ExternalSyntheticLambda1.call(D8$$SyntheticClass:0)
+at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at android.os.Handler.handleCallback(Handler.java:958)
+at android.os.Handler.dispatchMessage(Handler.java:99)
+at android.os.Looper.loopOnce(Looper.java:205)
+at android.os.Looper.loop(Looper.java:294)
+at android.app.ActivityThread.main(ActivityThread.java:8177)
+at java.lang.reflect.Method.invoke(Native Method)
+at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+5androidx.test.espresso.IdlingResourceTimeoutException¨androidx.compose.ui.test.junit4.android.ComposeNotIdleException: Idling resource timed out: possibly due to compose being busy.
+IdlingResourceRegistry has the following idling resources registered:
+- [busy] ComposeIdlingResource is busy due to pending recompositions.
+- Note: Timeout on pending recomposition means that there are most likely infinite re-compositions happening in the tested code.
+- Debug: hadRecomposerChanges = true, hadSnapshotChanges = false, hadAwaitersOnMainClock = false
+All registered idling resources: Compose-Espresso link
+at androidx.compose.ui.test.EspressoLink_androidKt.rethrowWithMoreInfo(EspressoLink.android.kt:136)
+at androidx.compose.ui.test.EspressoLink_androidKt.runEspressoOnIdle(EspressoLink.android.kt:110)
+at androidx.compose.ui.test.EspressoLink.runUntilIdle(EspressoLink.android.kt:79)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.waitForIdle(ComposeUiTest.android.kt:346)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$waitForIdle(ComposeUiTest.android.kt:219)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidTestOwner.getRoots(ComposeUiTest.android.kt:543)
+at androidx.compose.ui.test.TestContext.getAllSemanticsNodes$ui_test_release(TestOwner.kt:86)
+at androidx.compose.ui.test.TestContext.getAllSemanticsNodes$ui_test_release$default(TestOwner.kt:81)
+at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes(SemanticsNodeInteraction.kt:256)
+at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes$default(SemanticsNodeInteraction.kt:249)
+at androidx.compose.ui.test.ComposeUiTestKt$waitUntilAtLeastOneExists$1.invoke(ComposeUiTest.kt:237)
+at androidx.compose.ui.test.ComposeUiTestKt$waitUntilAtLeastOneExists$1.invoke(ComposeUiTest.kt:236)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:434)
+at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
+at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
+at com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded(SmokeTest.kt:23)
+... 53 trimmed
+Caused by: androidx.test.espresso.IdlingResourceTimeoutException: Wait for [Compose-Espresso link] to become idle timed out
+at androidx.test.espresso.IdlingPolicy.handleTimeout(IdlingPolicy.java:63)
+at androidx.test.espresso.base.UiControllerImpl$5.resourcesHaveTimedOut(UiControllerImpl.java:420)
+at androidx.test.espresso.base.IdlingResourceRegistry$Dispatcher.handleTimeout(IdlingResourceRegistry.java:533)
+at androidx.test.espresso.base.IdlingResourceRegistry$Dispatcher.handleMessage(IdlingResourceRegistry.java:466)
+at android.os.Handler.dispatchMessage(Handler.java:102)
+at androidx.test.espresso.base.Interrogator.loopAndInterrogate(Interrogator.java:156)
+at androidx.test.espresso.base.UiControllerImpl.loopUntil(UiControllerImpl.java:510)
+at androidx.test.espresso.base.UiControllerImpl.loopMainThreadUntilIdle(UiControllerImpl.java:433)
+at androidx.test.espresso.Espresso.lambda$onIdle$2(Espresso.java:340)
+at androidx.test.espresso.Espresso$$ExternalSyntheticLambda1.call(D8$$SyntheticClass:0)
+at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at android.os.Handler.handleCallback(Handler.java:958)
+at android.os.Handler.dispatchMessage(Handler.java:99)
+at android.os.Looper.loopOnce(Looper.java:205)
+at android.os.Looper.loop(Looper.java:294)
+at android.app.ActivityThread.main(ActivityThread.java:8177)
+at java.lang.reflect.Method.invoke(Native Method)
+at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+"«
+
+logcatandroid±
+Æ/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.jarvis.assistant.SmokeTest-typedExpenseCommandIsRecorded.txt"ë
+
+device-infoandroidw
+u/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"í
+
+device-info.meminfoandroidp
+n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"í
+
+device-info.cpuinfoandroidp
+n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo¶A
+y
+	SmokeTestcom.jarvis.assistant reminderNeedsTimeThenIsScheduled2ÿº£ŸÄÔ¬Æ:ıº£ŸÄõÄ˜B
+emulator-5554primaryõ;
+Øandroidx.compose.ui.test.junit4.android.ComposeNotIdleException: Idling resource timed out: possibly due to compose being busy.
+IdlingResourceRegistry has the following idling resources registered:
+- [busy] ComposeIdlingResource is busy due to pending recompositions.
+- Note: Timeout on pending recomposition means that there are most likely infinite re-compositions happening in the tested code.
+- Debug: hadRecomposerChanges = true, hadSnapshotChanges = false, hadAwaitersOnMainClock = false
+All registered idling resources: Compose-Espresso link
+at androidx.compose.ui.test.EspressoLink_androidKt.rethrowWithMoreInfo(EspressoLink.android.kt:136)
+at androidx.compose.ui.test.EspressoLink_androidKt.runEspressoOnIdle(EspressoLink.android.kt:110)
+at androidx.compose.ui.test.EspressoLink.runUntilIdle(EspressoLink.android.kt:79)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.waitForIdle(ComposeUiTest.android.kt:346)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$waitForIdle(ComposeUiTest.android.kt:219)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidTestOwner.getRoots(ComposeUiTest.android.kt:543)
+at androidx.compose.ui.test.TestContext.getAllSemanticsNodes$ui_test_release(TestOwner.kt:86)
+at androidx.compose.ui.test.TestContext.getAllSemanticsNodes$ui_test_release$default(TestOwner.kt:81)
+at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes(SemanticsNodeInteraction.kt:256)
+at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes$default(SemanticsNodeInteraction.kt:249)
+at androidx.compose.ui.test.ComposeUiTestKt$waitUntilAtLeastOneExists$1.invoke(ComposeUiTest.kt:237)
+at androidx.compose.ui.test.ComposeUiTestKt$waitUntilAtLeastOneExists$1.invoke(ComposeUiTest.kt:236)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:434)
+at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
+at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
+at com.jarvis.assistant.SmokeTest.reminderNeedsTimeThenIsScheduled(SmokeTest.kt:33)
+... 53 trimmed
+Caused by: androidx.test.espresso.IdlingResourceTimeoutException: Wait for [Compose-Espresso link] to become idle timed out
+at androidx.test.espresso.IdlingPolicy.handleTimeout(IdlingPolicy.java:63)
+at androidx.test.espresso.base.UiControllerImpl$5.resourcesHaveTimedOut(UiControllerImpl.java:420)
+at androidx.test.espresso.base.IdlingResourceRegistry$Dispatcher.handleTimeout(IdlingResourceRegistry.java:533)
+at androidx.test.espresso.base.IdlingResourceRegistry$Dispatcher.handleMessage(IdlingResourceRegistry.java:466)
+at android.os.Handler.dispatchMessage(Handler.java:102)
+at androidx.test.espresso.base.Interrogator.loopAndInterrogate(Interrogator.java:156)
+at androidx.test.espresso.base.UiControllerImpl.loopUntil(UiControllerImpl.java:510)
+at androidx.test.espresso.base.UiControllerImpl.loopMainThreadUntilIdle(UiControllerImpl.java:433)
+at androidx.test.espresso.Espresso.lambda$onIdle$2(Espresso.java:340)
+at androidx.test.espresso.Espresso$$ExternalSyntheticLambda1.call(D8$$SyntheticClass:0)
+at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at android.os.Handler.handleCallback(Handler.java:958)
+at android.os.Handler.dispatchMessage(Handler.java:99)
+at android.os.Looper.loopOnce(Looper.java:205)
+at android.os.Looper.loop(Looper.java:294)
+at android.app.ActivityThread.main(ActivityThread.java:8177)
+at java.lang.reflect.Method.invoke(Native Method)
+at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+5androidx.test.espresso.IdlingResourceTimeoutExceptionØandroidx.compose.ui.test.junit4.android.ComposeNotIdleException: Idling resource timed out: possibly due to compose being busy.
+IdlingResourceRegistry has the following idling resources registered:
+- [busy] ComposeIdlingResource is busy due to pending recompositions.
+- Note: Timeout on pending recomposition means that there are most likely infinite re-compositions happening in the tested code.
+- Debug: hadRecomposerChanges = true, hadSnapshotChanges = false, hadAwaitersOnMainClock = false
+All registered idling resources: Compose-Espresso link
+at androidx.compose.ui.test.EspressoLink_androidKt.rethrowWithMoreInfo(EspressoLink.android.kt:136)
+at androidx.compose.ui.test.EspressoLink_androidKt.runEspressoOnIdle(EspressoLink.android.kt:110)
+at androidx.compose.ui.test.EspressoLink.runUntilIdle(EspressoLink.android.kt:79)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.waitForIdle(ComposeUiTest.android.kt:346)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$waitForIdle(ComposeUiTest.android.kt:219)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidTestOwner.getRoots(ComposeUiTest.android.kt:543)
+at androidx.compose.ui.test.TestContext.getAllSemanticsNodes$ui_test_release(TestOwner.kt:86)
+at androidx.compose.ui.test.TestContext.getAllSemanticsNodes$ui_test_release$default(TestOwner.kt:81)
+at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes(SemanticsNodeInteraction.kt:256)
+at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes$default(SemanticsNodeInteraction.kt:249)
+at androidx.compose.ui.test.ComposeUiTestKt$waitUntilAtLeastOneExists$1.invoke(ComposeUiTest.kt:237)
+at androidx.compose.ui.test.ComposeUiTestKt$waitUntilAtLeastOneExists$1.invoke(ComposeUiTest.kt:236)
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:434)
+at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
+at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
+at com.jarvis.assistant.SmokeTest.reminderNeedsTimeThenIsScheduled(SmokeTest.kt:33)
+... 53 trimmed
+Caused by: androidx.test.espresso.IdlingResourceTimeoutException: Wait for [Compose-Espresso link] to become idle timed out
+at androidx.test.espresso.IdlingPolicy.handleTimeout(IdlingPolicy.java:63)
+at androidx.test.espresso.base.UiControllerImpl$5.resourcesHaveTimedOut(UiControllerImpl.java:420)
+at androidx.test.espresso.base.IdlingResourceRegistry$Dispatcher.handleTimeout(IdlingResourceRegistry.java:533)
+at androidx.test.espresso.base.IdlingResourceRegistry$Dispatcher.handleMessage(IdlingResourceRegistry.java:466)
+at android.os.Handler.dispatchMessage(Handler.java:102)
+at androidx.test.espresso.base.Interrogator.loopAndInterrogate(Interrogator.java:156)
+at androidx.test.espresso.base.UiControllerImpl.loopUntil(UiControllerImpl.java:510)
+at androidx.test.espresso.base.UiControllerImpl.loopMainThreadUntilIdle(UiControllerImpl.java:433)
+at androidx.test.espresso.Espresso.lambda$onIdle$2(Espresso.java:340)
+at androidx.test.espresso.Espresso$$ExternalSyntheticLambda1.call(D8$$SyntheticClass:0)
+at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at android.os.Handler.handleCallback(Handler.java:958)
+at android.os.Handler.dispatchMessage(Handler.java:99)
+at android.os.Looper.loopOnce(Looper.java:205)
+at android.os.Looper.loop(Looper.java:294)
+at android.app.ActivityThread.main(ActivityThread.java:8177)
+at java.lang.reflect.Method.invoke(Native Method)
+at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+" 
+
+logcatandroid¥
+±/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.jarvis.assistant.SmokeTest-reminderNeedsTimeThenIsScheduled.txt"ë
+
+device-infoandroidw
+u/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"í
+
+device-info.meminfoandroidp
+n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"í
+
+device-info.cpuinfoandroidp
+n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo*˜
+c
+test-results.logOcom.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriverÅ
+/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/testlog/test-results.log 2
+text/plain

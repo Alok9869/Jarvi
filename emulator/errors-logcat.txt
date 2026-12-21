@@ -1,78 +1,42 @@
 --------- beginning of main
-12-21 08:00:03.605   522   552 E system_server: No package ID 7f found for resource ID 0x7f080107.
-12-21 08:00:03.605   522   552 E system_server: No package ID 7f found for resource ID 0x7f150560.
-12-21 08:00:03.688   522   552 E system_server: No package ID 7f found for resource ID 0x7f080107.
-12-21 08:00:03.701   522   552 E system_server: No package ID 7f found for resource ID 0x7f150560.
-12-21 08:00:03.731   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:00:03.734   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 08:00:03.915   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:00:03.917   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 08:00:04.001   522   552 E system_server: No package ID 7f found for resource ID 0x7f0806ce.
-12-21 08:00:04.001   522   552 E system_server: No package ID 7f found for resource ID 0x7f140b31.
-12-21 08:00:04.001   522   552 E system_server: No package ID 7f found for resource ID 0x7f0806cc.
-12-21 08:00:04.001   522   552 E system_server: No package ID 7f found for resource ID 0x7f140af3.
-12-21 08:00:04.001   522   552 E system_server: No package ID 7f found for resource ID 0x7f0806d0.
-12-21 08:00:04.001   522   552 E system_server: No package ID 7f found for resource ID 0x7f140c3f.
-12-21 08:00:04.001   522   552 E system_server: No package ID 7f found for resource ID 0x7f0806ca.
-12-21 08:00:04.001   522   552 E system_server: No package ID 7f found for resource ID 0x7f140422.
-12-21 08:00:04.030   522   614 E RoleControllerManager: Error calling grantDefaultRoles()
-12-21 08:00:04.030   522   614 E RoleControllerManager: java.util.concurrent.TimeoutException
-12-21 08:00:04.030   522   614 E RoleControllerManager: 	at android.permission.jarjar.com.android.internal.infra.AndroidFuture.triggerTimeout(AndroidFuture.java:289)
-12-21 08:00:04.030   522   614 E RoleControllerManager: 	at android.permission.jarjar.com.android.internal.infra.AndroidFuture$$ExternalSyntheticLambda1.run(Unknown Source:2)
-12-21 08:00:04.030   522   614 E RoleControllerManager: 	at android.os.Handler.handleCallback(Handler.java:958)
-12-21 08:00:04.030   522   614 E RoleControllerManager: 	at android.os.Handler.dispatchMessage(Handler.java:99)
-12-21 08:00:04.030   522   614 E RoleControllerManager: 	at android.os.Looper.loopOnce(Looper.java:205)
-12-21 08:00:04.030   522   614 E RoleControllerManager: 	at android.os.Looper.loop(Looper.java:294)
-12-21 08:00:04.030   522   614 E RoleControllerManager: 	at com.android.server.SystemServer.run(SystemServer.java:970)
-12-21 08:00:04.030   522   614 E RoleControllerManager: 	at com.android.server.SystemServer.main(SystemServer.java:664)
-12-21 08:00:04.030   522   614 E RoleControllerManager: 	at java.lang.reflect.Method.invoke(Native Method)
-12-21 08:00:04.030   522   614 E RoleControllerManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
-12-21 08:00:04.030   522   614 E RoleControllerManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:949)
-12-21 08:00:04.109   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:00:04.111   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 08:00:04.194   522   552 E system_server: No package ID 7f found for resource ID 0x7f080577.
-12-21 08:00:04.194   522   552 E system_server: No package ID 7f found for resource ID 0x7f140ba2.
-12-21 08:00:04.194   522   552 E system_server: No package ID 7f found for resource ID 0x7f080606.
-12-21 08:00:04.194   522   552 E system_server: No package ID 7f found for resource ID 0x7f141fd7.
-12-21 08:00:04.421   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:00:04.423   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 08:00:04.788   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:00:04.790   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-21 08:08:48.290  6126  6159 E bwfc    : Phenotype API error. Event # edax@5f9e907e, EventCode: 5 [CONTEXT service_id=51 ]
+12-21 08:08:48.290  6126  6159 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0)
+12-21 08:08:48.290  6126  6159 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-21 08:08:48.290  6126  6159 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-21 08:08:48.290  6126  6159 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-21 08:08:48.290  6126  6159 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 08:08:48.290  6126  6159 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-21 08:08:48.290  6126  6159 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-21 08:08:48.290  6126  6159 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 08:08:48.290  6126  6159 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-21 08:08:48.290  6126  6159 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-21 08:08:48.290  6126  6159 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-21 08:08:48.290  6126  6159 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-21 08:08:48.290  6126  6159 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-21 08:08:48.290  6126  6159 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-21 08:08:48.530   835  6602 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-21 08:08:48.545   835  6602 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-21 08:08:48.785  6126  6377 E dlpn    : RuntimeException while executing runnable dlqc{qze@11a2388} with executor MoreExecutors.directExecutor()
+12-21 08:08:48.785  6126  6377 E dlpn    : java.lang.NullPointerException: Attempt to get length of null array
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at android.util.Base64.encode(Base64.java:496)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at android.util.Base64.encodeToString(Base64.java:458)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at com.google.android.gms.auth.proximity.RemoteDevice.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at qze.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at dlqc.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at dlpk.execute(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at dlpn.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at dlpn.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at acei.done(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at java.util.concurrent.FutureTask.finishCompletion(FutureTask.java:381)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at java.util.concurrent.FutureTask.set(FutureTask.java:232)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at java.util.concurrent.FutureTask.run(FutureTask.java:272)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-21 08:08:48.785  6126  6377 E dlpn    : 	at java.lang.Thread.run(Thread.java:1012)
 --------- beginning of system
-12-21 08:00:05.356   522   544 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
-12-21 08:00:05.376   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:00:05.393   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 08:00:05.751   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:00:05.752   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 08:00:06.283   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:00:06.299   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 08:00:07.067   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:00:07.082   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 08:00:07.542   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:00:07.557   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 08:00:07.981  1474  3085 E WakeLock: IntentOp:.chimera.container.InitConfigOperation ** IS FORCE-RELEASED ON TIMEOUT **
-12-21 08:00:08.501   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:00:08.511   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 08:00:08.814   522   614 E RoleControllerManager: Error calling grantDefaultRoles()
-12-21 08:00:08.814   522   614 E RoleControllerManager: java.util.concurrent.TimeoutException
-12-21 08:00:08.814   522   614 E RoleControllerManager: 	at android.permission.jarjar.com.android.internal.infra.AndroidFuture.triggerTimeout(AndroidFuture.java:289)
-12-21 08:00:08.814   522   614 E RoleControllerManager: 	at android.permission.jarjar.com.android.internal.infra.AndroidFuture$$ExternalSyntheticLambda1.run(Unknown Source:2)
-12-21 08:00:08.814   522   614 E RoleControllerManager: 	at android.os.Handler.handleCallback(Handler.java:958)
-12-21 08:00:08.814   522   614 E RoleControllerManager: 	at android.os.Handler.dispatchMessage(Handler.java:99)
-12-21 08:00:08.814   522   614 E RoleControllerManager: 	at android.os.Looper.loopOnce(Looper.java:205)
-12-21 08:00:08.814   522   614 E RoleControllerManager: 	at android.os.Looper.loop(Looper.java:294)
-12-21 08:00:08.814   522   614 E RoleControllerManager: 	at com.android.server.SystemServer.run(SystemServer.java:970)
-12-21 08:00:08.814   522   614 E RoleControllerManager: 	at com.android.server.SystemServer.main(SystemServer.java:664)
-12-21 08:00:08.814   522   614 E RoleControllerManager: 	at java.lang.reflect.Method.invoke(Native Method)
-12-21 08:00:08.814   522   614 E RoleControllerManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
-12-21 08:00:08.814   522   614 E RoleControllerManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:949)
-12-21 08:00:09.508   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:00:09.514   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 08:00:09.998   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:00:10.003   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 08:00:10.038   522   544 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
-12-21 08:00:10.353  1670  1876 E SP.Service.AiAi: captions_i18n_v0_en-US is opened by other clients. It will stay open until all clients close it.
-12-21 08:00:10.664   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:00:10.667   856  1025 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 08:00:11.003  1815  3112 E SingleDataFileGroupPop: Failed to add file group 
-12-21 08:00:11.004  1815  3112 E HotwordModelPopulator: HotwordLocaleConfig does not have a valid URL for model en-US, type OK_GOOGLE: en-US/hotword.data! This model will not be downloaded or updated
+12-21 08:08:48.943   519   540 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-21 08:08:49.694   835  6602 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-21 08:08:49.709   835  6602 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
