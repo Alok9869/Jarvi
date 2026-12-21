@@ -2,7 +2,7 @@
 
 emulator-5554primary‚
 v
-	SmokeTestcom.jarvis.assistanttypedExpenseCommandIsRecorded2‘Â£Ù€Æ‰:ŸÂ£Ù€Ÿ¯ÖB
+	SmokeTestcom.jarvis.assistanttypedExpenseCommandIsRecorded2Úò£Ù€ÅáÒ:æò£Ù€Á»íB
 emulator-5554primary"Ç
 
 logcatandroid±
@@ -17,7 +17,7 @@ n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/d
 device-info.cpuinfoandroidp
 n/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoˆ
 y
-	SmokeTestcom.jarvis.assistant reminderNeedsTimeThenIsScheduled2ŸÂ£ÙÀ¿ˆ:§Â£ÙÀ˜ŸãB
+	SmokeTestcom.jarvis.assistant reminderNeedsTimeThenIsScheduled2æò£Ù€ş¾:ğò£Ù€£ŞµB
 emulator-5554primary"Ê
 
 logcatandroid´
