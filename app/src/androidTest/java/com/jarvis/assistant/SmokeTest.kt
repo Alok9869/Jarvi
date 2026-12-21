@@ -9,6 +9,8 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performImeAction
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.hasScrollAction
+import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.printToLog
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Rule
@@ -28,7 +30,14 @@ class SmokeTest {
         rule.waitUntilAtLeastOneExists(hasText("Added ₹321 for petrol", substring = true), 10_000)
 
         rule.onNodeWithText("Finance").performClick()
-        rule.waitUntilAtLeastOneExists(hasText("₹321", substring = true), 10_000)
+        // The transaction list is lazy and may be below the fold once other tests have added data.
+        waitFor(hasText("OVERVIEW"))
+        val target = hasText("₹321", substring = true)
+        val lists = rule.onAllNodes(hasScrollAction()).fetchSemanticsNodes().size
+        for (i in 0 until lists) {
+            if (runCatching { rule.onAllNodes(hasScrollAction())[i].performScrollToNode(target) }.isSuccess) break
+        }
+        waitFor(hasText("₹321", substring = true))
     }
 
     private fun say(text: String, expect: String?) {
