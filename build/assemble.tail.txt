@@ -61,24 +61,24 @@
 > Task :app:validateSigningDebug
 > Task :app:writeDebugAppMetadata
 > Task :app:writeDebugSigningConfigVersions
-> Task :app:mergeReleaseJniLibFolders
 
 > Task :app:stripDebugDebugSymbols
 Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libdatastore_shared_counter.so.
 
+> Task :app:mergeReleaseJniLibFolders
 > Task :app:mergeReleaseNativeLibs
 > Task :app:checkReleaseDuplicateClasses
+> Task :app:mergeDebugJavaResource
+> Task :app:mergeReleaseArtProfile
 
 > Task :app:stripReleaseDebugSymbols
 Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libdatastore_shared_counter.so.
 
+> Task :app:buildKotlinToolingMetadata
 > Task :app:extractReleaseNativeSymbolTables FROM-CACHE
 > Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
-> Task :app:mergeReleaseArtProfile
-> Task :app:buildKotlinToolingMetadata
 > Task :app:hiltAggregateDepsRelease FROM-CACHE
 > Task :app:hiltJavaCompileRelease FROM-CACHE
-> Task :app:mergeDebugJavaResource
 > Task :app:transformReleaseClassesWithAsm FROM-CACHE
 > Task :app:expandReleaseArtProfileWildcards FROM-CACHE
 > Task :app:extractProguardFiles
@@ -95,18 +95,18 @@ Unable to strip the following libraries, packaging them as they are: libandroidx
 > Task :app:sdkReleaseDependencyData
 > Task :app:writeReleaseAppMetadata
 > Task :app:writeReleaseSigningConfigVersions
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
 > Task :app:mergeReleaseJavaResource
 > Task :app:minifyReleaseWithR8 FROM-CACHE
 > Task :app:compileReleaseArtProfile FROM-CACHE
 > Task :app:convertShrunkResourcesToBinaryRelease FROM-CACHE
 > Task :app:optimizeReleaseResources FROM-CACHE
-> Task :app:packageDebug
-> Task :app:createDebugApkListingFileRedirect
-> Task :app:assembleDebug
 > Task :app:packageRelease
 > Task :app:createReleaseApkListingFileRedirect
 > Task :app:assembleRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1797849373251.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1797850041706.json
 
 BUILD SUCCESSFUL in 5s
 89 actionable tasks: 33 executed, 32 from cache, 24 up-to-date
