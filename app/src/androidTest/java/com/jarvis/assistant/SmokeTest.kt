@@ -29,6 +29,32 @@ class SmokeTest {
         rule.waitUntilAtLeastOneExists(hasText("₹321", substring = true), 10_000)
     }
 
+    private fun say(text: String, expect: String) {
+        rule.onNode(hasSetTextAction()).performTextInput(text)
+        rule.onNode(hasSetTextAction()).performImeAction()
+        rule.waitUntilAtLeastOneExists(hasText(expect, substring = true), 10_000)
+    }
+
+    @Test fun phase2VoiceCommands() {
+        rule.waitUntilAtLeastOneExists(hasSetTextAction(), 10_000)
+        say("I slept 7 hours", "Logged 7 hours of sleep")
+        say("add dsa problem two sum easy", "Two sum")
+        say("log fuel 450 rupees 4 litres at 12000 km", "Fuel logged")
+        say("start a pomodoro", "Pomodoro started")
+        say("stop the focus timer", "Focus timer stopped")
+    }
+
+    @Test fun developerJsonFormatter() {
+        rule.waitUntilAtLeastOneExists(hasSetTextAction(), 10_000)
+        say("open my developer workspace", "Opening Developer workspace")
+        rule.waitUntilAtLeastOneExists(hasText("Tools"), 10_000)
+        rule.onNodeWithText("Tools").performClick()
+        rule.waitUntilAtLeastOneExists(hasSetTextAction(), 10_000)
+        rule.onNode(hasSetTextAction()).performTextInput("{\"b\":1,\"a\":[true]}")
+        rule.onNodeWithText("Format").performClick()
+        rule.waitUntilAtLeastOneExists(hasText("RESULT"), 10_000)
+    }
+
     @Test fun reminderNeedsTimeThenIsScheduled() {
         rule.waitUntilAtLeastOneExists(hasSetTextAction(), 10_000)
         rule.onNode(hasSetTextAction()).performTextInput("remind me to stretch")
