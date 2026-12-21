@@ -1,3 +1,2 @@
 launch=OK
-instrumented_tests_exit=0
-job_status=success
+job_status=cancelled

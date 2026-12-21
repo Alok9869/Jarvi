@@ -27,10 +27,3 @@ apks_to_install {
 
 INFO: No installables found in test fixture. Nothing to install.
 INFO: Installing [/home/runner/work/Jarvi/Jarvi/app/build/outputs/apk/debug/app-debug.apk] on device emulator-5554.
-INFO: Installing [/home/runner/work/Jarvi/Jarvi/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk] on device emulator-5554.
-INFO: Start logcat streaming.
-INFO: Running Android Instrumentation driver.
-INFO: Copying files from device to host: /sdcard/Android/media/com.jarvis.assistant.debug/additional_test_output to /home/runner/work/Jarvi/Jarvi/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 14
-INFO: Stop logcat streaming.
-INFO: Execute com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded: PASSED
-INFO: Execute com.jarvis.assistant.SmokeTest.reminderNeedsTimeThenIsScheduled: PASSED
