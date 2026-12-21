@@ -29,7 +29,7 @@
 > Task :app:hiltAggregateDepsDebug UP-TO-DATE
 > Task :app:hiltJavaCompileDebug UP-TO-DATE
 > Task :app:transformDebugClassesWithAsm UP-TO-DATE
-> Task :app:dexBuilderDebug FROM-CACHE
+> Task :app:dexBuilderDebug
 > Task :app:mergeDebugGlobalSynthetics FROM-CACHE
 > Task :app:processDebugJavaRes UP-TO-DATE
 > Task :app:mergeDebugJniLibFolders
@@ -37,7 +37,6 @@
 > Task :app:mergeDebugNativeLibs
 > Task :app:mergeExtDexDebug FROM-CACHE
 > Task :app:mergeLibDexDebug FROM-CACHE
-> Task :app:mergeProjectDexDebug FROM-CACHE
 > Task :app:validateSigningDebug
 > Task :app:writeDebugAppMetadata
 > Task :app:writeDebugSigningConfigVersions
@@ -52,14 +51,16 @@ Unable to strip the following libraries, packaging them as they are: libandroidx
 > Task :app:stripReleaseDebugSymbols
 Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libdatastore_shared_counter.so.
 
-> Task :app:checkReleaseDuplicateClasses
-> Task :app:mergeReleaseArtProfile
 > Task :app:extractReleaseNativeSymbolTables FROM-CACHE
 > Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:checkReleaseDuplicateClasses
+> Task :app:mergeDebugJavaResource
+> Task :app:mergeProjectDexDebug
+> Task :app:mergeReleaseArtProfile
 > Task :app:buildKotlinToolingMetadata
 > Task :app:generateReleaseBuildConfig FROM-CACHE
-> Task :app:generateReleaseResValues FROM-CACHE
 > Task :app:checkReleaseAarMetadata
+> Task :app:generateReleaseResValues FROM-CACHE
 > Task :app:mapReleaseSourceSetPaths
 > Task :app:generateReleaseResources FROM-CACHE
 > Task :app:mergeReleaseResources FROM-CACHE
@@ -70,42 +71,44 @@ Unable to strip the following libraries, packaging them as they are: libandroidx
 > Task :app:processReleaseMainManifest FROM-CACHE
 > Task :app:processReleaseManifest FROM-CACHE
 > Task :app:processReleaseManifestForPackage FROM-CACHE
-> Task :app:mergeDebugJavaResource
 > Task :app:processReleaseResources FROM-CACHE
-> Task :app:kspReleaseKotlin FROM-CACHE
-> Task :app:compileReleaseKotlin FROM-CACHE
 > Task :app:javaPreCompileRelease FROM-CACHE
-> Task :app:compileReleaseJavaWithJavac FROM-CACHE
-> Task :app:hiltAggregateDepsRelease FROM-CACHE
-> Task :app:hiltJavaCompileRelease FROM-CACHE
-> Task :app:transformReleaseClassesWithAsm FROM-CACHE
-> Task :app:expandReleaseArtProfileWildcards FROM-CACHE
-> Task :app:packageDebug
-> Task :app:createDebugApkListingFileRedirect
-> Task :app:assembleDebug
 > Task :app:extractProguardFiles
-> Task :app:mergeReleaseGeneratedProguardFiles
-> Task :app:processReleaseJavaRes
 > Task :app:mergeReleaseStartupProfile
 > Task :app:mergeReleaseShaders
 > Task :app:compileReleaseShaders NO-SOURCE
 > Task :app:generateReleaseAssets UP-TO-DATE
 > Task :app:mergeReleaseAssets
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
 > Task :app:compressReleaseAssets FROM-CACHE
 > Task :app:extractReleaseVersionControlInfo
 > Task :app:collectReleaseDependencies
 > Task :app:sdkReleaseDependencyData
 > Task :app:writeReleaseAppMetadata
 > Task :app:writeReleaseSigningConfigVersions
+> Task :app:kspReleaseKotlin
+
+> Task :app:compileReleaseKotlin
+w: file:///home/runner/work/Jarvi/Jarvi/app/src/main/java/com/jarvis/assistant/ui/assistant/AssistantScreen.kt:146:86 'val Icons.Filled.VolumeOff: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.VolumeOff.
+
+> Task :app:compileReleaseJavaWithJavac FROM-CACHE
+> Task :app:hiltAggregateDepsRelease FROM-CACHE
+> Task :app:hiltJavaCompileRelease FROM-CACHE
+> Task :app:processReleaseJavaRes
+> Task :app:transformReleaseClassesWithAsm
+> Task :app:mergeReleaseGeneratedProguardFiles
 > Task :app:mergeReleaseJavaResource
-> Task :app:minifyReleaseWithR8 FROM-CACHE
-> Task :app:compileReleaseArtProfile FROM-CACHE
+> Task :app:expandReleaseArtProfileWildcards
+> Task :app:minifyReleaseWithR8
 > Task :app:convertShrunkResourcesToBinaryRelease FROM-CACHE
 > Task :app:optimizeReleaseResources FROM-CACHE
+> Task :app:compileReleaseArtProfile
 > Task :app:packageRelease
 > Task :app:createReleaseApkListingFileRedirect
 > Task :app:assembleRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1797840123159.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1797840677146.json
 
-BUILD SUCCESSFUL in 6s
-89 actionable tasks: 33 executed, 32 from cache, 24 up-to-date
+BUILD SUCCESSFUL in 1m 59s
+89 actionable tasks: 41 executed, 24 from cache, 24 up-to-date
