@@ -33,24 +33,18 @@ INFO: Running Android Instrumentation driver.
 INFO: Copying files from device to host: /sdcard/Android/media/com.jarvis.assistant.debug/additional_test_output to /home/runner/work/Jarvi/Jarvi/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 14
 INFO: Stop logcat streaming.
 INFO: Execute com.jarvis.assistant.MigrationTest.v1ToV2KeepsData: PASSED
-SEVERE: Execute com.jarvis.assistant.SmokeTest.phase2VoiceCommands: FAILED
-androidx.compose.ui.test.ComposeTimeoutException: androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 30000 ms
-at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
-at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
-at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
-at com.jarvis.assistant.SmokeTest.waitFor(SmokeTest.kt:43)
-at com.jarvis.assistant.SmokeTest.waitFor$default(SmokeTest.kt:41)
-at com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:37)
-at com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:53)
-
-androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 30000 ms
-at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
-at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
-at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
-at com.jarvis.assistant.SmokeTest.waitFor(SmokeTest.kt:43)
-at com.jarvis.assistant.SmokeTest.waitFor$default(SmokeTest.kt:41)
-at com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:37)
-at com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:53)
+INFO: Execute com.jarvis.assistant.SmokeTest.phase2VoiceCommands: PASSED
 INFO: Execute com.jarvis.assistant.SmokeTest.developerJsonFormatter: PASSED
-INFO: Execute com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded: PASSED
+SEVERE: Execute com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded: FAILED
+androidx.compose.ui.test.ComposeTimeoutException: androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains '₹321' (ignoreCase: false) as substring)) still not satisfied after 10000 ms
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
+at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
+at com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded(SmokeTest.kt:31)
+
+androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains '₹321' (ignoreCase: false) as substring)) still not satisfied after 10000 ms
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
+at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
+at com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded(SmokeTest.kt:31)
 INFO: Execute com.jarvis.assistant.SmokeTest.reminderNeedsTimeThenIsScheduled: PASSED

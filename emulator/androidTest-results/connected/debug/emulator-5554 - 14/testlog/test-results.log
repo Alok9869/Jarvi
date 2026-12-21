@@ -25,56 +25,50 @@ INSTRUMENTATION_STATUS: class=com.jarvis.assistant.SmokeTest
 INSTRUMENTATION_STATUS: current=2
 INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
 INSTRUMENTATION_STATUS: numtests=5
-INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 30000 ms
-at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
-at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
-at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
-at com.jarvis.assistant.SmokeTest.waitFor(SmokeTest.kt:43)
-at com.jarvis.assistant.SmokeTest.waitFor$default(SmokeTest.kt:41)
-at com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:37)
-at com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:53)
-
-INSTRUMENTATION_STATUS: stream=
-Error in phase2VoiceCommands(com.jarvis.assistant.SmokeTest):
-androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 30000 ms
-at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
-at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
-at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
-at com.jarvis.assistant.SmokeTest.waitFor(SmokeTest.kt:43)
-at com.jarvis.assistant.SmokeTest.waitFor$default(SmokeTest.kt:41)
-at com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:37)
-at com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:53)
-
+INSTRUMENTATION_STATUS: stream=.
 INSTRUMENTATION_STATUS: test=phase2VoiceCommands
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.jarvis.assistant.SmokeTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=5
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=developerJsonFormatter
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.jarvis.assistant.SmokeTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=5
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=developerJsonFormatter
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.jarvis.assistant.SmokeTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=5
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=typedExpenseCommandIsRecorded
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.jarvis.assistant.SmokeTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=5
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains '₹321' (ignoreCase: false) as substring)) still not satisfied after 10000 ms
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
+at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
+at com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded(SmokeTest.kt:31)
+
+INSTRUMENTATION_STATUS: stream=
+Error in typedExpenseCommandIsRecorded(com.jarvis.assistant.SmokeTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains '₹321' (ignoreCase: false) as substring)) still not satisfied after 10000 ms
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
+at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
+at com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded(SmokeTest.kt:31)
+
+INSTRUMENTATION_STATUS: test=typedExpenseCommandIsRecorded
 INSTRUMENTATION_STATUS_CODE: -2
-INSTRUMENTATION_STATUS: class=com.jarvis.assistant.SmokeTest
-INSTRUMENTATION_STATUS: current=3
-INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
-INSTRUMENTATION_STATUS: numtests=5
-INSTRUMENTATION_STATUS: stream=
-INSTRUMENTATION_STATUS: test=developerJsonFormatter
-INSTRUMENTATION_STATUS_CODE: 1
-INSTRUMENTATION_STATUS: class=com.jarvis.assistant.SmokeTest
-INSTRUMENTATION_STATUS: current=3
-INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
-INSTRUMENTATION_STATUS: numtests=5
-INSTRUMENTATION_STATUS: stream=.
-INSTRUMENTATION_STATUS: test=developerJsonFormatter
-INSTRUMENTATION_STATUS_CODE: 0
-INSTRUMENTATION_STATUS: class=com.jarvis.assistant.SmokeTest
-INSTRUMENTATION_STATUS: current=4
-INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
-INSTRUMENTATION_STATUS: numtests=5
-INSTRUMENTATION_STATUS: stream=
-INSTRUMENTATION_STATUS: test=typedExpenseCommandIsRecorded
-INSTRUMENTATION_STATUS_CODE: 1
-INSTRUMENTATION_STATUS: class=com.jarvis.assistant.SmokeTest
-INSTRUMENTATION_STATUS: current=4
-INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
-INSTRUMENTATION_STATUS: numtests=5
-INSTRUMENTATION_STATUS: stream=.
-INSTRUMENTATION_STATUS: test=typedExpenseCommandIsRecorded
-INSTRUMENTATION_STATUS_CODE: 0
 INSTRUMENTATION_STATUS: class=com.jarvis.assistant.SmokeTest
 INSTRUMENTATION_STATUS: current=5
 INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
@@ -91,17 +85,14 @@ INSTRUMENTATION_STATUS: test=reminderNeedsTimeThenIsScheduled
 INSTRUMENTATION_STATUS_CODE: 0
 INSTRUMENTATION_RESULT: stream=
 
-Time: 65.559
+Time: 40.749
 There was 1 failure:
-1) phase2VoiceCommands(com.jarvis.assistant.SmokeTest)
-androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 30000 ms
+1) typedExpenseCommandIsRecorded(com.jarvis.assistant.SmokeTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains '₹321' (ignoreCase: false) as substring)) still not satisfied after 10000 ms
 at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
 at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
 at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
-at com.jarvis.assistant.SmokeTest.waitFor(SmokeTest.kt:43)
-at com.jarvis.assistant.SmokeTest.waitFor$default(SmokeTest.kt:41)
-at com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:37)
-at com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:53)
+at com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded(SmokeTest.kt:31)
 
 FAILURES!!!
 Tests run: 5,  Failures: 1

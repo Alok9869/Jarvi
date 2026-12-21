@@ -40,11 +40,11 @@ Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :app:mergeLibDexDebug FROM-CACHE
 > Task :app:validateSigningDebug
 > Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
 
 > Task :app:stripDebugDebugSymbols
 Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libdatastore_shared_counter.so.
 
-> Task :app:writeDebugSigningConfigVersions
 > Task :app:mergeDebugAndroidTestShaders
 > Task :app:compileDebugAndroidTestShaders NO-SOURCE
 > Task :app:generateDebugAndroidTestAssets UP-TO-DATE
@@ -61,7 +61,7 @@ Unable to strip the following libraries, packaging them as they are: libandroidx
 > Task :app:writeDebugAndroidTestSigningConfigVersions
 > Task :app:kspDebugKotlin
 > Task :app:compileDebugKotlin
-w: file:///home/runner/work/Jarvi/Jarvi/app/src/main/java/com/jarvis/assistant/ui/assistant/AssistantScreen.kt:149:86 'val Icons.Filled.VolumeOff: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.VolumeOff.
+w: file:///home/runner/work/Jarvi/Jarvi/app/src/main/java/com/jarvis/assistant/ui/assistant/AssistantScreen.kt:156:86 'val Icons.Filled.VolumeOff: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.VolumeOff.
 
 > Task :app:compileDebugJavaWithJavac
 > Task :app:hiltAggregateDepsDebug FROM-CACHE
@@ -72,11 +72,10 @@ w: file:///home/runner/work/Jarvi/Jarvi/app/src/main/java/com/jarvis/assistant/u
 > Task :app:mergeDebugJavaResource
 > Task :app:kspDebugAndroidTestKotlin
 > Task :app:dexBuilderDebug
-> Task :app:mergeDebugGlobalSynthetics FROM-CACHE
-> Task :app:compileDebugAndroidTestKotlin
-> Task :app:mergeProjectDexDebug
+> Task :app:compileDebugAndroidTestKotlin FROM-CACHE
 > Task :app:compileDebugAndroidTestJavaWithJavac
 > Task :app:copyRoomSchemas NO-SOURCE
+> Task :app:mergeDebugGlobalSynthetics FROM-CACHE
 > Task :app:hiltAggregateDepsDebugAndroidTest FROM-CACHE
 > Task :app:hiltJavaCompileDebugAndroidTest NO-SOURCE
 > Task :app:processDebugAndroidTestJavaRes
@@ -85,6 +84,7 @@ w: file:///home/runner/work/Jarvi/Jarvi/app/src/main/java/com/jarvis/assistant/u
 > Task :app:mergeDebugAndroidTestGlobalSynthetics FROM-CACHE
 > Task :app:mergeProjectDexDebugAndroidTest FROM-CACHE
 > Task :app:mergeDebugAndroidTestJavaResource
+> Task :app:mergeProjectDexDebug
 > Task :app:packageDebugAndroidTest
 > Task :app:createDebugAndroidTestApkListingFileRedirect
 > Task :app:packageDebug
@@ -95,12 +95,13 @@ w: file:///home/runner/work/Jarvi/Jarvi/app/src/main/java/com/jarvis/assistant/u
 Starting 5 tests on emulator-5554 - 14
 
 emulator-5554 - 14 Tests 1/5 completed. (0 skipped) (0 failed)
-emulator-5554 - 14 Tests 2/5 completed. (0 skipped) (1 failed)
+emulator-5554 - 14 Tests 2/5 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 3/5 completed. (0 skipped) (0 failed)
 
 > Task :app:connectedDebugAndroidTest
 
-com.jarvis.assistant.SmokeTest > phase2VoiceCommands[emulator-5554 - 14] [31mFAILED [0m
-	androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 30000 ms
+com.jarvis.assistant.SmokeTest > typedExpenseCommandIsRecorded[emulator-5554 - 14] [31mFAILED [0m
+	androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains '₹321' (ignoreCase: false) as substring)) still not satisfied after 10000 ms
 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
 
 emulator-5554 - 14 Tests 4/5 completed. (0 skipped) (1 failed)
@@ -110,7 +111,7 @@ Finished 5 tests on emulator-5554 - 14
 Tests on emulator-5554 - 14 failed: There was 1 failure(s).
 
 > Task :app:connectedDebugAndroidTest FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__reactivecircus_android-emulator-runner-1797850989264.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__reactivecircus_android-emulator-runner-1797851941436.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/Jarvi/Jarvi/build/reports/problems/problems-report.html
 
@@ -132,5 +133,5 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 5m 26s
-74 actionable tasks: 42 executed, 32 from cache
+BUILD FAILED in 3m 35s
+74 actionable tasks: 41 executed, 33 from cache
