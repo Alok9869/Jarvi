@@ -1,0 +1,6 @@
+95:> Task :app:connectedDebugAndroidTest FAILED
+96:ErrorName: INSTALL_FAILED_UPDATE_INCOMPATIBLE
+102:Failed to commit install session 1550212264 with command package install-commit 1550212264. Error: INSTALL_FAILED_UPDATE_INCOMPATIBLE: Existing package com.jarvis.assistant.debug signatures do not match newer version; ignoring!
+103:com.android.ddmlib.InstallException: Failed to commit install session 1550212264 with command package install-commit 1550212264. Error: INSTALL_FAILED_UPDATE_INCOMPATIBLE: Existing package com.jarvis.assistant.debug signatures do not match newer version; ignoring!
+128:* What went wrong:
+144:BUILD FAILED in 2m 10s

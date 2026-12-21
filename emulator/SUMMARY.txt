@@ -1,0 +1,3 @@
+launch=OK
+instrumented_tests_exit=1
+job_status=failure
