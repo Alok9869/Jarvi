@@ -1,14 +1,14 @@
 == APK files
 app/build/outputs/apk/debug/:
 total 28084
--rw-r--r-- 1 runner runner 28752320 Dec 21 13:34 app-debug.apk
--rw-r--r-- 1 runner runner      423 Dec 21 13:34 output-metadata.json
+-rw-r--r-- 1 runner runner 28752408 Dec 21 13:56 app-debug.apk
+-rw-r--r-- 1 runner runner      423 Dec 21 13:56 output-metadata.json
 
 app/build/outputs/apk/release/:
 total 10276
--rw-r--r-- 1 runner runner 10510656 Dec 21 13:35 app-release-unsigned.apk
-drwxr-xr-x 4 runner runner     4096 Dec 21 13:35 baselineProfiles
--rw-r--r-- 1 runner runner      744 Dec 21 13:35 output-metadata.json
+-rw-r--r-- 1 runner runner 10510700 Dec 21 13:58 app-release-unsigned.apk
+drwxr-xr-x 4 runner runner     4096 Dec 21 13:58 baselineProfiles
+-rw-r--r-- 1 runner runner      744 Dec 21 13:58 output-metadata.json
 == badging
 package: name='com.jarvis.assistant.debug' versionCode='1' versionName='1.0.0-phase1-debug' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
 minSdkVersion:'26'
@@ -59,8 +59,8 @@ zipalign OK
    399948  1981-01-01 01:01   classes12.dex
    767108  1981-01-01 01:01   classes13.dex
      1008  1981-01-01 01:01   classes14.dex
-   393644  1981-01-01 01:01   classes15.dex
-   268464  1981-01-01 01:01   classes16.dex
+   393780  1981-01-01 01:01   classes15.dex
+   268468  1981-01-01 01:01   classes16.dex
  12623936  1981-01-01 01:01   classes17.dex
   2099024  1981-01-01 01:01   classes18.dex
     55828  1981-01-01 01:01   classes2.dex

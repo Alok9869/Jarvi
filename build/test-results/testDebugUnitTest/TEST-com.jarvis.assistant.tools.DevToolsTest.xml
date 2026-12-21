@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.jarvis.assistant.tools.DevToolsTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-21T13:31:15.458Z" hostname="ip-10-0-129-96" time="0.017">
+<testsuite name="com.jarvis.assistant.tools.DevToolsTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-21T13:51:43.530Z" hostname="runnervmee2he" time="0.044">
   <properties/>
-  <testcase name="xmlFormat" classname="com.jarvis.assistant.tools.DevToolsTest" time="0.001"/>
-  <testcase name="jsonDiff" classname="com.jarvis.assistant.tools.DevToolsTest" time="0.003"/>
+  <testcase name="xmlFormat" classname="com.jarvis.assistant.tools.DevToolsTest" time="0.003"/>
+  <testcase name="jsonDiff" classname="com.jarvis.assistant.tools.DevToolsTest" time="0.008"/>
   <testcase name="base64" classname="com.jarvis.assistant.tools.DevToolsTest" time="0.001"/>
-  <testcase name="jsonRoundTripKeepsOrder" classname="com.jarvis.assistant.tools.DevToolsTest" time="0.0"/>
-  <testcase name="icsRoundTrip" classname="com.jarvis.assistant.tools.DevToolsTest" time="0.008"/>
-  <testcase name="cron" classname="com.jarvis.assistant.tools.DevToolsTest" time="0.003"/>
-  <testcase name="jsonErrorsReportPosition" classname="com.jarvis.assistant.tools.DevToolsTest" time="0.001"/>
+  <testcase name="jsonRoundTripKeepsOrder" classname="com.jarvis.assistant.tools.DevToolsTest" time="0.001"/>
+  <testcase name="icsRoundTrip" classname="com.jarvis.assistant.tools.DevToolsTest" time="0.017"/>
+  <testcase name="cron" classname="com.jarvis.assistant.tools.DevToolsTest" time="0.012"/>
+  <testcase name="jsonErrorsReportPosition" classname="com.jarvis.assistant.tools.DevToolsTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
