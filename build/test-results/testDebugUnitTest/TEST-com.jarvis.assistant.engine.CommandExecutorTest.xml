@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.jarvis.assistant.engine.CommandExecutorTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-21T10:21:26.403Z" hostname="runnervmee2he" time="0.114">
+<testsuite name="com.jarvis.assistant.engine.CommandExecutorTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-21T10:56:42.938Z" hostname="runnervmee2he" time="0.157">
   <properties/>
-  <testcase name="healthHabitsAndFuel" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.053"/>
-  <testcase name="undoRemovesLastExpense" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.003"/>
-  <testcase name="pastReminderRejected" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.002"/>
-  <testcase name="completeTaskByVoice" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.002"/>
-  <testcase name="briefingIncludesHabitsAndStudy" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.021"/>
-  <testcase name="reminderFlowAndSchedule" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.004"/>
-  <testcase name="expenseAndBudgetMath" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.017"/>
+  <testcase name="healthHabitsAndFuel" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.079"/>
+  <testcase name="undoRemovesLastExpense" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.007"/>
+  <testcase name="pastReminderRejected" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.004"/>
+  <testcase name="completeTaskByVoice" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.006"/>
+  <testcase name="briefingIncludesHabitsAndStudy" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.02"/>
+  <testcase name="reminderFlowAndSchedule" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.008"/>
+  <testcase name="expenseAndBudgetMath" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.018"/>
   <testcase name="morningBriefingUsesRealData" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.002"/>
-  <testcase name="pomodoroAndSummaries" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.006"/>
+  <testcase name="pomodoroAndSummaries" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.007"/>
   <testcase name="developerWorkspaceOpens" classname="com.jarvis.assistant.engine.CommandExecutorTest" time="0.002"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
