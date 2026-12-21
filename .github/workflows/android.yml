@@ -29,6 +29,13 @@ jobs:
         with:
           gradle-version: 8.14.3
 
+      - name: Install NDK 29 and CMake 3.31.6
+        run: |
+          SDKM=$(ls $ANDROID_HOME/cmdline-tools/*/bin/sdkmanager | head -1)
+          yes | "$SDKM" --licenses > /dev/null || true
+          "$SDKM" --install "ndk;29.0.13113456" "cmake;3.31.6" > /dev/null
+          ls $ANDROID_HOME/ndk $ANDROID_HOME/cmake
+
       - name: Cache llama.cpp source (pinned)
         uses: actions/cache@v4
         with:
@@ -161,6 +168,13 @@ jobs:
         run: |
           [ -s gradle/wrapper/gradle-wrapper.jar ] || gradle wrapper --gradle-version 8.14.3 --distribution-type bin
           chmod +x gradlew
+
+      - name: Install NDK 29 and CMake 3.31.6
+        run: |
+          SDKM=$(ls $ANDROID_HOME/cmdline-tools/*/bin/sdkmanager | head -1)
+          yes | "$SDKM" --licenses > /dev/null || true
+          "$SDKM" --install "ndk;29.0.13113456" "cmake;3.31.6" > /dev/null
+          ls $ANDROID_HOME/ndk $ANDROID_HOME/cmake
 
       - name: Cache llama.cpp source (pinned)
         uses: actions/cache@v4
