@@ -1,14 +1,14 @@
 == APK files
 app/build/outputs/apk/debug/:
-total 18244
--rw-r--r-- 1 runner runner 18673905 Dec 21 10:10 app-debug.apk
--rw-r--r-- 1 runner runner      423 Dec 21 10:10 output-metadata.json
+total 18884
+-rw-r--r-- 1 runner runner 19329837 Dec 21 10:21 app-debug.apk
+-rw-r--r-- 1 runner runner      423 Dec 21 10:21 output-metadata.json
 
 app/build/outputs/apk/release/:
-total 1660
--rw-r--r-- 1 runner runner 1689232 Dec 21 10:11 app-release-unsigned.apk
-drwxr-xr-x 4 runner runner    4096 Dec 21 10:11 baselineProfiles
--rw-r--r-- 1 runner runner     744 Dec 21 10:11 output-metadata.json
+total 1852
+-rw-r--r-- 1 runner runner 1886280 Dec 21 10:23 app-release-unsigned.apk
+drwxr-xr-x 4 runner runner    4096 Dec 21 10:23 baselineProfiles
+-rw-r--r-- 1 runner runner     744 Dec 21 10:23 output-metadata.json
 == badging
 package: name='com.jarvis.assistant.debug' versionCode='1' versionName='1.0.0-phase1-debug' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
 minSdkVersion:'26'
@@ -26,6 +26,7 @@ uses-permission: name='android.permission.SCHEDULE_EXACT_ALARM'
 uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
 uses-permission: name='android.permission.VIBRATE'
 uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.INTERNET'
 uses-permission: name='android.permission.WAKE_LOCK'
 uses-permission: name='android.permission.FOREGROUND_SERVICE'
 permission: com.jarvis.assistant.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
@@ -53,20 +54,21 @@ V2 Signer: public key MD5 digest: b8b835bb9f151d3e5df2fad882ac9b6d
 zipalign OK
 == contents
  44346428  1981-01-01 01:01   classes.dex
-   183756  1981-01-01 01:01   classes10.dex
-     7364  1981-01-01 01:01   classes11.dex
-     1008  1981-01-01 01:01   classes12.dex
-   240420  1981-01-01 01:01   classes13.dex
-   232972  1981-01-01 01:01   classes14.dex
- 12623936  1981-01-01 01:01   classes15.dex
-  2099024  1981-01-01 01:01   classes16.dex
-    55784  1981-01-01 01:01   classes2.dex
-    57232  1981-01-01 01:01   classes3.dex
-   155992  1981-01-01 01:01   classes4.dex
-   121308  1981-01-01 01:01   classes5.dex
-   132972  1981-01-01 01:01   classes6.dex
-   452984  1981-01-01 01:01   classes7.dex
-     3976  1981-01-01 01:01   classes8.dex
-   312528  1981-01-01 01:01   classes9.dex
-    14716  1981-01-01 01:01   AndroidManifest.xml
-   419084  1981-01-01 01:01   resources.arsc
+   322260  1981-01-01 01:01   classes10.dex
+   399948  1981-01-01 01:01   classes11.dex
+   767108  1981-01-01 01:01   classes12.dex
+     1008  1981-01-01 01:01   classes13.dex
+   363784  1981-01-01 01:01   classes14.dex
+   268464  1981-01-01 01:01   classes15.dex
+ 12623936  1981-01-01 01:01   classes16.dex
+  2099024  1981-01-01 01:01   classes17.dex
+    55828  1981-01-01 01:01   classes2.dex
+   373476  1981-01-01 01:01   classes3.dex
+   109244  1981-01-01 01:01   classes4.dex
+   233944  1981-01-01 01:01   classes5.dex
+   184308  1981-01-01 01:01   classes6.dex
+   161884  1981-01-01 01:01   classes7.dex
+   482908  1981-01-01 01:01   classes8.dex
+     3976  1981-01-01 01:01   classes9.dex
+    14932  1981-01-01 01:01   AndroidManifest.xml
+   419180  1981-01-01 01:01   resources.arsc
