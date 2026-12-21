@@ -46,7 +46,7 @@ class AiEngineTest {
     private val deps = EntryPointAccessors.fromApplication(app, AiEntryPoint::class.java)
     private val modelName = "tiny-test-model.gguf"
 
-    @Before fun installModel() = runBlocking {
+    @Before fun installModel(): Unit = runBlocking {
         val dest = File(deps.models().dir, modelName)
         instr.context.assets.open(modelName).use { i -> dest.outputStream().use { i.copyTo(it) } }
         deps.models().refresh()
@@ -55,12 +55,12 @@ class AiEngineTest {
         deps.aiSettings().setMaxTokens(24)
     }
 
-    @After fun reset() = runBlocking {
+    @After fun reset(): Unit = runBlocking {
         deps.engine().unload()
         deps.aiSettings().setMode(AiMode.STANDARD)
     }
 
-    @Test fun nativeEngineLoadsStreamsAndCancels() = runBlocking {
+    @Test fun nativeEngineLoadsStreamsAndCancels(): Unit = runBlocking {
         val info = GgufReader.read(File(deps.models().dir, modelName))
         assertEquals("llama", info.architecture)
 
