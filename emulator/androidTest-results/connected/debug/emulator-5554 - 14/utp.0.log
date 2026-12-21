@@ -34,32 +34,23 @@ INFO: Copying files from device to host: /sdcard/Android/media/com.jarvis.assist
 INFO: Stop logcat streaming.
 INFO: Execute com.jarvis.assistant.MigrationTest.v1ToV2KeepsData: PASSED
 SEVERE: Execute com.jarvis.assistant.SmokeTest.phase2VoiceCommands: FAILED
-androidx.compose.ui.test.ComposeTimeoutException: androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 10000 ms
+androidx.compose.ui.test.ComposeTimeoutException: androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 30000 ms
 at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
 at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
 at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
-at com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:35)
-at com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:40)
+at com.jarvis.assistant.SmokeTest.waitFor(SmokeTest.kt:43)
+at com.jarvis.assistant.SmokeTest.waitFor$default(SmokeTest.kt:41)
+at com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:37)
+at com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:53)
 
-androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 10000 ms
+androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 30000 ms
 at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
 at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
 at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
-at com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:35)
-at com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:40)
-SEVERE: Execute com.jarvis.assistant.SmokeTest.developerJsonFormatter: FAILED
-androidx.compose.ui.test.ComposeTimeoutException: androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Opening Developer workspace' (ignoreCase: false) as substring)) still not satisfied after 10000 ms
-at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
-at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
-at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
-at com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:35)
-at com.jarvis.assistant.SmokeTest.developerJsonFormatter(SmokeTest.kt:49)
-
-androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Opening Developer workspace' (ignoreCase: false) as substring)) still not satisfied after 10000 ms
-at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
-at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
-at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
-at com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:35)
-at com.jarvis.assistant.SmokeTest.developerJsonFormatter(SmokeTest.kt:49)
+at com.jarvis.assistant.SmokeTest.waitFor(SmokeTest.kt:43)
+at com.jarvis.assistant.SmokeTest.waitFor$default(SmokeTest.kt:41)
+at com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:37)
+at com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:53)
+INFO: Execute com.jarvis.assistant.SmokeTest.developerJsonFormatter: PASSED
 INFO: Execute com.jarvis.assistant.SmokeTest.typedExpenseCommandIsRecorded: PASSED
 INFO: Execute com.jarvis.assistant.SmokeTest.reminderNeedsTimeThenIsScheduled: PASSED

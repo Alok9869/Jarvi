@@ -1,6 +1,20 @@
-12-21 10:42:32.054  5285  5315 I TestRunner: started: v1ToV2KeepsData(com.jarvis.assistant.MigrationTest)
-12-21 10:42:32.117   842  1024 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 10:42:32.120   842  1024 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
-12-21 10:42:32.122   842  1024 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 10:42:32.126   842  1024 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
-12-21 10:42:32.277  5285  5315 I TestRunner: finished: v1ToV2KeepsData(com.jarvis.assistant.MigrationTest)
+12-21 10:51:35.288  5012  5110 I TestRunner: started: v1ToV2KeepsData(com.jarvis.assistant.MigrationTest)
+12-21 10:51:35.311  5012  5123 D WM-ForceStopRunnable: The default process name was not specified.
+12-21 10:51:35.311  5012  5123 D WM-ForceStopRunnable: Performing cleanup operations.
+12-21 10:51:35.315  1598  1999 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-21 10:51:35.328  5012  5123 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10192; state: ENABLED
+12-21 10:51:35.333  5012  5123 D WM-ForceStopRunnable: Application was force-stopped, rescheduling.
+12-21 10:51:35.369  5012  5123 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10192; state: ENABLED
+12-21 10:51:35.369  5012  5123 D CompatibilityChangeReporter: Compat change id reported: 253665015; UID 10192; state: ENABLED
+12-21 10:51:35.369  5012  5123 D WM-SystemJobScheduler: Scheduling work ID 7738e6b7-ebd9-48cd-a5f5-7175bf6c9744Job ID 3
+12-21 10:51:35.375  5012  5123 D WM-SystemJobScheduler: Scheduling work ID abb5adca-4829-4c3e-a7bd-030424133274Job ID 4
+12-21 10:51:35.416  1401  3212 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 121 [CONTEXT service_id=218 ]
+12-21 10:51:35.420  1401  2979 I TapAndPay: Disabling TapAndPay HCE service [CONTEXT service_id=79 ]
+12-21 10:51:35.421  1441  4925 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-21 10:51:35.422  1441  4925 W Pay     : No account found on the task or the device. Notification task will not be rescheduled. [CONTEXT service_id=198 ]
+12-21 10:51:35.466  5012  5124 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemalarm.RescheduleReceiver
+12-21 10:51:35.474  1401  5103 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 184 uptime_millis: 184 exec_start_elapsed_seconds: 121 [CONTEXT service_id=218 ]
+12-21 10:51:35.477  3256  3274 W SystemServiceRegistry: No service published for: persistent_data_block
+12-21 10:51:35.483  1441  4964 I Checkin : [CheckinOperation] Starting Checkin: Default Task Reason : 8 Force : false UserId : 0 Start time : 121269
+12-21 10:51:35.484  1441  4964 I CheckinUtil: Classify the device as Phone. [CONTEXT service_id=130 ]
+12-21 10:51:35.493  5012  5110 I TestRunner: finished: v1ToV2KeepsData(com.jarvis.assistant.MigrationTest)

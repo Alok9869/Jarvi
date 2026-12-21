@@ -1,5 +1,5 @@
 # proto-message: google.testing.platform.proto.api.core.TestSuiteResult
-# 2026-12-21T10:43:31.273889384Z:
+# 2026-12-21T10:52:32.306176359Z:
 test_suite_meta_data {
   scheduled_test_case_count: 5
   device {
@@ -14,12 +14,12 @@ test_result {
     test_package: "com.jarvis.assistant"
     test_method: "v1ToV2KeepsData"
     start_time {
-      seconds: 1797849752
-      nanos: 277000000
+      seconds: 1797850295
+      nanos: 565000000
     }
     end_time {
-      seconds: 1797849752
-      nanos: 487000000
+      seconds: 1797850295
+      nanos: 759000000
     }
     device {
       id: "emulator-5554"
@@ -70,12 +70,12 @@ test_result {
     test_package: "com.jarvis.assistant"
     test_method: "phase2VoiceCommands"
     start_time {
-      seconds: 1797849752
-      nanos: 514000000
+      seconds: 1797850295
+      nanos: 786000000
     }
     end_time {
-      seconds: 1797849772
-      nanos: 493000000
+      seconds: 1797850332
+      nanos: 100000000
     }
     device {
       id: "emulator-5554"
@@ -84,9 +84,9 @@ test_result {
   }
   test_status: FAILED
   error {
-    error_message: "androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains \'Logged 7 hours of sleep\' (ignoreCase: false) as substring)) still not satisfied after 10000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)\nat com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:35)\nat com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:40)\n"
+    error_message: "androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains \'Logged 7 hours of sleep\' (ignoreCase: false) as substring)) still not satisfied after 30000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)\nat com.jarvis.assistant.SmokeTest.waitFor(SmokeTest.kt:43)\nat com.jarvis.assistant.SmokeTest.waitFor$default(SmokeTest.kt:41)\nat com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:37)\nat com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:53)\n"
     error_type: "androidx.compose.ui.test.ComposeTimeoutException"
-    stack_trace: "androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains \'Logged 7 hours of sleep\' (ignoreCase: false) as substring)) still not satisfied after 10000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)\nat com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:35)\nat com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:40)\n"
+    stack_trace: "androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains \'Logged 7 hours of sleep\' (ignoreCase: false) as substring)) still not satisfied after 30000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)\nat com.jarvis.assistant.SmokeTest.waitFor(SmokeTest.kt:43)\nat com.jarvis.assistant.SmokeTest.waitFor$default(SmokeTest.kt:41)\nat com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:37)\nat com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:53)\n"
   }
   output_artifact {
     label {
@@ -131,24 +131,19 @@ test_result {
     test_package: "com.jarvis.assistant"
     test_method: "developerJsonFormatter"
     start_time {
-      seconds: 1797849772
-      nanos: 502000000
+      seconds: 1797850332
+      nanos: 107000000
     }
     end_time {
-      seconds: 1797849788
-      nanos: 381000000
+      seconds: 1797850340
+      nanos: 604000000
     }
     device {
       id: "emulator-5554"
       friendly_name: "primary"
     }
   }
-  test_status: FAILED
-  error {
-    error_message: "androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains \'Opening Developer workspace\' (ignoreCase: false) as substring)) still not satisfied after 10000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)\nat com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:35)\nat com.jarvis.assistant.SmokeTest.developerJsonFormatter(SmokeTest.kt:49)\n"
-    error_type: "androidx.compose.ui.test.ComposeTimeoutException"
-    stack_trace: "androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains \'Opening Developer workspace\' (ignoreCase: false) as substring)) still not satisfied after 10000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)\nat com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:35)\nat com.jarvis.assistant.SmokeTest.developerJsonFormatter(SmokeTest.kt:49)\n"
-  }
+  test_status: PASSED
   output_artifact {
     label {
       label: "logcat"
@@ -192,12 +187,12 @@ test_result {
     test_package: "com.jarvis.assistant"
     test_method: "typedExpenseCommandIsRecorded"
     start_time {
-      seconds: 1797849788
-      nanos: 518000000
+      seconds: 1797850340
+      nanos: 610000000
     }
     end_time {
-      seconds: 1797849800
-      nanos: 335000000
+      seconds: 1797850345
+      nanos: 130000000
     }
     device {
       id: "emulator-5554"
@@ -248,12 +243,12 @@ test_result {
     test_package: "com.jarvis.assistant"
     test_method: "reminderNeedsTimeThenIsScheduled"
     start_time {
-      seconds: 1797849800
-      nanos: 379000000
+      seconds: 1797850345
+      nanos: 142000000
     }
     end_time {
-      seconds: 1797849810
-      nanos: 412000000
+      seconds: 1797850351
+      nanos: 336000000
     }
     device {
       id: "emulator-5554"

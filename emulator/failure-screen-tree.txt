@@ -1,0 +1,113 @@
+--------- beginning of main
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE: printToLog:
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE: Printing with useUnmergedTree = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE: Node #1 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:  |-Node #2 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:    IsTraversalGroup = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |-Node #15 at (l=42.0, t=177.0, r=298.0, b=214.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Text = '[J.A.R.V.I.S]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Actions = [SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |-Node #19 at (l=76.0, t=214.0, r=418.0, b=248.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Text = '[ONLINE · LOCAL AI]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Actions = [SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |-Node #110 at (l=828.0, t=160.0, r=933.0, b=265.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Role = 'Button'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Focused = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | ContentDescription = '[Clear conversation]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Actions = [OnClick, RequestFocus]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | MergeDescendants = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |-Node #20 at (l=954.0, t=160.0, r=1059.0, b=265.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Role = 'Button'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Focused = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | ContentDescription = '[Settings]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Actions = [OnClick, RequestFocus]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | MergeDescendants = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |-Node #22 at (l=0.0, t=275.0, r=1080.0, b=879.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Focused = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | ContentDescription = '[JARVIS core, idle. Tap to talk.]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Actions = [OnClick, RequestFocus]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | MergeDescendants = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |-Node #24 at (l=63.0, t=879.0, r=1017.0, b=913.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Text = '[Standard mode · on-device]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Actions = [SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |-Node #25 at (l=0.0, t=913.0, r=1080.0, b=913.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | IsTraversalGroup = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=100.0, reverseScrolling=false)'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | CollectionInfo = 'androidx.compose.ui.semantics.CollectionInfo@f6c406a'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Actions = [ScrollBy, ScrollByOffset, IndexForKey, ScrollToIndex, GetScrollViewportLength]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |  |-Node #108 at (l=738.0, t=965.0, r=1001.0, b=1014.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |  | Text = '[I slept 7 hours]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |  | Actions = [SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |  |-Node #109 at (l=839.0, t=1014.0, r=1001.0, b=1048.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |    Text = '[10:51 AM]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |    Actions = [SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |-Node #26 at (l=0.0, t=913.0, r=1080.0, b=1039.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | IsTraversalGroup = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | HorizontalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=100.0, reverseScrolling=false)'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | CollectionInfo = 'androidx.compose.ui.semantics.CollectionInfo@8b3e95b'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Actions = [ScrollBy, ScrollByOffset, IndexForKey, ScrollToIndex, GetScrollViewportLength]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |  |-Node #43 at (l=42.0, t=934.0, r=593.0, b=1018.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |  | Focused = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |  | Role = 'Button'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |  | Text = '[What's my schedule today?]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |  | Actions = [OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |  | MergeDescendants = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |  |-Node #48 at (l=614.0, t=934.0, r=1140.0, b=1018.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |    Focused = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |    Role = 'Button'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |    Text = '[Add 500 rupees for petrol]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |    Actions = [OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |    MergeDescendants = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |-Node #28 at (l=32.0, t=1071.0, r=875.0, b=1212.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | EditableText = ''
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | TextSelectionRange = 'TextRange(0, 0)'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | IsEditable = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | ImeAction = 'Send'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Focused = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Text = '[Type a command…]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Actions = [GetTextLayoutResult, SetText, InsertTextAtCursor, SetSelection, PerformImeAction, OnClick, OnLongClick, PasteText, RequestFocus, MagnifierPositionInRoot, SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | MergeDescendants = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |-Node #40 at (l=901.0, t=1071.0, r=1048.0, b=1212.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | ContentDescription = '[Push to talk]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Focused = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | Actions = [OnClick, RequestFocus]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     | MergeDescendants = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:     |-Node #54 at (l=0.0, t=2127.0, r=1080.0, b=2400.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:       IsTraversalGroup = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:        |-Node #55 at (l=0.0, t=2127.0, r=1080.0, b=2337.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:          [SelectableGroup]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           |-Node #56 at (l=0.0, t=2127.0, r=200.0, b=2337.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Role = 'Tab'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Focused = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Selected = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Text = '[JARVIS]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Actions = [OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | MergeDescendants = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           |-Node #65 at (l=221.0, t=2127.0, r=420.0, b=2337.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Role = 'Tab'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Focused = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Selected = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Text = '[Center]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Actions = [OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | MergeDescendants = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           |-Node #74 at (l=441.0, t=2127.0, r=640.0, b=2337.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Role = 'Tab'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Focused = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Selected = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Text = '[Schedule]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Actions = [OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | MergeDescendants = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           |-Node #83 at (l=661.0, t=2127.0, r=860.0, b=2337.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Role = 'Tab'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Focused = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Selected = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Text = '[Finance]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | Actions = [OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           | MergeDescendants = 'true'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:           |-Node #92 at (l=881.0, t=2127.0, r=1080.0, b=2337.0)px
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:             Role = 'Tab'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:             Focused = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:             Selected = 'false'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:             Text = '[More]'
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:             Actions = [OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+12-21 10:52:10.814  5012  5110 D JARVIS_TREE:             MergeDescendants = 'true'
