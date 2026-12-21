@@ -1,0 +1,6 @@
+12-21 10:42:32.054  5285  5315 I TestRunner: started: v1ToV2KeepsData(com.jarvis.assistant.MigrationTest)
+12-21 10:42:32.117   842  1024 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-21 10:42:32.120   842  1024 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-21 10:42:32.122   842  1024 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-21 10:42:32.126   842  1024 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-21 10:42:32.277  5285  5315 I TestRunner: finished: v1ToV2KeepsData(com.jarvis.assistant.MigrationTest)

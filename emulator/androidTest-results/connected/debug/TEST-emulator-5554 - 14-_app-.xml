@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.jarvis.assistant.MigrationTest" tests="5" failures="2" errors="0" skipped="0" time="58.845" timestamp="2026-12-21T10:43:31" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="v1ToV2KeepsData" classname="com.jarvis.assistant.MigrationTest" time="0.14" />
+  <testcase name="phase2VoiceCommands" classname="com.jarvis.assistant.SmokeTest" time="19.979">
+    <failure>androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Logged 7 hours of sleep' (ignoreCase: false) as substring)) still not satisfied after 10000 ms
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
+at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
+at com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:35)
+at com.jarvis.assistant.SmokeTest.phase2VoiceCommands(SmokeTest.kt:40)
+</failure>
+  </testcase>
+  <testcase name="developerJsonFormatter" classname="com.jarvis.assistant.SmokeTest" time="15.883">
+    <failure>androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (Text + EditableText contains 'Opening Developer workspace' (ignoreCase: false) as substring)) still not satisfied after 10000 ms
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
+at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
+at com.jarvis.assistant.SmokeTest.say(SmokeTest.kt:35)
+at com.jarvis.assistant.SmokeTest.developerJsonFormatter(SmokeTest.kt:49)
+</failure>
+  </testcase>
+  <testcase name="typedExpenseCommandIsRecorded" classname="com.jarvis.assistant.SmokeTest" time="11.821" />
+  <testcase name="reminderNeedsTimeThenIsScheduled" classname="com.jarvis.assistant.SmokeTest" time="10.043" />
+</testsuite>
