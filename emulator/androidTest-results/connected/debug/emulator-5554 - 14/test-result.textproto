@@ -1,25 +1,86 @@
 # proto-message: google.testing.platform.proto.api.core.TestSuiteResult
-# 2026-12-21T11:29:19.016347872Z:
+# 2026-12-21T13:27:17.009635330Z:
 test_suite_meta_data {
-  scheduled_test_case_count: 5
+  scheduled_test_case_count: 6
   device {
     id: "emulator-5554"
     friendly_name: "primary"
   }
 }
-test_status: PASSED
+test_status: FAILED
+test_result {
+  test_case {
+    test_class: "AiEngineTest"
+    test_package: "com.jarvis.assistant"
+    test_method: "initializationError"
+    start_time {
+      seconds: 1797859598
+      nanos: 373000000
+    }
+    end_time {
+      seconds: 1797859598
+      nanos: 434000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: FAILED
+  error {
+    error_message: "java.lang.RuntimeException: Failed to instantiate test runner class androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner\n\n\nat androidx.test.ext.junit.runners.AndroidJUnit4.throwInitializationError(AndroidJUnit4.java:129)\nat androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:121)\nat androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:82)\nat androidx.test.ext.junit.runners.AndroidJUnit4.<init>(AndroidJUnit4.java:56)\n... 13 trimmed\nCaused by: java.lang.reflect.InvocationTargetException\nat java.lang.reflect.Constructor.newInstance0(Native Method)\nat java.lang.reflect.Constructor.newInstance(Constructor.java:343)\nat androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:112)\n... 16 more\nCaused by: org.junit.runners.model.InvalidTestClassError: Invalid test class \'com.jarvis.assistant.AiEngineTest\':\n1. Method reset() should be void\n2. Method installModel() should be void\nat org.junit.runners.ParentRunner.validate(ParentRunner.java:525)\nat org.junit.runners.ParentRunner.<init>(ParentRunner.java:92)\nat org.junit.runners.BlockJUnit4ClassRunner.<init>(BlockJUnit4ClassRunner.java:74)\nat androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner.<init>(AndroidJUnit4ClassRunner.java:50)\nat androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner.<init>(AndroidJUnit4ClassRunner.java:55)\n... 19 more\n"
+    error_type: "java.lang.reflect.InvocationTargetException\nat java.lang.reflect.Constructor.newInstance0(Native Method)\nat java.lang.reflect.Constructor.newInstance(Constructor.java"
+    stack_trace: "java.lang.RuntimeException: Failed to instantiate test runner class androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner\n\n\nat androidx.test.ext.junit.runners.AndroidJUnit4.throwInitializationError(AndroidJUnit4.java:129)\nat androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:121)\nat androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:82)\nat androidx.test.ext.junit.runners.AndroidJUnit4.<init>(AndroidJUnit4.java:56)\n... 13 trimmed\nCaused by: java.lang.reflect.InvocationTargetException\nat java.lang.reflect.Constructor.newInstance0(Native Method)\nat java.lang.reflect.Constructor.newInstance(Constructor.java:343)\nat androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:112)\n... 16 more\nCaused by: org.junit.runners.model.InvalidTestClassError: Invalid test class \'com.jarvis.assistant.AiEngineTest\':\n1. Method reset() should be void\n2. Method installModel() should be void\nat org.junit.runners.ParentRunner.validate(ParentRunner.java:525)\nat org.junit.runners.ParentRunner.<init>(ParentRunner.java:92)\nat org.junit.runners.BlockJUnit4ClassRunner.<init>(BlockJUnit4ClassRunner.java:74)\nat androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner.<init>(AndroidJUnit4ClassRunner.java:50)\nat androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner.<init>(AndroidJUnit4ClassRunner.java:55)\n... 19 more\n"
+  }
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.jarvis.assistant.AiEngineTest-initializationError.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Jarvi/Jarvi/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
 test_result {
   test_case {
     test_class: "MigrationTest"
     test_package: "com.jarvis.assistant"
     test_method: "v1ToV2KeepsData"
     start_time {
-      seconds: 1797852526
-      nanos: 76000000
+      seconds: 1797859598
+      nanos: 460000000
     }
     end_time {
-      seconds: 1797852526
-      nanos: 502000000
+      seconds: 1797859598
+      nanos: 637000000
     }
     device {
       id: "emulator-5554"
@@ -70,12 +131,12 @@ test_result {
     test_package: "com.jarvis.assistant"
     test_method: "phase2VoiceCommands"
     start_time {
-      seconds: 1797852526
-      nanos: 516000000
+      seconds: 1797859598
+      nanos: 641000000
     }
     end_time {
-      seconds: 1797852542
-      nanos: 849000000
+      seconds: 1797859616
+      nanos: 284000000
     }
     device {
       id: "emulator-5554"
@@ -126,12 +187,12 @@ test_result {
     test_package: "com.jarvis.assistant"
     test_method: "developerJsonFormatter"
     start_time {
-      seconds: 1797852542
-      nanos: 876000000
+      seconds: 1797859616
+      nanos: 292000000
     }
     end_time {
-      seconds: 1797852548
-      nanos: 576000000
+      seconds: 1797859623
+      nanos: 944000000
     }
     device {
       id: "emulator-5554"
@@ -182,12 +243,12 @@ test_result {
     test_package: "com.jarvis.assistant"
     test_method: "typedExpenseCommandIsRecorded"
     start_time {
-      seconds: 1797852548
-      nanos: 578000000
+      seconds: 1797859624
+      nanos: 131000000
     }
     end_time {
-      seconds: 1797852553
-      nanos: 774000000
+      seconds: 1797859630
+      nanos: 255000000
     }
     device {
       id: "emulator-5554"
@@ -238,12 +299,12 @@ test_result {
     test_package: "com.jarvis.assistant"
     test_method: "reminderNeedsTimeThenIsScheduled"
     start_time {
-      seconds: 1797852553
-      nanos: 802000000
+      seconds: 1797859630
+      nanos: 282000000
     }
     end_time {
-      seconds: 1797852558
-      nanos: 502000000
+      seconds: 1797859636
+      nanos: 547000000
     }
     device {
       id: "emulator-5554"

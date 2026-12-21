@@ -1,0 +1,43 @@
+12-21 13:26:38.140  6526  6552 I TestRunner: started: initializationError(com.jarvis.assistant.AiEngineTest)
+12-21 13:26:38.155  6526  6552 E TestRunner: failed: initializationError(com.jarvis.assistant.AiEngineTest)
+12-21 13:26:38.157  6526  6552 E TestRunner: ----- begin exception -----
+12-21 13:26:38.157  6526  6552 E TestRunner: java.lang.RuntimeException: Failed to instantiate test runner class androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner
+12-21 13:26:38.157  6526  6552 E TestRunner:
+12-21 13:26:38.157  6526  6552 E TestRunner:
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at androidx.test.ext.junit.runners.AndroidJUnit4.throwInitializationError(AndroidJUnit4.java:129)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:121)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:82)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at androidx.test.ext.junit.runners.AndroidJUnit4.<init>(AndroidJUnit4.java:56)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at org.junit.internal.builders.AnnotatedBuilder.buildRunner(AnnotatedBuilder.java:104)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at org.junit.internal.builders.AnnotatedBuilder.runnerForClass(AnnotatedBuilder.java:86)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at androidx.test.internal.runner.junit4.AndroidAnnotatedBuilder.runnerForClass(AndroidAnnotatedBuilder.java:70)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at org.junit.runners.model.RunnerBuilder.safeRunnerForClass(RunnerBuilder.java:70)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at org.junit.internal.builders.AllDefaultPossibilitiesBuilder.runnerForClass(AllDefaultPossibilitiesBuilder.java:37)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at androidx.test.internal.runner.AndroidRunnerBuilder.runnerForClass(AndroidRunnerBuilder.java:152)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at androidx.test.internal.runner.ScanningTestLoader.doCreateRunner(ScanningTestLoader.java:50)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at androidx.test.internal.runner.TestLoader.getRunnersFor(TestLoader.java:64)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at androidx.test.internal.runner.TestRequestBuilder.build(TestRequestBuilder.java:842)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at androidx.test.runner.AndroidJUnitRunner.buildRequest(AndroidJUnitRunner.java:663)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:437)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2402)
+12-21 13:26:38.157  6526  6552 E TestRunner: Caused by: java.lang.reflect.InvocationTargetException
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:112)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	... 16 more
+12-21 13:26:38.157  6526  6552 E TestRunner: Caused by: org.junit.runners.model.InvalidTestClassError: Invalid test class 'com.jarvis.assistant.AiEngineTest':
+12-21 13:26:38.157  6526  6552 E TestRunner:   1. Method reset() should be void
+12-21 13:26:38.157  6526  6552 E TestRunner:   2. Method installModel() should be void
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at org.junit.runners.ParentRunner.validate(ParentRunner.java:525)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at org.junit.runners.ParentRunner.<init>(ParentRunner.java:92)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.<init>(BlockJUnit4ClassRunner.java:74)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner.<init>(AndroidJUnit4ClassRunner.java:50)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	at androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner.<init>(AndroidJUnit4ClassRunner.java:55)
+12-21 13:26:38.157  6526  6552 E TestRunner: 	... 19 more
+12-21 13:26:38.159  6526  6552 E TestRunner: ----- end exception -----
+12-21 13:26:38.173  1637  1666 I ogle.android.as: JIT allocated 56KB for compiled code of fjb fjd.d()
+12-21 13:26:38.173  1637  1666 I ogle.android.as: JIT allocated 52KB for stack maps of fjb fjd.d()
+12-21 13:26:38.173  1637  1666 I ogle.android.as: Compiler allocated 16MB to compile fjb fjd.d()
+12-21 13:26:38.178  6526  6552 I TestRunner: finished: initializationError(com.jarvis.assistant.AiEngineTest)

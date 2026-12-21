@@ -1,13 +1,38 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<testsuite name="com.jarvis.assistant.MigrationTest" tests="5" failures="0" errors="0" skipped="0" time="32.814" timestamp="2026-12-21T11:29:18" hostname="localhost">
+<testsuite name="com.jarvis.assistant.AiEngineTest" tests="6" failures="1" errors="0" skipped="0" time="38.518" timestamp="2026-12-21T13:27:16" hostname="localhost">
   <properties>
     <property name="device" value="emulator-5554 - 14" />
     <property name="flavor" value="" />
     <property name="project" value=":app" />
   </properties>
-  <testcase name="v1ToV2KeepsData" classname="com.jarvis.assistant.MigrationTest" time="0.371" />
-  <testcase name="phase2VoiceCommands" classname="com.jarvis.assistant.SmokeTest" time="16.316" />
-  <testcase name="developerJsonFormatter" classname="com.jarvis.assistant.SmokeTest" time="5.708" />
-  <testcase name="typedExpenseCommandIsRecorded" classname="com.jarvis.assistant.SmokeTest" time="5.187" />
-  <testcase name="reminderNeedsTimeThenIsScheduled" classname="com.jarvis.assistant.SmokeTest" time="4.705" />
+  <testcase name="initializationError" classname="com.jarvis.assistant.AiEngineTest" time="0.014">
+    <failure>java.lang.RuntimeException: Failed to instantiate test runner class androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner
+
+
+at androidx.test.ext.junit.runners.AndroidJUnit4.throwInitializationError(AndroidJUnit4.java:129)
+at androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:121)
+at androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:82)
+at androidx.test.ext.junit.runners.AndroidJUnit4.&lt;init&gt;(AndroidJUnit4.java:56)
+... 13 trimmed
+Caused by: java.lang.reflect.InvocationTargetException
+at java.lang.reflect.Constructor.newInstance0(Native Method)
+at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+at androidx.test.ext.junit.runners.AndroidJUnit4.loadRunner(AndroidJUnit4.java:112)
+... 16 more
+Caused by: org.junit.runners.model.InvalidTestClassError: Invalid test class 'com.jarvis.assistant.AiEngineTest':
+1. Method reset() should be void
+2. Method installModel() should be void
+at org.junit.runners.ParentRunner.validate(ParentRunner.java:525)
+at org.junit.runners.ParentRunner.&lt;init&gt;(ParentRunner.java:92)
+at org.junit.runners.BlockJUnit4ClassRunner.&lt;init&gt;(BlockJUnit4ClassRunner.java:74)
+at androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner.&lt;init&gt;(AndroidJUnit4ClassRunner.java:50)
+at androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner.&lt;init&gt;(AndroidJUnit4ClassRunner.java:55)
+... 19 more
+</failure>
+  </testcase>
+  <testcase name="v1ToV2KeepsData" classname="com.jarvis.assistant.MigrationTest" time="0.128" />
+  <testcase name="phase2VoiceCommands" classname="com.jarvis.assistant.SmokeTest" time="17.648" />
+  <testcase name="developerJsonFormatter" classname="com.jarvis.assistant.SmokeTest" time="7.657" />
+  <testcase name="typedExpenseCommandIsRecorded" classname="com.jarvis.assistant.SmokeTest" time="6.117" />
+  <testcase name="reminderNeedsTimeThenIsScheduled" classname="com.jarvis.assistant.SmokeTest" time="6.272" />
 </testsuite>

@@ -1,0 +1,7 @@
+46:e: The daemon has terminated unexpectedly on startup attempt #1 with error code: 0. The daemon process output:
+105:com.jarvis.assistant.AiEngineTest > initializationError[emulator-5554 - 14] [31mFAILED [0m
+106:	java.lang.RuntimeException: Failed to instantiate test runner class androidx.test.internal.runner.junit4.AndroidJUnit4ClassRunner
+115:Tests on emulator-5554 - 14 failed: There was 1 failure(s).
+117:> Task :app:connectedDebugAndroidTest FAILED
+124:* What went wrong:
+140:BUILD FAILED in 8m 5s
