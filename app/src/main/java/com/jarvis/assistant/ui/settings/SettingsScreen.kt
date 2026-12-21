@@ -96,6 +96,7 @@ fun SettingsScreen(
     onTestVoice: () -> Unit,
     onBack: () -> Unit,
     onOpenMemory: () -> Unit,
+    onOpenAi: () -> Unit = {},
 ) {
     val c = LocalJarvisColors.current
     val context = LocalContext.current
@@ -256,15 +257,15 @@ fun SettingsScreen(
 
         item {
             Panel(title = "AI engine") {
-                Text("Standard mode — active", style = MaterialTheme.typography.titleMedium, color = c.success)
+                Text("Standard mode is always available", style = MaterialTheme.typography.titleMedium, color = c.success)
                 Text(
-                    "Commands are understood by a deterministic on-device engine. No model download, no network, no API keys.",
+                    "Commands are understood by a deterministic on-device engine: no model download, network or API keys.",
                     style = MaterialTheme.typography.bodyMedium, color = c.textSecondary,
                 )
                 Spacer(Modifier.height(8.dp))
-                Text("Advanced AI mode — not in this build", style = MaterialTheme.typography.titleMedium, color = c.textSecondary)
+                SettingRow("Advanced AI (on-device model)", "Models & settings") { onOpenAi() }
                 Text(
-                    "On-device language models (llama.cpp, GGUF) are planned for Phase 3. Actions will still be limited to JARVIS's validated tool list.",
+                    "Run a local language model (llama.cpp, GGUF, 0.5–3B) for open questions. Actions stay limited to JARVIS's validated tools.",
                     style = MaterialTheme.typography.bodySmall, color = c.textSecondary,
                 )
             }
@@ -297,7 +298,7 @@ fun SettingsScreen(
     }
 
     if (confirmWipe) ConfirmDialog(
-        "Delete all data?", "Every task, reminder, transaction, note, memory, conversation and setting will be permanently deleted from this device.",
+        "Delete all data?", "Every task, reminder, transaction, note, memory, conversation, downloaded AI model and setting will be permanently deleted from this device.",
         "Delete everything", onConfirm = { vm.deleteEverything() }, onDismiss = { confirmWipe = false },
     )
     confirmRestore?.let { text ->

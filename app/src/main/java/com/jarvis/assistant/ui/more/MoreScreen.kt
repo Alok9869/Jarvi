@@ -15,6 +15,7 @@ import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.AutoMode
 import androidx.compose.material.icons.filled.Code
 import androidx.compose.material.icons.filled.Psychology
+import androidx.compose.material.icons.filled.Memory
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.SportsMotorsports
 import androidx.compose.material.icons.filled.Spa
@@ -37,6 +38,7 @@ val modules = listOf(
     Module("lifestyle", "Lifestyle", "Habits and health journal", Icons.Filled.Spa),
     Module("adventure", "Adventure", "Trips and motorcycle", Icons.Filled.SportsMotorsports),
     Module("automations", "Automations", "Rules and routines", Icons.Filled.AutoMode),
+    Module("ai", "Advanced AI", "On-device language models", Icons.Filled.Memory),
     Module("memory", "Memory", "What JARVIS remembers", Icons.Filled.Psychology),
     Module("settings", "Settings", "Voice, look, data, privacy", Icons.Filled.Settings),
 )

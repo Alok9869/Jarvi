@@ -112,6 +112,10 @@ fun AssistantScreen(vm: AssistantViewModel, onOpenSettings: () -> Unit) {
     val online by vm.online.collectAsStateWithLifecycle()
     val powerSave by vm.powerSave.collectAsStateWithLifecycle()
     val status by vm.statusLine.collectAsStateWithLifecycle()
+    val streaming by vm.streaming.collectAsStateWithLifecycle()
+    val generating by vm.generating.collectAsStateWithLifecycle()
+    val ai by vm.aiSettings.collectAsStateWithLifecycle()
+    val advancedOn = ai.mode == com.jarvis.assistant.ai.AiMode.ADVANCED
     val lowPower = settings.lowPowerMode || (settings.autoLowPower && powerSave)
 
     var input by rememberSaveable { mutableStateOf("") }
@@ -148,7 +152,7 @@ fun AssistantScreen(vm: AssistantViewModel, onOpenSettings: () -> Unit) {
                     StatusDot(if (online) c.success else c.warning)
                     Spacer(Modifier.width(6.dp))
                     Text(
-                        (if (online) "ONLINE" else "OFFLINE") + " · LOCAL AI" + if (lowPower) " · LOW POWER" else "",
+                        (if (online) "ONLINE" else "OFFLINE") + (if (advancedOn) " · ADVANCED AI" else " · STANDARD") + if (lowPower) " · LOW POWER" else "",
                         style = MaterialTheme.typography.labelSmall, color = c.textSecondary,
                     )
                 }
@@ -200,6 +204,8 @@ fun AssistantScreen(vm: AssistantViewModel, onOpenSettings: () -> Unit) {
                     )
                 }
             }
+            // reverseLayout: the first item sits at the bottom, so the live reply goes first.
+            if (generating) item(key = "streaming") { StreamingBubble(streaming.orEmpty(), status, onStop = vm::stopGenerating) }
             items(messages.asReversed(), key = { it.id }) { MessageBubble(it) }
         }
 
@@ -265,6 +271,27 @@ private fun MicButton(listening: Boolean, onClick: () -> Unit) {
         contentAlignment = Alignment.Center,
     ) {
         Icon(if (listening) Icons.Filled.Stop else Icons.Filled.Mic, null, tint = Color.Black)
+    }
+}
+
+@Composable
+private fun StreamingBubble(text: String, status: String, onStop: () -> Unit) {
+    val c = LocalJarvisColors.current
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Start) {
+        Column(
+            Modifier.widthIn(max = 320.dp)
+                .clip(RoundedCornerShape(16.dp))
+                .background(c.panel)
+                .border(1.dp, c.tertiary.copy(alpha = 0.6f), RoundedCornerShape(16.dp))
+                .padding(horizontal = 14.dp, vertical = 10.dp)
+                .semantics { contentDescription = "JARVIS is replying" },
+        ) {
+            Text(text.ifBlank { status }, style = MaterialTheme.typography.bodyLarge, color = if (text.isBlank()) c.textSecondary else c.textPrimary)
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("ADVANCED AI", style = MaterialTheme.typography.labelSmall, color = c.tertiary, modifier = Modifier.weight(1f))
+                androidx.compose.material3.TextButton(onClick = onStop) { Text("Stop", color = c.error) }
+            }
+        }
     }
 }
 

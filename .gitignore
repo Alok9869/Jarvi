@@ -10,3 +10,5 @@ build/
 *.jks
 *.keystore
 keystore.properties
+app/src/main/cpp/llama.cpp/
+app/src/androidTest/assets/tiny-test-model.gguf

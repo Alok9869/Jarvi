@@ -12,7 +12,7 @@ sleep 10
 adb exec-out screencap -p > emu/01-assistant.png
 if adb shell pidof $PKG; then echo "launch=OK" >> emu/SUMMARY.txt; else echo "launch=CRASHED" >> emu/SUMMARY.txt; fi
 adb logcat -d -b crash > emu/crash-after-launch.txt
-./gradlew connectedDebugAndroidTest -Pandroid.injected.androidTest.leaveApksInstalledAfterRun=true > emu/connected.log 2>&1
+./gradlew connectedDebugAndroidTest -Pandroid.injected.build.abi=x86_64 -Pandroid.injected.androidTest.leaveApksInstalledAfterRun=true > emu/connected.log 2>&1
 STATUS=$?
 echo "instrumented_tests_exit=$STATUS" >> emu/SUMMARY.txt
 grep -nE "^e: |FAILED|Tests on|tests completed|What went wrong|Exception" emu/connected.log | head -100 > emu/connected.errors.txt
@@ -31,5 +31,5 @@ adb exec-out screencap -p > emu/20-assistant-after.png
 adb logcat -d -b crash > emu/crash-final.txt
 adb logcat -d -t 400 '*:E' > emu/errors-logcat.txt
 adb logcat -d -s JARVIS_TREE:* > emu/failure-screen-tree.txt
-adb logcat -d -s JARVIS:* TextToSpeech:* > emu/jarvis-steps.txt
+adb logcat -d -s JARVIS:* TextToSpeech:* LlmEngine:* JarvisLLM:* > emu/jarvis-steps.txt
 exit $STATUS

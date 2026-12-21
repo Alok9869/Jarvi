@@ -21,6 +21,13 @@ import com.jarvis.assistant.voice.SpeechController
 import com.jarvis.assistant.voice.TtsController
 import dagger.hilt.android.lifecycle.HiltViewModel
 import android.util.Log
+import com.jarvis.assistant.ai.AdvancedAssistant
+import com.jarvis.assistant.ai.AdvancedEvent
+import com.jarvis.assistant.ai.AiMode
+import com.jarvis.assistant.ai.AiSettings
+import com.jarvis.assistant.ai.AiSettingsRepository
+import com.jarvis.assistant.ai.ChatTurn
+import com.jarvis.assistant.ai.LlmEngine
 import com.jarvis.assistant.engine.AssistantReply
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withTimeoutOrNull
@@ -48,6 +55,9 @@ class AssistantViewModel @Inject constructor(
     private val settingsRepo: SettingsRepository,
     val speech: SpeechController,
     val tts: TtsController,
+    private val advanced: AdvancedAssistant,
+    val engine: LlmEngine,
+    aiSettingsRepo: AiSettingsRepository,
 ) : AndroidViewModel(app) {
 
     val settings: StateFlow<Settings> = settingsRepo.settings.stateIn(viewModelScope, SharingStarted.Eagerly, Settings())
@@ -56,6 +66,15 @@ class AssistantViewModel @Inject constructor(
     val powerSave: StateFlow<Boolean> = DeviceStatus.powerSave(app).stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), false)
 
     private val phase = MutableStateFlow(Phase.IDLE)
+
+    val aiSettings: StateFlow<AiSettings> = aiSettingsRepo.settings.stateIn(viewModelScope, SharingStarted.Eagerly, AiSettings())
+
+    /** Text the local model has produced so far for the reply being generated, or null. */
+    private val _streaming = MutableStateFlow<String?>(null)
+    val streaming: StateFlow<String?> = _streaming
+
+    private val _generating = MutableStateFlow(false)
+    val generating: StateFlow<Boolean> = _generating
 
     val orbState: StateFlow<OrbState> = combine(phase, speech.state, tts.speaking) { p, l, speaking ->
         when {
@@ -104,12 +123,15 @@ class AssistantViewModel @Inject constructor(
             _statusLine.value = "Processing…"
             Log.i(TAG, "submit: saving user message")
             chat.add(ChatMessageEntity(fromUser = true, text = text))
+            val categories = finance.categoryNames()
+            val parsed = parser.parse(text, context, categories)
+            if (parsed is AssistantIntent.Unknown && aiSettings.value.mode == AiMode.ADVANCED) {
+                runAdvanced(text)
+                return@launch
+            }
             val result = withTimeoutOrNull(15_000) {
-                val categories = finance.categoryNames()
-                Log.i(TAG, "submit: parsing")
-                val intent = parser.parse(text, context, categories)
-                Log.i(TAG, "submit: executing ${intent::class.simpleName}")
-                intent to executor.execute(intent, context)
+                Log.i(TAG, "submit: executing ${parsed::class.simpleName}")
+                parsed to executor.execute(parsed, context)
             }
             val (intent, reply) = result ?: (null to AssistantReply("That took too long to process. Please try again.", Outcome.ERROR))
             Log.i(TAG, "submit: reply ready (${reply.outcome})")
@@ -133,6 +155,63 @@ class AssistantViewModel @Inject constructor(
             }
         }
     }
+
+    /**
+     * Advanced mode: only for requests the deterministic engine didn't recognise. The local model
+     * either answers in text or requests one validated tool, which the normal executor performs.
+     */
+    private suspend fun runAdvanced(text: String) {
+        val history = messages.value.takeLast(13).dropLastWhile { it.fromUser && it.text == text }.takeLast(12)
+            .map { ChatTurn(if (it.fromUser) "user" else "assistant", it.text) }
+        _generating.value = true
+        _streaming.value = ""
+        var reply: AssistantReply? = null
+        var fellBack: String? = null
+        try {
+            advanced.respond(text, history).collect { ev ->
+                when (ev) {
+                    is AdvancedEvent.Status -> _statusLine.value = ev.text
+                    is AdvancedEvent.Partial -> { _streaming.value = ev.textSoFar; _statusLine.value = "Advanced AI · generating" }
+                    is AdvancedEvent.Answer -> {
+                        val meta = buildList {
+                            add("Advanced AI" + (ev.stats?.let { " · %.1f tokens/s".format(it.tokensPerSecond) } ?: "") + if (ev.cancelled) " · stopped" else "")
+                            ev.usedContext.forEach { add("Used ${it.kind}: ${it.title}") }
+                        }
+                        reply = AssistantReply(ev.text, Outcome.INFO, details = meta)
+                        context = ConversationContext(lastIntent = null, lastUndo = context.lastUndo)
+                    }
+                    is AdvancedEvent.Action -> {
+                        _statusLine.value = "Running ${ev.tool}…"
+                        val r = executor.execute(ev.intent, context)
+                        reply = r.copy(details = r.details + "Advanced AI · used tool ${ev.tool}")
+                        context = ConversationContext(lastIntent = ev.intent, lastUndo = r.undo ?: context.lastUndo)
+                    }
+                    is AdvancedEvent.Fallback -> fellBack = ev.reason
+                }
+            }
+        } catch (e: Exception) {
+            fellBack = e.message ?: "Advanced AI failed."
+        } finally {
+            _generating.value = false
+            _streaming.value = null
+        }
+        val final = reply ?: run {
+            val std = executor.execute(AssistantIntent.Unknown(text), context)
+            std.copy(details = std.details + "Advanced AI unavailable: ${fellBack ?: "no answer"}. Using Standard mode.")
+        }
+        chat.add(ChatMessageEntity(fromUser = false, text = final.text, details = final.details.joinToString("\n"), outcome = final.outcome.name))
+        val s = settings.value
+        if (s.speakReplies) tts.speak(final.text, s.speechLanguage, s.speechRate, s.speechPitch, s.voiceName)
+        final.navigateTo?.let { _navigation.tryEmit(it) }
+        _statusLine.value = if (fellBack != null) "Standard mode (fallback)" else "Advanced AI · on-device"
+        when (final.outcome) {
+            Outcome.SUCCESS -> flash(Phase.SUCCESS)
+            Outcome.ERROR -> flash(Phase.ERROR)
+            Outcome.INFO -> phase.value = Phase.IDLE
+        }
+    }
+
+    fun stopGenerating() = engine.cancel()
 
     private fun flash(p: Phase) {
         viewModelScope.launch {

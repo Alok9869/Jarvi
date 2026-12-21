@@ -55,6 +55,9 @@ object Csv {
 
 @Singleton
 class DataPortability @Inject constructor(
+    private val llm: com.jarvis.assistant.ai.LlmEngine,
+    private val models: com.jarvis.assistant.ai.ModelManager,
+    private val aiSettings: com.jarvis.assistant.ai.AiSettingsRepository,
     private val db: JarvisDatabase,
     private val settings: SettingsRepository,
     private val alarms: AlarmScheduler,
@@ -290,6 +293,9 @@ class DataPortability @Inject constructor(
 
     /** Permanently deletes every record and setting stored by the app. */
     suspend fun deleteEverything() {
+        llm.unload()
+        models.deleteAll()
+        aiSettings.clear()
         db.withTransaction { clearTables() }
         alarms.cancelFocus()
         settings.clearAll()

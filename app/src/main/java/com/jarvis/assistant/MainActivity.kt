@@ -238,8 +238,10 @@ private fun JarvisRoot(assistant: AssistantViewModel, routeRequest: MutableState
                         },
                         onBack = { nav.popBackStack() },
                         onOpenMemory = { nav.navigate("memory") },
+                        onOpenAi = { nav.navigate("ai") },
                     )
                 }
+                composable("ai") { com.jarvis.assistant.ui.ai.AiScreen(hiltViewModel(), onBack = { nav.popBackStack() }) }
                 composable("memory") { MemoryScreen(hiltViewModel(), onBack = { nav.popBackStack() }) }
             }
         }
