@@ -1,42 +1,9 @@
 --------- beginning of main
-12-21 08:08:48.290  6126  6159 E bwfc    : Phenotype API error. Event # edax@5f9e907e, EventCode: 5 [CONTEXT service_id=51 ]
-12-21 08:08:48.290  6126  6159 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0)
-12-21 08:08:48.290  6126  6159 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-21 08:08:48.290  6126  6159 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-21 08:08:48.290  6126  6159 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-21 08:08:48.290  6126  6159 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-21 08:08:48.290  6126  6159 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-21 08:08:48.290  6126  6159 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-21 08:08:48.290  6126  6159 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-21 08:08:48.290  6126  6159 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-21 08:08:48.290  6126  6159 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-21 08:08:48.290  6126  6159 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-21 08:08:48.290  6126  6159 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-21 08:08:48.290  6126  6159 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-21 08:08:48.290  6126  6159 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-21 08:08:48.530   835  6602 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:08:48.545   835  6602 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-21 08:08:48.785  6126  6377 E dlpn    : RuntimeException while executing runnable dlqc{qze@11a2388} with executor MoreExecutors.directExecutor()
-12-21 08:08:48.785  6126  6377 E dlpn    : java.lang.NullPointerException: Attempt to get length of null array
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at android.util.Base64.encode(Base64.java:496)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at android.util.Base64.encodeToString(Base64.java:458)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at com.google.android.gms.auth.proximity.RemoteDevice.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at qze.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at dlqc.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at dlpk.execute(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at dlpn.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at dlpn.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at acei.done(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at java.util.concurrent.FutureTask.finishCompletion(FutureTask.java:381)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at java.util.concurrent.FutureTask.set(FutureTask.java:232)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at java.util.concurrent.FutureTask.run(FutureTask.java:272)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-21 08:08:48.785  6126  6377 E dlpn    : 	at java.lang.Thread.run(Thread.java:1012)
+12-21 08:20:06.453   525   554 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-21 08:20:06.453   525   554 E system_server: No package ID 7f found for resource ID 0x7f150560.
 --------- beginning of system
-12-21 08:08:48.943   519   540 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
-12-21 08:08:49.694   835  6602 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-21 08:08:49.709   835  6602 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-21 08:20:08.337   525   548 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-21 08:20:12.633   525   548 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-21 08:20:16.782   525   554 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-21 08:20:16.794   525   554 E system_server: No package ID 7f found for resource ID 0x7f150560.
+12-21 08:20:16.838  1744  4921 E PCP.BackgroundTask: Missing PCP TNG entry point binding, or zero state response to PCP is not enabled.

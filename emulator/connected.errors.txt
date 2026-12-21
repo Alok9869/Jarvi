@@ -1,8 +1,0 @@
-98:com.jarvis.assistant.SmokeTest > typedExpenseCommandIsRecorded[emulator-5554 - 14] [31mFAILED [0m
-99:	androidx.compose.ui.test.junit4.android.ComposeNotIdleException: Idling resource timed out: possibly due to compose being busy.
-106:com.jarvis.assistant.SmokeTest > reminderNeedsTimeThenIsScheduled[emulator-5554 - 14] [31mFAILED [0m
-107:	androidx.compose.ui.test.junit4.android.ComposeNotIdleException: Idling resource timed out: possibly due to compose being busy.
-109:Tests on emulator-5554 - 14 failed: There was 2 failure(s).
-113:> Task :app:connectedDebugAndroidTest FAILED
-120:* What went wrong:
-136:BUILD FAILED in 2m 29s
