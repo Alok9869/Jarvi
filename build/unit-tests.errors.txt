@@ -1,0 +1,8 @@
+12:* What went wrong:
+14:> com.android.builder.sdk.LicenceNotAcceptedException: Failed to install the following Android SDK packages as some licences have not been accepted.
+28:* Exception is:
+29:org.gradle.api.ProjectConfigurationException: A problem occurred configuring project ':app'.
+30:	at org.gradle.configuration.project.LifecycleProjectEvaluator.wrapException(LifecycleProjectEvaluator.java:84)
+179:Caused by: java.lang.RuntimeException: com.android.builder.sdk.LicenceNotAcceptedException: Failed to install the following Android SDK packages as some licences have not been accepted.
+375:Caused by: com.android.builder.sdk.LicenceNotAcceptedException: Failed to install the following Android SDK packages as some licences have not been accepted.
+395:BUILD FAILED in 15s
