@@ -1,6 +1,11 @@
 # Known limitations
 
-- **Scope.** Phases 1 and 2 are built. Advanced AI mode (on-device LLM), app lock/encrypted backups, location trip recording, recurring expenses/EMI, weather and wake word are not included yet (see FEATURES.md).
+- **Scope.** Phases 1–3 are built. App lock/encrypted backups, location trip recording, recurring expenses/EMI, weather and wake word are not included yet (see FEATURES.md).
+- **Advanced AI quality and speed.** Small models (0.5–3B) are fluent but make factual mistakes and sometimes pick the wrong tool or refuse one; every tool call is validated and anything invalid is rejected, not executed. Speed on a Snapdragon 7-series phone is roughly 10–25 tokens/s for 0.5–1B models and 3–8 tokens/s for 3B (estimates; not measured on a physical phone). Inference is CPU-only; no GPU/NPU acceleration.
+- **Advanced AI was tested with a tiny random-weight model** on an x86_64 emulator: loading, streaming, cancellation, the UI flow and fallback are verified, but answer quality with the real catalog models has not been tested on a device.
+- **RAM.** The free-memory check is an estimate. A 3B model needs about 3 GB free and is only realistic on 8 GB phones; Android may still kill the app under pressure.
+- **Chat templates.** The model's built-in template is used when llama.cpp recognises it; otherwise ChatML is used, which suits most instruct models but not all.
+- **Downloads** use Android's DownloadManager and need the network; the files are 0.5–2 GB. Inference itself never uses the network.
 - **Network.** Since Phase 2 the app holds the INTERNET permission, used only by the REST client when you press Send. Plain http is allowed so local dev servers can be tested; the client warns when a URL is http.
 - **Automations timing.** Timed automations are checked every ~15 minutes by WorkManager, so they fire within roughly 15 minutes of the set time (longer under heavy battery optimisation). Event automations (expense added, task completed) run immediately while the app process is alive.
 - **Health data** is stored unencrypted in the app's private database, like everything else. JARVIS records glucose/insulin values but never interprets them or suggests doses.

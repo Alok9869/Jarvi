@@ -8,7 +8,7 @@ import java.util.UUID
 /** Indents XML without a DOM parser; tolerant of fragments, comments, CDATA and declarations. */
 object Xml {
     fun format(input: String, indent: Int = 2): String {
-        val tokens = Regex("(<\\?[\\s\\S]*?\\?>|<!--[\\s\\S]*?-->|<!\\[CDATA\\[[\\s\\S]*?]]>|<![^>]*>|</[^>]+>|<[^>]+/>|<[^>]+>|[^<]+)")
+        val tokens = Regex("(<\\?[\\s\\S]*?\\?>|<!--[\\s\\S]*?-->|<!\\[CDATA\\[[\\s\\S]*?\\]\\]>|<![^>]*>|</[^>]+>|<[^>]+/>|<[^>]+>|[^<]+)")
             .findAll(input.trim()).map { it.value }.toList()
         if (tokens.isEmpty()) return ""
         val sb = StringBuilder()

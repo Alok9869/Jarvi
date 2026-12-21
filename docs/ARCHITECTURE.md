@@ -31,7 +31,35 @@ UI (Compose screens) ──► ViewModels ──► Repositories ──► Room 
 3. `CommandExecutor.execute` calls only the narrow functions on `AssistantBackend` (add reminder, add transaction, spending between dates, etc.). It never builds SQL or touches files. All totals are computed by SQL `SUM` or Kotlin arithmetic on stored values.
 4. The reply (text, outcome, details, optional navigation and undo token) is stored in `chat_messages`, spoken by TTS and drives the orb state (success = green pulse, error = red).
 
-The same `AssistantBackend` interface is the intended boundary for the Phase 3 on-device model: model output would be parsed into these typed calls and validated, never executed as free-form code or queries.
+## Advanced AI (Phase 3)
+
+```
+user text ─► IntentParser ──recognised──► CommandExecutor (unchanged deterministic path)
+                 │ Unknown + Advanced mode
+                 ▼
+          AdvancedAssistant ─► Retriever (BM25 over notes/memories)
+                 │            ─► PromptBuilder (system + tools + context + history within n_ctx)
+                 ▼
+             LlmEngine ── single "jarvis-llm" thread ──► LlamaBridge (JNI) ──► llama.cpp
+                 │ streamed tokens
+                 ▼
+          ToolCallParser ─► ToolRegistry.validate ─► AssistantIntent ─► CommandExecutor
+                 │ (no tool)            (invalid → rejected, explained)
+                 ▼
+             text answer (+ sources, tokens/s)          any failure → Standard-mode reply
+```
+
+| Piece | Notes |
+|---|---|
+| `app/src/main/cpp/jarvis_llm.cpp` | JNI bridge against llama.cpp **b13568** (pinned in CMakeLists). Model load (CPU only, memory-mapped), chat template via `llama_chat_apply_template` (ChatML fallback), tokenise, batched prompt decode, sampler chain (repeat penalty, top-k, top-p, min-p, temperature or greedy), UTF-8-safe token streaming to Kotlin, atomic cancel checked per token and via llama.cpp's abort callback. Strings cross JNI as real UTF-8 (emoji-safe). |
+| CMake / packaging | arm64-v8a builds every ggml ARM CPU variant as separate libraries (`GGML_BACKEND_DL` + `GGML_CPU_ALL_VARIANTS`); `ggml_backend_load_all_from_path(nativeLibraryDir)` picks the best one for the phone at runtime. Native libs are extracted (`useLegacyPackaging`) so that lookup works. x86_64 is built for emulator tests only. |
+| `ai/Gguf.kt` | Pure-Kotlin GGUF v2/v3 header reader (metadata + tensor shapes, never tensor data) and RAM estimator (weights + f16 KV cache + compute buffers). |
+| `ai/ModelManager.kt` | Models live in app-private `files/models`. Import copies a SAF-picked file and validates it; downloads use DownloadManager, then GGUF + pinned SHA-256 verification before the file is usable. |
+| `ai/LlmEngine.kt` | One model at a time, all native calls on one thread, mutex-serialised. Refuses to load when the estimate exceeds 90% of free RAM; unloads on `onTrimMemory(RUNNING_CRITICAL+)`/`onLowMemory`; cancels and unloads at thermal status SEVERE (API 29+); unloads after configurable idle time. |
+| `ai/Tools.kt` | 17 tools (reminder, task, expense, income, spending, budget, schedule, deadlines, focus, remember, recall, note, search notes, complete task, health log, briefing, open section). Arguments are type- and range-checked; times go through the deterministic `TimeParser`; unknown tools/arguments are rejected. |
+| `ai/AdvancedAssistant.kt` | Orchestration; hides tool markup while streaming; emits Answer / Action / Fallback events to `AssistantViewModel`. |
+
+The model is never given SQL, shell, file-system, network or other-app access: the only effect it can have is producing one of the validated intents that the Standard engine already handles.
 
 ## Orb rendering
 

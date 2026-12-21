@@ -71,7 +71,7 @@ fun MarkdownView(text: String, modifier: Modifier = Modifier, onLink: (String) -
     }
 }
 
-private val inlineRegex = Regex("(\\*\\*[^*]+\\*\\*)|(`[^`]+`)|(\\*[^*]+\\*)|(_[^_]+_)|(\\[\\[[^\\]]+]])")
+private val inlineRegex = Regex("(\\*\\*[^*]+\\*\\*)|(`[^`]+`)|(\\*[^*]+\\*)|(_[^_]+_)|(\\[\\[[^\\]]+\\]\\])")
 
 fun inline(s: String, c: JarvisColors): AnnotatedString = buildAnnotatedString {
     var last = 0
@@ -117,4 +117,4 @@ private fun highlight(code: String, lang: String, c: JarvisColors): AnnotatedStr
 }
 
 /** Titles referenced as [[Title]] in a note body. */
-fun noteLinks(body: String): List<String> = Regex("\\[\\[([^\\]]+)]]").findAll(body).map { it.groupValues[1].trim() }.distinct().toList()
+fun noteLinks(body: String): List<String> = Regex("\\[\\[([^\\]]+)\\]\\]").findAll(body).map { it.groupValues[1].trim() }.distinct().toList()

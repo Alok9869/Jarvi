@@ -125,8 +125,8 @@ data class ToolCall(val name: String, val args: Map<String, String>)
 
 /** Finds a single `<tool>{...}</tool>` call in model output. */
 object ToolCallParser {
-    private val tagged = Regex("<tool>\\s*(\\{.*?})\\s*</tool>", RegexOption.DOT_MATCHES_ALL)
-    private val bare = Regex("^\\s*(\\{\\s*\"(?:name|tool)\"\\s*:.*})\\s*$", RegexOption.DOT_MATCHES_ALL)
+    private val tagged = Regex("<tool>\\s*(\\{.*?\\})\\s*</tool>", RegexOption.DOT_MATCHES_ALL)
+    private val bare = Regex("^\\s*(\\{\\s*\"(?:name|tool)\"\\s*:.*\\})\\s*$", RegexOption.DOT_MATCHES_ALL)
 
     sealed interface Parsed {
         data object None : Parsed

@@ -189,8 +189,10 @@ class AssistantViewModel @Inject constructor(
                     is AdvancedEvent.Fallback -> fellBack = ev.reason
                 }
             }
-        } catch (e: Exception) {
-            fellBack = e.message ?: "Advanced AI failed."
+        } catch (e: Throwable) {
+            if (e is kotlinx.coroutines.CancellationException) throw e
+            Log.e(TAG, "advanced mode failed", e)
+            fellBack = e.message ?: e.javaClass.simpleName
         } finally {
             _generating.value = false
             _streaming.value = null

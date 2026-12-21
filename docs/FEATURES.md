@@ -18,7 +18,14 @@
 | Voice | Phase 2 commands: health logs, habits, fuel/odometer, DSA/learning items, Pomodoro, project status, finance summary, UUID | ✅ |
 | Voice | Wake word; Vosk / whisper.cpp offline STT | ⏳ |
 | AI | Standard mode (deterministic engine) | ✅ |
-| AI | Advanced mode (llama.cpp, GGUF, streaming) | ⏳ Phase 3 |
+| AI | Advanced mode: on-device llama.cpp (pinned b13568) via the NDK, CPU-only, best ARM CPU variant picked at runtime | ✅ |
+| AI | Import any compatible GGUF (0.5–3B recommended) or download Qwen2.5 0.5B/1.5B, Llama 3.2 1B/3B (SHA-256 verified) | ✅ |
+| AI | Model details from the GGUF header (architecture, parameters, quantisation, trained context) and RAM estimate before loading | ✅ |
+| AI | Streaming replies with Stop; configurable context length, reply length, temperature, top-p, threads, idle unload | ✅ |
+| AI | Conversation context (recent turns kept within the context window) | ✅ |
+| AI | Local retrieval: BM25 over your notes and memories, sources listed under each answer | ✅ |
+| AI | Model actions only via a validated tool registry (17 tools mapped onto the deterministic intents); no SQL/shell/file/app access | ✅ |
+| AI | Free-RAM check, unload on memory pressure, pause on severe thermal status, automatic fallback to Standard mode | ✅ |
 | Dashboard | Clock, greeting, agenda, reminders, tasks, expenses vs budgets, savings, notes, focus/Pomodoro, quick actions, habit progress, active projects | ✅ |
 | Dashboard | Reorder/hide cards, choose quick actions | ✅ |
 | Dashboard | Weather | ⏳ (would need a network weather source) |
@@ -51,6 +58,6 @@
 | Privacy | Confirm destructive actions; backup/restore includes all modules; delete all data; excluded from cloud backup | ✅ |
 | Privacy | PIN/biometric lock, Keystore encryption, encrypted backups | ⏳ |
 
-## Phase 3 (next)
+## Still to do
 
-On-device language model via llama.cpp (GGUF import, model manager, streaming, context, thermal/memory monitoring, automatic fallback), local document retrieval, app lock and encrypted backups.
+App lock (PIN/biometric) with Keystore-backed encryption and encrypted backups; wake word; Vosk/whisper.cpp offline speech; recurring expenses/EMI; GPS trip recording; weather.

@@ -1,6 +1,6 @@
 # JARVIS — on-device personal assistant for Android
 
-JARVIS is a native Android app (Kotlin, Jetpack Compose) that works entirely on your phone: no account, no server, no paid API. You talk to it (push-to-talk) or type, and a deterministic command engine turns what you say into reminders, tasks, expenses, notes, health logs and more, stored locally in Room. The only network use is the developer REST client, when you press Send.
+JARVIS is a native Android app (Kotlin, Jetpack Compose) that works entirely on your phone: no account, no server, no paid API. You talk to it (push-to-talk) or type, and a deterministic command engine turns what you say into reminders, tasks, expenses, notes, health logs and more, stored locally in Room. Network use is limited to the developer REST client (when you press Send) and optional AI model downloads; inference runs on the phone.
 
 This is the **Phase 2** build: assistant, Command Center, Schedule (with calendar, subtasks, ICS, Pomodoro), Finance, Developer workspace, Knowledge, Lifestyle, Adventure, Automations and Memory. See [docs/FEATURES.md](docs/FEATURES.md).
 
@@ -43,6 +43,16 @@ The APK is a debug-signed build, so it installs directly but can't be updated by
 
 Hindi and Kannada: speech recognition and speech output use those languages when your phone has them installed. The command grammar is English, with a small set of Hindi/Kannada keywords (e.g. "पेट्रोल के लिए 300 रुपये जोड़ो").
 
+## Advanced AI (optional)
+
+More → **Advanced AI** (or Settings → AI engine):
+
+1. Download a model (Qwen2.5 0.5B is the quickest start, ~490 MB on Wi-Fi) or **Import GGUF** for a file you already have.
+2. Switch the mode to **Advanced AI**.
+3. Ask anything the command engine doesn't recognise, e.g. "Explain Kafka consumer groups using my notes". Replies stream in with a **Stop** button; sources from your notes/memories are listed under the answer. Recognised commands ("add 500 for petrol") still use the fast deterministic engine.
+
+If the model can't run (not enough free RAM, phone too hot, model missing), JARVIS says why and answers in Standard mode.
+
 ## Build from source
 
 ```bash
@@ -50,7 +60,7 @@ Hindi and Kannada: speech recognition and speech output use those languages when
 ./gradlew assembleDebug       # app/build/outputs/apk/debug/app-debug.apk
 ```
 
-Needs JDK 17 and the Android SDK (API 35). Release builds read signing details from `keystore.properties` or `JARVIS_KEYSTORE_*` environment variables; nothing secret is committed. Without them, `assembleRelease` produces an unsigned, R8-minified APK.
+Needs JDK 17, the Android SDK (API 35), NDK 29.0.13113456 and CMake 3.31.6. llama.cpp (tag b13568) is fetched by CMake, or cloned once into `app/src/main/cpp/llama.cpp` to build offline. Release builds read signing details from `keystore.properties` or `JARVIS_KEYSTORE_*` environment variables; nothing secret is committed. Without them, `assembleRelease` produces an unsigned, R8-minified APK.
 
 GitHub Actions (`.github/workflows/android.yml`) runs unit tests, builds debug and release APKs, verifies the APK (aapt2, apksigner, zipalign), then installs it on an Android 14 emulator, launches it, runs the instrumented tests and captures screenshots.
 
